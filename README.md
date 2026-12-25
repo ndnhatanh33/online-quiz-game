@@ -1,8 +1,13 @@
-# Trở thành Tỷ phú
+# Sân chơi Con Giáp
 
-Game đố vui chạy trên trình duyệt cho 2 đến 8 người, chơi trên điện thoại hoặc máy tính. Có sẵn 1.000 câu hỏi thuộc 18 chủ đề. Người chơi không cần tài khoản.
+Nhiều trò chơi chung qua một đường link, chạy trên trình duyệt điện thoại hoặc máy tính. Người chơi không cần tài khoản.
 
-## Cách chơi
+- **Trở thành Tỷ phú**: đố vui cho 2 đến 8 người, có sẵn 1.000 câu hỏi thuộc 18 chủ đề.
+- **Escape room**: 2 người cùng phe giải đố để thoát. Hiện có phòng *Thoát tàu*.
+
+Chọn trò ở màn hình đầu. Đã vào phòng thì chủ phòng bấm **Đổi trò**.
+
+## Cách chơi Trở thành Tỷ phú
 
 Trong game có mục **Luật chơi** ở màn hình đầu và trong menu.
 

@@ -154,3 +154,11 @@ form{display:flex;gap:8px}form input{flex:1;border:2px solid #9bcdf2;background:
 /* ---------- Mic ---------- */
 .vmic.bgm{right:auto;left:12px}.vmic.menu{right:auto;left:8px}.vmic.live{background:var(--mint)!important;color:var(--night)!important;opacity:1}.vmic.wait{background:var(--gold)!important;color:var(--night)!important}.vmic.talk{box-shadow:0 0 0 5px #49c5f5}.vmic[hidden]{display:none!important}
 .vmic.inbag{position:absolute;right:10px;bottom:calc(20px + env(safe-area-inset-bottom));z-index:3;background:#ffffff1f;color:#fff}.hasmic .ebag{padding-right:66px}
+
+/* ---------- Chọn trò ---------- */
+.logo h1 b.long{font-size:clamp(33px,9.8vw,54px)}
+.gcards{display:grid;grid-template-columns:1fr 1fr;gap:8px}.gcards[hidden]{display:none}.gcards button{display:grid;justify-items:center;gap:2px;padding:10px 6px;border-radius:20px;background:#cfeaff;color:#1f4a7d;line-height:1.2}.gcards .ph{font-size:30px}.gcards b{font-size:16px}.gcards small{font-size:12px}.gcards [aria-pressed=true]{background:var(--sea);color:#fff}.gcards [aria-pressed=true] .ph{color:var(--gold)}
+.swap{display:flex;align-items:center;gap:8px;min-height:46px;padding:4px 6px 4px 16px;border-radius:23px;background:var(--sea);color:#fff;font-weight:700;font-size:15px}.swap .ph{font-size:21px;color:var(--gold)}.swap span{flex:1;text-align:left}.swap em{font-style:normal;font-size:13px;background:#ffffff26;border-radius:18px;padding:8px 14px}.swap em[hidden]{display:none}
+#sb h3{font-size:15px;margin:4px 0 6px}.glist{display:grid;gap:8px;margin-bottom:12px}.glist button{display:flex;align-items:center;gap:12px;text-align:left;padding:12px 16px;border-radius:20px;background:#cfeaff;color:#1f4a7d}.glist .ph{font-size:30px}.glist span{display:grid;gap:2px}.glist small{font-size:13px}.glist [aria-pressed=true]{background:var(--sea);color:#fff}.glist [aria-pressed=true] .ph{color:var(--gold)}
+@media(max-height:720px){.swap{min-height:42px}.logo h1 b.long{font-size:33px}.gcards button{grid-template-columns:auto 1fr;justify-items:start;text-align:left;column-gap:8px;padding:8px 12px}.gcards .ph{grid-row:1/3;align-self:center;font-size:26px}}
+@media(min-width:900px){.logo h1 b.long{font-size:60px}}
