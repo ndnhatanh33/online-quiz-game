@@ -16,13 +16,13 @@
 1|Elon Musk đổi tên Twitter thành gì?|X|Z|Threads|Bird|Việc đổi tên diễn ra tháng 7 năm 2023.
 1|Trợ lý giọng nói của iPhone tên là gì?|Siri|Alexa|Cortana|Bixby|Alexa là của Amazon, Cortana của Microsoft, Bixby của Samsung.
 1|1 GB xấp xỉ bằng bao nhiêu MB?|1.000|100|10|10.000|Theo cách tính của máy tính hệ nhị phân thì là 1.024.
-1|USB dùng để làm gì?|Kết nối thiết bị|Phát Wi-Fi|Chụp ảnh|Đo nhiệt độ|USB là viết tắt của Universal Serial Bus.
+1|USB dùng để làm gì?|Kết nối thiết bị|Phát sóng Wi-Fi|Làm mát máy|Đo nhiệt độ|USB là viết tắt của Universal Serial Bus.
 1|Thư rác trong email thường được gọi là gì?|Spam|Draft|Inbox|Link|Tên này gắn với một tiểu phẩm hài về món thịt hộp Spam.
 1|Ứng dụng nào sau đây dùng để gọi video họp trực tuyến?|Zoom|Photoshop|Excel|Spotify|Zoom được dùng rất nhiều trong đại dịch COVID-19.
 1|Tính năng xác thực hai lớp giúp làm gì?|Bảo vệ tài khoản|Tăng tốc mạng|Tiết kiệm pin|Dọn bộ nhớ|Kẻ gian biết mật khẩu vẫn cần thêm một bước xác nhận nữa.
 2|Chữ "G" trong GPT là viết tắt của từ nào?|Generative|General|Global|Google|GPT là Generative Pre-trained Transformer.
 2|Trợ lý AI Gemini là của công ty nào?|Google|OpenAI|Anthropic|xAI|Trước đó sản phẩm này có tên là Bard.
-2|Trợ lý AI Claude là của công ty nào?|Anthropic|OpenAI|Google|Meta|Bản đầu tiên ra mắt năm 2023.
+2|Trợ lý AI Claude là của công ty nào?|Anthropic|Perplexity|OpenAI|Microsoft|Bản đầu tiên ra mắt năm 2023.
 2|DeepSeek là công ty AI của nước nào?|Trung Quốc|Mỹ|Hàn Quốc|Nhật Bản|Công ty có trụ sở ở Hàng Châu.
 2|Khi AI bịa ra thông tin sai mà nghe như thật, người ta gọi là gì?|Ảo giác|Nhiễu sóng|Đơ máy|Quá tải|Tiếng Anh gọi là hallucination, nên cần kiểm tra lại câu trả lời.
 2|"Deepfake" là gì?|Hình, tiếng giả do AI tạo|Virus khoá máy đòi tiền|Trang web bán hàng giả|Tài khoản ảo do robot lập|Từ này ghép từ "deep learning" và "fake".
@@ -34,7 +34,7 @@
 2|Hãng NVIDIA nổi tiếng nhất nhờ sản phẩm gì?|Chip đồ hoạ (GPU)|Điện thoại gập|Máy in 3D gia đình|Màn hình cong|Chip của hãng được dùng rất nhiều để huấn luyện AI.
 2|Ai là nhà đồng sáng lập và CEO của NVIDIA?|Jensen Huang|Lisa Su|Sam Altman|Satya Nadella|Lisa Su điều hành AMD, Satya Nadella điều hành Microsoft.
 2|Trong địa chỉ web, "https" có chữ "s" nghĩa là gì?|Bảo mật|Tốc độ|Đơn giản|Máy chủ|Dữ liệu được mã hoá trên đường truyền.
-2|Linh vật của hệ điều hành Linux là con gì?|Chim cánh cụt|Gấu trúc|Cáo|Voi|Chú chim cánh cụt này tên là Tux.
+2|Linh vật của hệ điều hành Linux là con gì?|Chim cánh cụt|Gấu trúc đỏ|Cáo lửa|Cá voi xanh|Chú chim cánh cụt này tên là Tux.
 2|Trình duyệt Firefox do tổ chức nào phát triển?|Mozilla|Google|Apple|Opera|Google làm Chrome, Apple làm Safari.
 2|Đồng tiền số đầu tiên phổ biến trên thế giới là gì?|Bitcoin|Ethereum|Dogecoin|Litecoin|Bitcoin ra đời năm 2009.
 2|Công nghệ Bluetooth được đặt theo tên của ai?|Một vị vua Bắc Âu|Một nhà khoa học|Một hải tặc Anh|Một vị thần Hy Lạp|Đó là vua Harald Bluetooth của Đan Mạch thế kỷ 10.
@@ -48,7 +48,7 @@
 3|Ai phát minh ra World Wide Web?|Tim Berners-Lee|Vint Cerf|Bill Gates|Linus Torvalds|Ông đề xuất ý tưởng năm 1989 khi làm việc ở CERN.
 3|Ai tạo ra nhân hệ điều hành Linux?|Linus Torvalds|Richard Stallman|Dennis Ritchie|Steve Wozniak|Ông cũng tạo ra công cụ Git cho lập trình viên.
 3|Người lập Bitcoin dùng bí danh gì?|Satoshi Nakamoto|Vitalik Buterin|Hal Finney|Nick Szabo|Đến nay danh tính thật vẫn chưa được xác nhận.
-3|Ngôn ngữ lập trình Python được đặt tên theo cái gì?|Nhóm hài Monty Python|Loài trăn|Một vị thần|Con tàu vũ trụ|Tác giả Guido van Rossum là người hâm mộ nhóm hài này.
+3|Ngôn ngữ lập trình Python được đặt tên theo cái gì?|Nhóm hài Monty Python|Loài trăn ở châu Phi|Vị thần rắn Hy Lạp|Con tàu vũ trụ Python|Tác giả Guido van Rossum là người hâm mộ nhóm hài này.
 3|Trò chơi điện tử, web và ứng dụng chạy trên "đám mây" thực chất nằm ở đâu?|Trung tâm dữ liệu|Vệ tinh|Máy của người dùng|Trạm phát sóng|Đó là các toà nhà chứa hàng nghìn máy chủ.
 3|Google được Larry Page và Sergey Brin thành lập năm nào?|1998|1994|2001|2004|Hai người khi đó học tiến sĩ ở Đại học Stanford.
 3|Bài báo năm 2017 mở ra kiến trúc Transformer có tên gì?|Attention Is All You Need|Deep Learning|Computing Machinery and Intelligence|Generative Adversarial Nets|Transformer là nền tảng của ChatGPT và nhiều AI khác.
@@ -57,7 +57,7 @@
 3|Email có dấu @ đầu tiên do ai gửi năm 1971?|Ray Tomlinson|Tim Berners-Lee|Vint Cerf|Steve Jobs|Ông chọn dấu @ để tách tên người dùng và tên máy.
 3|Android ban đầu được phát triển cho loại thiết bị nào?|Máy ảnh số|Máy in|Tivi|Máy nghe nhạc|Sau đó công ty chuyển hướng sang điện thoại, rồi được Google mua lại năm 2005.
 3|Con bọ máy tính nổi tiếng năm 1947 thực ra là con gì?|Bướm đêm|Gián|Ruồi|Kiến|Nó mắc trong máy Harvard Mark II và được dán vào sổ ghi chép.
-3|"Vibe coding" (từ năm 2025) nghĩa là gì?|Lập trình bằng cách nhờ AI viết|Vừa code vừa nghe nhạc|Code theo nhóm|Viết code trên giấy|Từ này do Andrej Karpathy đặt ra tháng 2 năm 2025.
+3|"Vibe coding" (từ năm 2025) nghĩa là gì?|Lập trình bằng cách nhờ AI viết|Vừa viết code vừa nghe nhạc|Nhiều người viết chung một code|Viết code ra giấy trước khi gõ|Từ này do Andrej Karpathy đặt ra tháng 2 năm 2025.
 3|Từ của năm 2025 theo Merriam-Webster là "slop", chỉ điều gì?|Nội dung AI kém chất lượng|Người nghiện điện thoại|Tin nhắn thoại|Đồ công nghệ rẻ|Từ này gốc chỉ thức ăn thừa cho heo.
 3|Số nguyên tử của vật liệu làm chip phổ biến nhất, silic, là bao nhiêu?|14|6|26|29|Thung lũng Silicon được đặt tên theo nguyên tố này.
 3|"Hello, World!" thường là dòng chữ đầu tiên của người học gì?|Lập trình|Tiếng Anh|Thiết kế|Đánh máy|Câu này phổ biến nhờ cuốn sách về ngôn ngữ C của Kernighan và Ritchie.

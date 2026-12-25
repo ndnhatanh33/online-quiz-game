@@ -9,7 +9,7 @@
 1|Đại dương nào lớn nhất thế giới?|Thái Bình Dương|Đại Tây Dương|Ấn Độ Dương|Bắc Băng Dương|Thái Bình Dương rộng hơn diện tích toàn bộ đất liền trên Trái Đất.
 1|Ngôi sao trên quốc kỳ Việt Nam có mấy cánh?|5|4|6|8|Quốc kỳ là nền đỏ, ở giữa có ngôi sao vàng năm cánh.
 1|Thủ đô của Nhật Bản là thành phố nào?|Tokyo|Osaka|Kyoto|Nagoya|Kyoto là kinh đô cũ, nơi Thiên hoàng ở cho tới thế kỷ 19.
-2|Hang Sơn Đoòng nằm trong vườn quốc gia nào?|Phong Nha - Kẻ Bàng|Cúc Phương|Bạch Mã|Cát Tiên|Sơn Đoòng được xem là hang động tự nhiên lớn nhất thế giới.
+2|Hang Sơn Đoòng nằm trong vườn quốc gia nào?|Phong Nha - Kẻ Bàng|Cúc Phương|Hoàng Liên|Bù Gia Mập|Sơn Đoòng được xem là hang động tự nhiên lớn nhất thế giới.
 2|Đỉnh núi nào cao nhất Việt Nam?|Fansipan|Bà Đen|Langbiang|Ngọc Linh|Fansipan thuộc dãy Hoàng Liên Sơn, còn được gọi là nóc nhà Đông Dương.
 2|Đảo nào lớn nhất Việt Nam?|Phú Quốc|Cát Bà|Côn Sơn|Lý Sơn|Phú Quốc nằm trong vịnh Thái Lan, đảo chính dài khoảng 50 km.
 2|Trụ sở chính của Liên Hợp Quốc đặt ở thành phố nào?|New York|Geneva|Paris|Washington D.C.|Geneva cũng có một văn phòng lớn của Liên Hợp Quốc nhưng không phải trụ sở chính.

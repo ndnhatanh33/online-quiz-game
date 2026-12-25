@@ -34,7 +34,7 @@
 1|Ông già Noel thường mặc bộ đồ màu gì?|Đỏ|Xanh lá|Vàng|Tím|Xe của ông do đàn tuần lộc kéo.
 1|Chuột Mickey có bạn gái tên là gì?|Minnie|Daisy|Jessie|Betty|Daisy là bạn gái của Vịt Donald.
 1|Bộ xếp hình Tangram gồm mấy mảnh?|7|5|9|12|Trò này có gốc từ Trung Quốc.
-1|Trò domino truyền thống dùng các quân có in gì?|Các chấm tròn|Chữ cái|Hình thú|Lá bài|Mỗi quân chia làm hai nửa, mỗi nửa có từ 0 đến 6 chấm.
+1|Trò domino truyền thống dùng các quân có in gì?|Các chấm tròn|Chữ cái|Hình con thú|Hình lá bài|Mỗi quân chia làm hai nửa, mỗi nửa có từ 0 đến 6 chấm.
 1|Múa rối nước là loại hình nghệ thuật truyền thống của nước nào?|Việt Nam|Nhật Bản|Ấn Độ|Hàn Quốc|Loại hình này gắn với đồng bằng Bắc Bộ.
 2|Trong ô ăn quan, bàn chơi có mấy ô quan?|2|4|5|10|Bàn chơi còn có 10 ô dân.
 2|Trong cờ vua, nước đi cùng lúc của Vua và Xe gọi là gì?|Nhập thành|Chiếu hết|Phong cấp|Bắt tốt qua đường|Phong cấp là khi tốt đi tới hàng cuối.

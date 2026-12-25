@@ -28,7 +28,7 @@
 2|Trong Death Note, thám tử đối đầu với Light Yagami tên là gì?|L|K|M|R|Light dùng biệt danh Kira.
 2|Attack on Titan kể về loài người chống lại ai?|Người khổng lồ|Ma cà rồng|Người ngoài hành tinh|Robot|Con người phải sống sau những bức tường thành rất cao.
 2|Hãng nào phát triển trò chơi Liên Minh Huyền Thoại?|Riot Games|Valve|Blizzard|Tencent|Riot Games cũng làm trò Valorant.
-2|Tuyển thủ Faker thi đấu nổi tiếng ở trò chơi nào?|Liên Minh Huyền Thoại|Dota 2|Valorant|Counter-Strike|Anh thi đấu cho đội T1 của Hàn Quốc.
+2|Tuyển thủ Faker thi đấu nổi tiếng ở trò chơi nào?|Liên Minh Huyền Thoại|Đột Kích|Đấu Trường Chân Lý|Liên Quân Mobile|Anh thi đấu cho đội T1 của Hàn Quốc.
 2|Dota 2 là trò chơi của công ty nào?|Valve|Riot Games|Ubisoft|Epic Games|Valve cũng vận hành kho game Steam.
 2|Trong Dragon Ball, chiêu nổi tiếng của Rùa tiên nhân là gì?|Kamehameha|Rasengan|Chidori|Hadouken|Rasengan và Chidori là chiêu trong Naruto, Hadouken là chiêu trong Street Fighter.
 2|Trong Spirited Away, cô bé Chihiro bị đổi tên thành gì?|Sen|Rin|Yuna|Mei|Mụ phù thuỷ Yubaba lấy đi tên thật của cô.
@@ -61,3 +61,5 @@
 3|Trò chơi nào thắng Game of the Year tại The Game Awards 2024?|Astro Bot|Balatro|Black Myth: Wukong|Elden Ring|Nhân vật chính là một chú robot nhỏ của PlayStation.
 3|Ai là tác giả bộ truyện kinh dị Uzumaki (Vòng xoáy)?|Junji Ito|Kazuo Umezu|Hideshi Hino|Naoki Urasawa|Truyện kể về một thị trấn bị ám ảnh bởi hình xoắn ốc.
 3|Trong truyện tranh Nhật, thể loại "shonen" chủ yếu dành cho ai?|Con trai tuổi thiếu niên|Con gái tuổi thiếu niên|Người lớn tuổi|Trẻ mẫu giáo|Truyện cho con gái tuổi thiếu niên gọi là shojo.
+3|Trò chơi nào thắng Game of the Year tại The Game Awards 2026?|Grand Theft Auto VI|007 First Light|Control Resonant|Ghost of Yōtei|GTA VI của Rockstar Games thắng giải này ngày 10/12/2026.
+3|Giải Chung kết Thế giới Liên Minh Huyền Thoại 2026 do đội nào vô địch?|Bilibili Gaming|Gen.G|T1|Hanwha Life|BLG thắng Gen.G 3-1 ở New York, lần đầu đoạt cúp thế giới.

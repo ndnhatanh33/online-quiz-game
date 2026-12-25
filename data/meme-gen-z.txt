@@ -13,7 +13,7 @@
 1|"Bias" trong giới mê K-pop là ai?|Thành viên mình thích nhất|Người quản lý của nhóm nhạc|Người bán vé buổi diễn|Fan cứng của nhóm khác|Trong nghiên cứu thì "bias" lại nghĩa là thiên lệch.
 1|"Red flag" trong chuyện tình cảm là gì?|Dấu hiệu cảnh báo xấu|Lời tỏ tình trước đám đông|Ngày kỷ niệm yêu nhau|Món quà bất ngờ|Ngược lại, "green flag" là dấu hiệu tốt.
 1|Labubu là gì?|Thú bông có hàm răng nhọn|Loại trà sữa có trân châu xanh|Điệu nhảy trên TikTok|Ứng dụng chỉnh ảnh chân dung|Labubu được hãng Pop Mart bán dưới dạng hộp mù.
-1|Chú chó trong meme "Doge" là giống chó nào?|Shiba Inu|Husky|Corgi|Poodle|Cô chó tên Kabosu, sống ở Nhật Bản.
+1|Chú chó trong meme "Doge" là giống chó nào?|Shiba Inu|Husky Sibir|Corgi|Akita Inu|Cô chó tên Kabosu, sống ở Nhật Bản.
 1|"Capybara", con vật được yêu thích trên mạng vì vẻ bình thản, thuộc họ nào?|Gặm nhấm|Mèo|Gấu|Lợn|Đây là loài gặm nhấm lớn nhất thế giới còn tồn tại.
 1|"Selfie" là kiểu ảnh gì?|Ảnh tự chụp mình|Ảnh chụp đồ ăn|Ảnh chụp thú cưng|Ảnh thẻ|Từ điển Oxford chọn đây là Từ của năm 2013.
 1|Chú chim xanh hay "đe doạ" người bỏ học trong meme là của ứng dụng nào?|Duolingo|Twitter|Zalo|Shopee|Linh vật này tên là Duo, một chú cú.
@@ -37,7 +37,7 @@
 2|"Cà khịa" ngày nay thường chỉ hành động nào?|Trêu chọc, châm chọc|Khen ngợi, tâng bốc|An ủi, động viên|Giúp đỡ, chia sẻ|Nghĩa gốc nặng hơn: gây sự, kiếm chuyện.
 2|"Rickroll" là trò lừa người khác bấm vào video bài hát nào?|Never Gonna Give You Up|Call Me Maybe|I Want It That Way|Wake Me Up Before You Go-Go|Bài hát của Rick Astley ra mắt năm 1987.
 2|Chú mèo nổi tiếng với gương mặt lúc nào cũng cau có tên là gì?|Grumpy Cat|Nyan Cat|Garfield|Maru|Tên thật của cô mèo là Tardar Sauce.
-2|"NPC" vốn là từ trong lĩnh vực nào?|Trò chơi điện tử|Bóng đá|Nấu ăn|Thời trang|NPC là nhân vật không do người chơi điều khiển.
+2|"NPC" vốn là từ trong lĩnh vực nào?|Trò chơi điện tử|Bóng đá|Công thức nấu ăn|Thời trang cao cấp|NPC là nhân vật không do người chơi điều khiển.
 2|"Ghosting" trong tình cảm là gì?|Đột ngột cắt liên lạc|Kể chuyện ma lúc hẹn hò|Theo dõi người yêu cũ|Hẹn hò vào buổi tối|Người bị ghost thường không nhận được lời giải thích nào.
 2|Trong giới bán hàng online, "hộp mù" (blind box) là gì?|Hộp không biết trước bên trong|Hộp rỗng bán để trang trí|Hộp bị giao nhầm địa chỉ|Hộp dán kín không cho mở|Người mua chỉ biết món đồ sau khi mở.
 2|"Netizen" ghép từ "internet" và từ nào?|Citizen|Zen|Kitchen|Frozen|Từ này nghĩa là cư dân mạng.

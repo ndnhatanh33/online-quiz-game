@@ -46,7 +46,7 @@
 3|"Văn" trong tiếng Hán Việt còn là tên con vật nào?|Muỗi|Kiến|Bướm|Ve sầu|Chữ này khác với chữ "văn" trong văn chương.
 3|"Lư" trong tiếng Hán Việt là con vật nào?|Lừa|Lợn|Lạc đà|Báo|Ngưu là trâu, mã là ngựa, lư là lừa.
 3|"Phong" ngoài nghĩa là gió, còn là tên Hán Việt của con gì?|Ong|Chuồn chuồn|Đại bàng|Dơi|Hai chữ Hán khác nhau nhưng đọc giống nhau.
-3|Trong phim kiếm hiệp hay có "chưởng", chữ này nghĩa gốc là gì?|Lòng bàn tay|Ngón tay|Cánh tay|Nắm đấm|"Thủ" là tay, "chỉ" là ngón tay.
+3|Trong phim kiếm hiệp hay có "chưởng", chữ này nghĩa gốc là gì?|Lòng bàn tay|Đầu ngón tay|Khuỷu tay|Nắm đấm|"Thủ" là tay, "chỉ" là ngón tay.
 3|Tên Hán Việt của gà tây là gì?|Hoả kê|Kim kê|Sơn kê|Thuỷ kê|Hoả kê nghĩa đen là "gà lửa".
 3|"Vụ" trong từ Hán Việt "vân vụ" nghĩa là gì?|Sương mù|Mưa đá|Cầu vồng|Sấm sét|"Vân" là mây, "vụ" là sương mù.
 3|"Chương ngư" trong tiếng Hán Việt là con gì?|Bạch tuộc|Cá mập|Cá voi|Cá ngựa|Tên có chữ "ngư" là cá, nhưng bạch tuộc không phải là cá.

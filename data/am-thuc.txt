@@ -11,7 +11,7 @@
 1|Nước mắm được làm từ gì?|Cá và muối|Tôm và đường|Đậu nành và muối|Cua và giấm|Phú Quốc là nơi làm nước mắm nổi tiếng.
 1|Trà sữa trân châu ra đời ở đâu?|Đài Loan|Nhật Bản|Thái Lan|Singapore|Món này xuất hiện vào thập niên 1980.
 1|Trân châu trong trà sữa thường làm từ bột gì?|Bột năng|Bột mì|Bột ngô|Bột đậu xanh|Bột năng lấy từ củ sắn (khoai mì).
-1|Loại quả nào nặng mùi, hay bị cấm mang vào khách sạn và máy bay?|Sầu riêng|Mít|Dứa|Ổi|Nhiều người gọi nó là "vua của các loại trái cây".
+1|Loại quả nào nặng mùi, hay bị cấm mang vào khách sạn và máy bay?|Sầu riêng|Thanh long|Măng cụt|Chôm chôm|Nhiều người gọi nó là "vua của các loại trái cây".
 1|Bún chả là đặc sản gắn với thành phố nào?|Hà Nội|Huế|Đà Nẵng|TP.HCM|Năm 2016, Tổng thống Obama ăn bún chả ở Hà Nội cùng Anthony Bourdain.
 1|Mì Ý, món mì trộn sốt nổi tiếng, tên tiếng Ý là gì?|Spaghetti|Croissant|Paella|Taco|Croissant là của Pháp, Paella của Tây Ban Nha, Taco của Mexico.
 1|Wasabi, gia vị ăn kèm sushi, có màu gì?|Xanh lá|Vàng|Đỏ|Trắng|Nhiều loại wasabi bán sẵn thực ra làm từ cải ngựa pha màu.
@@ -47,7 +47,7 @@
 3|Năm 2023, quán ăn Việt Nam nào nằm trong nhóm đầu tiên nhận sao Michelin?|Anan Saigon|Bún chả Hương Liên|Phở Thìn|Bếp Mẹ Ỉn|Ba nơi còn lại ở Hà Nội là Gia, Hibana by Koki và Tầm Vị.
 3|Món haggis, dạ dày cừu nhồi nội tạng, là món truyền thống của đâu?|Scotland|Đức|Na Uy|Hà Lan|Người Scotland ăn món này vào đêm Burns mỗi tháng 1.
 3|Món ceviche, cá sống ướp nước chanh, được xem là món quốc hồn của nước nào?|Peru|Cuba|Tây Ban Nha|Philippines|UNESCO ghi danh món này năm 2023.
-3|Kopi luwak, loại cà phê đắt đỏ, được lấy từ phân của con gì?|Cầy hương|Voi|Khỉ|Dơi|Cầy ăn quả cà phê chín rồi thải hạt ra ngoài.
+3|Kopi luwak, loại cà phê đắt đỏ, được lấy từ phân của con gì?|Cầy hương|Voi rừng|Khỉ vàng|Dơi quả|Cầy ăn quả cà phê chín rồi thải hạt ra ngoài.
 3|Ai phát minh ra mì ăn liền năm 1958?|Momofuku Ando|Kikunae Ikeda|Soichiro Honda|Jiro Ono|Ông là người sáng lập hãng Nissin.
 3|Vị thứ năm "umami" do nhà hoá học nước nào đặt tên?|Nhật Bản|Trung Quốc|Pháp|Mỹ|Kikunae Ikeda tìm ra vị này năm 1908 từ nước dùng rong biển.
 3|Bột ngọt (mì chính) là muối của axit nào?|Glutamic|Citric|Axetic|Lactic|Axit axetic có trong giấm, axit citric có trong chanh.

@@ -19,7 +19,7 @@
 2|Ai là tác giả Hoàng tử bé?|Antoine de Saint-Exupéry|Jules Verne|Alexandre Dumas|Albert Camus|Ông vừa là nhà văn vừa là phi công.
 2|Jean Valjean là nhân vật chính trong tác phẩm nào?|Những người khốn khổ|Nhà thờ Đức Bà Paris|Ba chàng lính ngự lâm|Bá tước Monte Cristo|Tác giả là Victor Hugo. Hai cuốn sau là của Alexandre Dumas.
 2|Truyện ngắn Vợ nhặt là của nhà văn nào?|Kim Lân|Nam Cao|Thạch Lam|Nguyễn Công Hoan|Truyện lấy bối cảnh nạn đói năm 1945.
-3|Tạp chí nào nổi tiếng với bìa có viền vàng?|National Geographic|Time|Forbes|Vogue|Bìa của Time có viền đỏ.
+3|Tạp chí nào nổi tiếng với bìa có viền vàng?|National Geographic|Reader's Digest|Scientific American|Forbes|Bìa của Time có viền đỏ.
 3|Tạp chí nào bình chọn "Nhân vật của năm" từ năm 1927?|Time|Life|Newsweek|The Economist|Người đầu tiên được chọn là phi công Charles Lindbergh.
 3|Nỗi buồn chiến tranh là tiểu thuyết của ai?|Bảo Ninh|Nguyễn Minh Châu|Chu Lai|Lê Lựu|Sách từng ra mắt với tên Thân phận của tình yêu.
 3|Tờ báo tiếng Việt bằng chữ quốc ngữ đầu tiên là tờ nào?|Gia Định báo|Nông cổ mín đàm|Nam Phong|Phụ nữ tân văn|Tờ báo ra số đầu năm 1865.

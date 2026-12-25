@@ -2,7 +2,7 @@
 1|Lisa của nhóm BLACKPINK là người nước nào?|Thái Lan|Hàn Quốc|Nhật Bản|Việt Nam|Lisa sinh ở tỉnh Buriram, Thái Lan.
 1|Nhóm BTS có mấy thành viên?|7|5|6|9|Bảy thành viên là RM, Jin, Suga, J-Hope, Jimin, V và Jungkook.
 1|Ai sau đây là thành viên nhóm BTS?|Jungkook|G-Dragon|Taeyang|Kai|G-Dragon và Taeyang thuộc BIGBANG, còn Kai thuộc EXO.
-1|"Hallyu" là từ chỉ điều gì?|Làn sóng văn hoá Hàn Quốc|Một điệu nhảy cổ|Tên một nhóm nhạc|Một món ăn cay|Từ này chỉ sự lan rộng của nhạc, phim và văn hoá Hàn ra thế giới.
+1|"Hallyu" là từ chỉ điều gì?|Làn sóng văn hoá Hàn Quốc|Điệu nhảy cung đình cổ|Lễ hội mùa thu Hàn Quốc|Món canh cay truyền thống|Từ này chỉ sự lan rộng của nhạc, phim và văn hoá Hàn ra thế giới.
 1|Người hâm mộ của BTS được gọi là gì?|ARMY|BLINK|ONCE|VIP|BLINK là fan của BLACKPINK, ONCE là fan của TWICE, VIP là fan của BIGBANG.
 1|Người hâm mộ của BLACKPINK được gọi là gì?|BLINK|ARMY|MIDZY|STAY|Tên này ghép từ "black" và "pink".
 1|Trong tiếng Hàn, "oppa" là cách ai gọi?|Em gái gọi anh|Anh gọi em gái|Con gọi cha|Trò gọi thầy|Con trai gọi anh trai thì dùng từ khác là "hyung".
@@ -10,8 +10,8 @@
 1|Trưởng nhóm BIGBANG là ai?|G-Dragon|Taeyang|Daesung|T.O.P|G-Dragon tên thật là Kwon Ji-yong.
 1|Phim Train to Busan kể về thảm hoạ gì?|Dịch zombie|Động đất|Sóng thần|Núi lửa|Phần lớn phim diễn ra trên chuyến tàu từ Seoul đi Busan.
 1|Trong Hậu duệ mặt trời, nam chính Yoo Si-jin làm nghề gì?|Quân nhân|Bác sĩ|Luật sư|Đầu bếp|Nữ chính Kang Mo-yeon mới là bác sĩ.
-1|Nhóm TWICE có mấy thành viên?|9|5|7|12|Nhóm được lập từ chương trình Sixteen năm 2015.
-1|Hanbok là gì?|Trang phục truyền thống|Món canh kim chi|Võ cổ truyền|Nhà gỗ kiểu xưa|Nhà truyền thống của Hàn Quốc gọi là hanok.
+1|Khi ra mắt năm 2015, TWICE có mấy thành viên?|9|5|7|12|Nhóm được lập từ chương trình Sixteen năm 2015.
+1|Hanbok là gì?|Trang phục truyền thống|Món canh kim chi|Võ thuật cổ truyền|Nhà gỗ truyền thống|Nhà truyền thống của Hàn Quốc gọi là hanok.
 1|Phim Nàng Dae Jang Geum lấy bối cảnh ở đâu?|Hoàng cung Joseon|Bệnh viện Seoul|Làng chài Busan|Trường học Jeju|Nhân vật chính từ phụ bếp trong cung trở thành nữ thầy thuốc của vua.
 1|Ba cô gái trong KPop Demon Hunters (2025) thuộc nhóm nhạc nào?|HUNTR/X|Saja Boys|BLACKPINK|NewJeans|Saja Boys là nhóm nhạc đối thủ, gồm toàn quỷ giả dạng.
 1|Trong nhóm nhạc K-pop, "maknae" là ai?|Em út|Trưởng nhóm|Quản lý|Người nhảy giỏi nhất|Trưởng nhóm thì gọi là "leader".
@@ -42,7 +42,7 @@
 2|Ai viết kịch bản và đạo diễn Squid Game?|Hwang Dong-hyuk|Bong Joon-ho|Yeon Sang-ho|Na Hong-jin|Yeon Sang-ho là đạo diễn của Train to Busan.
 2|Trong Nữ luật sư kỳ lạ Woo Young-woo, cô luật sư mê loài vật nào?|Cá voi|Mèo|Chim cánh cụt|Voi|Mỗi khi nghĩ ra ý hay, cô lại tưởng tượng thấy cá voi.
 3|Nhóm K-pop nào đầu tiên có album đứng số 1 Billboard 200?|BTS|BIGBANG|EXO|Super Junior|Đó là album Love Yourself: Tear năm 2018.
-3|Nhóm K-pop nào là nghệ sĩ chính ở Coachella 2023?|BLACKPINK|TWICE|ITZY|aespa|Đây là lần đầu một nghệ sĩ Hàn Quốc diễn chính ở lễ hội này.
+3|Nhóm K-pop nào là nghệ sĩ chính ở Coachella 2023?|BLACKPINK|Red Velvet|TWICE|LE SSERAFIM|Đây là lần đầu một nghệ sĩ Hàn Quốc diễn chính ở lễ hội này.
 3|Youn Yuh-jung đoạt giải Oscar nhờ phim nào?|Minari|Parasite|Okja|Burning|Bà là diễn viên Hàn Quốc đầu tiên thắng Oscar diễn xuất.
 3|Ai là đạo diễn phim Oldboy (2003)?|Park Chan-wook|Bong Joon-ho|Kim Jee-woon|Lee Chang-dong|Phim đoạt giải Grand Prix tại Cannes 2004.
 3|Giải thưởng tối đa trong Squid Game mùa 1 là bao nhiêu won?|45,6 tỷ|4,56 tỷ|10 tỷ|100 tỷ|Mỗi người chơi trị giá 100 triệu won, có tất cả 456 người.

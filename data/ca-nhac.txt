@@ -5,7 +5,7 @@
 1|Ai được gọi là "Vua nhạc pop"?|Michael Jackson|Elvis Presley|Freddie Mercury|Prince|Elvis Presley được gọi là "Vua nhạc rock and roll".
 1|Nhóm nhạc BTS đến từ nước nào?|Hàn Quốc|Nhật Bản|Trung Quốc|Thái Lan|Nhóm có 7 thành viên, ra mắt năm 2013.
 1|Đàn bầu có mấy dây?|1|2|4|16|Vì vậy đàn bầu còn được gọi là độc huyền cầm.
-1|Ca khúc Lạc trôi là của ca sĩ nào?|Sơn Tùng M-TP|Đen Vâu|Soobin|Erik|Ca khúc ra mắt ngày đầu năm 2017.
+1|Ca khúc Lạc trôi là của ca sĩ nào?|Sơn Tùng M-TP|Noo Phước Thịnh|Đen Vâu|Trúc Nhân|Ca khúc ra mắt ngày đầu năm 2017.
 1|Đàn violin có mấy dây?|4|6|5|3|Bốn dây được lên theo các nốt Sol, Rê, La, Mi.
 1|Ban nhạc The Beatles đến từ nước nào?|Anh|Mỹ|Úc|Ireland|Bốn thành viên đều quê ở Liverpool.
 1|Nhóm BLACKPINK có mấy thành viên?|4|5|7|9|Gồm Jisoo, Jennie, Rosé và Lisa.
@@ -27,7 +27,7 @@
 3|Album Thriller của Michael Jackson phát hành năm nào?|1982|1979|1987|1991|Đây là một trong những album bán chạy nhất mọi thời đại.
 3|Thuật ngữ Allegro trong bản nhạc nghĩa là gì?|Nhanh|Chậm|To dần|Nhỏ dần|To dần là crescendo, nhỏ dần là diminuendo.
 3|Ca khúc Nhạc rừng là của nhạc sĩ nào?|Hoàng Việt|Xuân Hồng|Phan Huỳnh Điểu|Trần Hoàn|Hoàng Việt cũng là tác giả bài Tình ca.
-3|Đàn T'rưng truyền thống được làm chủ yếu từ gì?|Ống tre nứa|Đồng|Gỗ mít|Đá|T'rưng là nhạc cụ của các dân tộc Tây Nguyên. Đàn làm bằng đá là đàn đá.
+3|Đàn T'rưng truyền thống được làm chủ yếu từ gì?|Ống tre nứa|Đồng thau|Gỗ mít|Đá núi lửa|T'rưng là nhạc cụ của các dân tộc Tây Nguyên. Đàn làm bằng đá là đàn đá.
 3|Ca khúc Imagine là của ai?|John Lennon|Paul McCartney|Bob Dylan|George Harrison|Bài hát ra năm 1971, sau khi The Beatles tan rã.
 1|Đàn tranh Việt Nam loại phổ biến có bao nhiêu dây?|16|4|6|24|Vì vậy đàn còn được gọi là đàn thập lục.
 1|Ca khúc Baby Shark nổi tiếng nói về con gì?|Cá mập|Cá voi|Cá heo|Bạch tuộc|Bản của Pinkfong từng là video nhiều lượt xem nhất YouTube.

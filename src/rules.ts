@@ -1,6 +1,9 @@
 // Luật chơi, toán thuần, không đụng tới mạng hay giao diện. Có test ở tests/rules.test.ts.
 // Không máy nào làm trọng tài: mỗi máy tự tính ra trận đang ở đâu từ trạng thái của mọi người, nên cùng dữ liệu thì cùng kết quả.
 
+declare const __VER__: string;
+/** Mã bản game, tính từ luật và nội dung lúc đóng gói. Hai máy khác mã thì không chơi chung được. */
+export const VER = typeof __VER__ === 'string' ? __VER__ : 'thu';
 export type Level = 1 | 2 | 3;
 /** a: đáp án đúng, w: ba đáp án sai, e: giải thích */
 export interface Q { id: string; t: string; l: Level; q: string; a: string; w: [string, string, string]; e: string }
@@ -63,12 +66,16 @@ export const losers = (rows: Row[]) => { const low = Math.min(...rows.map(r => r
 export function dare(m: Match, u: string, spin: number) { const n = m.dares.length; if (!n || spin < 1) return ''; const first = Math.floor(hash(m.id + '/dare/' + u) * n); return m.dares[spin < 2 || n < 2 ? first : (first + 1 + Math.floor(hash(m.id + '/dare2/' + u) * (n - 1))) % n]; }
 
 /* ---------- Dựng một trận ---------- */
+const words = (s: string) => new Set(s.toLowerCase().replace(/[^\p{L}\d ]/gu, '').split(' ').filter(x => x.length > 1));
+/** Hai câu hỏi gần như một, chỉ khác năm hay tên: không cho ra chung một trận. */
+export function alike(a: string, b: string) { const x = words(a), y = words(b); let n = 0; for (const w of x) if (y.has(w)) n++; return n / (x.size + y.size - n) > .6; }
 export interface Setup { id: string; at: number; ps: Seat[]; count: number; topics: string[]; /** câu có sẵn */ pool: Q[]; /** câu import */ extra: Q[]; /** chỉ dùng câu import */ only: boolean; /** câu tự soạn của từng người */ own: Record<string, Q[]>; dares: string[]; seen: ReadonlySet<string>; rnd?: () => number }
 export function build(o: Setup): Match {
   const rnd = o.rnd ?? Math.random, mix = <T,>(a: T[]) => { const b = [...a]; for (let k = b.length - 1; k > 0; k--) { const j = Math.floor(rnd() * (k + 1)); [b[k], b[j]] = [b[j], b[k]]; } return b; };
   const pool = mix([...(o.only && o.extra.length ? [] : o.pool.filter(q => !o.topics.length || o.topics.includes(q.t))), ...o.extra]), used = new Set<string>(), times: Record<string, number> = {};
   // ưu tiên: đúng độ khó, chưa ra lần nào, chủ đề ít xuất hiện nhất
-  const take = (l: Level) => { let best: Q | null = null, cost = 1e9; for (const q of pool) { if (used.has(q.id)) continue; const c = Math.abs(q.l - l) * 1000 + (o.seen.has(q.id) ? 100 : 0) + (times[q.t] ?? 0); if (c < cost) { cost = c; best = q; } } if (best) { used.add(best.id); times[best.t] = (times[best.t] ?? 0) + 1; } return best; };
+  const got: string[] = [], find = (l: Level, not: Set<string>) => { let best: Q | null = null, cost = 1e9; for (const q of pool) { if (used.has(q.id) || not.has(q.id)) continue; const c = Math.abs(q.l - l) * 1000 + (o.seen.has(q.id) ? 100 : 0) + (times[q.t] ?? 0); if (c < cost) { cost = c; best = q; } } return best; };
+  const take = (l: Level) => { const not = new Set<string>(); let best = find(l, not); while (best && got.some(x => alike(x, best!.q))) { not.add(best.id); best = find(l, not); } best ??= find(l, new Set()); if (best) { got.push(best.q); used.add(best.id); times[best.t] = (times[best.t] ?? 0) + 1; } return best; };
   const n3 = Math.floor(o.count / 3), n2 = Math.floor((o.count - n3) / 2), main: Item[] = []; for (const [l, n] of [[1, o.count - n3 - n2], [2, n2], [3, n3]] as [Level, number][]) for (let k = 0; k < n; k++) { const q = take(l); if (q) main.push(q); }
   main.sort((a, b) => a.l - b.l);
   // câu đố nhau: mỗi người góp số câu bằng nhau, xen đều vào giữa trận

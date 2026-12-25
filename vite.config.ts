@@ -1,2 +1,4 @@
-import { defineConfig } from 'vite';
-export default defineConfig({ base: './', build: { chunkSizeWarningLimit: 900, assetsInlineLimit: 0 } });
+import { defineConfig } from 'vite'; import { createHash } from 'node:crypto'; import { readFileSync, readdirSync } from 'node:fs';
+// Mã bản: đổi khi luật, câu đố hay bộ câu hỏi đổi. Chỉ sửa giao diện thì giữ nguyên, hai máy vẫn chơi chung được.
+const files = ['rules', 'sync', 'escape', 'maze', 'bank', 'clues', 'mate'].map(f => `src/${f}.ts`).concat(...['src/rooms', 'data'].map(d => readdirSync(d).sort().map(f => d + '/' + f))), h = createHash('sha256'); for (const f of files) h.update(readFileSync(f)); const ver = h.digest('hex').slice(0, 10);
+export default defineConfig({ base: './', define: { __VER__: JSON.stringify(ver) }, plugins: [{ name: 'ma-ban', generateBundle() { this.emitFile({ type: 'asset', fileName: 'ban.txt', source: ver }); } }], build: { chunkSizeWarningLimit: 900, assetsInlineLimit: 0 } });

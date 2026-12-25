@@ -3,7 +3,7 @@
 1|Thành phố nào được gọi là "thành phố ngàn hoa"?|Đà Lạt|Hải Phòng|Vũng Tàu|Cần Thơ|Đà Lạt nằm trên cao nguyên Lâm Viên, khí hậu mát quanh năm.
 1|Chùa Một Cột nằm ở thành phố nào?|Hà Nội|Huế|TP.HCM|Đà Nẵng|Chùa có từ thời vua Lý Thái Tông.
 1|Tháp Eiffel nằm ở thành phố nào?|Paris|London|Rome|Berlin|Tháp hoàn thành năm 1889.
-1|Cầu Vàng có đôi bàn tay khổng lồ nâng đỡ nằm ở đâu?|Bà Nà Hills, Đà Nẵng|Sa Pa, Lào Cai|Phú Quốc|Đà Lạt|Cầu mở cửa đón khách năm 2018.
+1|Cầu Vàng có đôi bàn tay khổng lồ nâng đỡ nằm ở đâu?|Bà Nà Hills, Đà Nẵng|Fansipan, Lào Cai|Hòn Thơm, Phú Quốc|Langbiang, Lâm Đồng|Cầu mở cửa đón khách năm 2018.
 1|Chợ nổi Cái Răng nằm ở đâu?|Cần Thơ|An Giang|Cà Mau|Đồng Tháp|Người bán treo hàng lên cây sào để khách nhìn thấy từ xa.
 1|Tượng Nữ thần Tự do nằm ở thành phố nào?|New York|Los Angeles|Chicago|Paris|Tượng là món quà của người Pháp tặng nước Mỹ.
 1|Phố cổ Hội An nổi tiếng với loại đèn nào?|Đèn lồng|Đèn kéo quân|Đèn dầu|Đèn neon|Phố cổ thuộc tỉnh Quảng Nam cũ, nay là thành phố Đà Nẵng.
@@ -29,7 +29,7 @@
 2|Opera House hình cánh buồm là biểu tượng của thành phố nào?|Sydney|Melbourne|Singapore|Auckland|Người thiết kế là kiến trúc sư Đan Mạch Jørn Utzon.
 2|Thành phố nào nằm trên cả hai châu lục Á và Âu?|Istanbul|Cairo|Moscow|Athens|Eo biển Bosphorus chia thành phố thành hai phần.
 2|Thành phố Venice của Ý nổi tiếng với phương tiện nào?|Thuyền gondola|Xe ngựa|Tàu điện ngầm|Cáp treo|Thành phố nằm trên hơn 100 hòn đảo nhỏ.
-2|Tượng Chúa Cứu Thế dang tay nhìn xuống thành phố nào của Brazil?|Rio de Janeiro|São Paulo|Brasília|Salvador|Tượng đặt trên đỉnh núi Corcovado.
+2|Tượng Chúa Cứu Thế dang tay nhìn xuống thành phố nào của Brazil?|Rio de Janeiro|São Paulo|Belo Horizonte|Porto Alegre|Tượng đặt trên đỉnh núi Corcovado.
 2|Cột cờ Lũng Cú nằm ở tỉnh nào sau sáp nhập năm 2025?|Tuyên Quang|Cao Bằng|Lạng Sơn|Lào Cai|Trước đó nơi này thuộc tỉnh Hà Giang.
 2|Nước nào có nhiều người đến thăm nhất thế giới nhiều năm liền?|Pháp|Mỹ|Ý|Nhật Bản|Năm 2024, nước này đón khoảng 100 triệu lượt khách quốc tế.
 2|Cực Nam trên đất liền của Việt Nam nằm ở tỉnh nào?|Cà Mau|An Giang|Vĩnh Long|Đồng Tháp|Nơi này có biểu tượng con thuyền ở Đất Mũi.

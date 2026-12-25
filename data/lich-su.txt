@@ -1,7 +1,7 @@
 # Lịch sử
 1|Ai chỉ huy chiến thắng trên sông Bạch Đằng năm 938?|Ngô Quyền|Lê Hoàn|Trần Hưng Đạo|Lý Thường Kiệt|Ngô Quyền cho đóng cọc gỗ dưới lòng sông, đánh tan quân Nam Hán.
 1|Hai Bà Trưng khởi nghĩa chống ách đô hộ của triều đại nào?|Nhà Hán|Nhà Tống|Nhà Minh|Nhà Thanh|Cuộc khởi nghĩa nổ ra năm 40, chống nhà Đông Hán và thái thú Tô Định.
-1|Tuyên ngôn Độc lập 2/9/1945 được đọc ở đâu?|Quảng trường Ba Đình|Bến Nhà Rồng|Dinh Độc Lập|Kinh thành Huế|Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập, khai sinh nước Việt Nam Dân chủ Cộng hòa.
+1|Tuyên ngôn Độc lập 2/9/1945 được đọc ở đâu?|Quảng trường Ba Đình|Bến cảng Nhà Rồng|Nhà hát Lớn Hà Nội|Hoàng thành Huế|Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập, khai sinh nước Việt Nam Dân chủ Cộng hòa.
 1|Nhà nước của các Vua Hùng có tên là gì?|Văn Lang|Âu Lạc|Đại Việt|Vạn Xuân|Âu Lạc là nhà nước của An Dương Vương, ra đời sau Văn Lang.
 1|Vua Quang Trung có tên thật là gì?|Nguyễn Huệ|Nguyễn Ánh|Nguyễn Nhạc|Nguyễn Trãi|Nguyễn Nhạc là anh của ông, còn Nguyễn Ánh là vua Gia Long.
 1|Chiến thắng Điện Biên Phủ diễn ra năm nào?|1954|1945|1968|1975|Chiến dịch kéo dài 56 ngày đêm, kết thúc ngày 7/5/1954.
@@ -31,7 +31,7 @@
 3|Chiến thắng Ngọc Hồi - Đống Đa diễn ra vào Tết năm nào?|1789|1771|1785|1802|Vua Quang Trung đánh tan quân Thanh vào Tết Kỷ Dậu. Năm 1785 là trận Rạch Gầm - Xoài Mút.
 1|Bác Hồ sinh ở tỉnh nào?|Nghệ An|Hà Tĩnh|Thanh Hoá|Quảng Bình|Bác sinh ngày 19 tháng 5 năm 1890.
 1|Thánh Gióng cưỡi con vật gì ra trận?|Ngựa sắt|Voi trắng|Hổ vàng|Rồng lửa|Khi gậy sắt gãy, Gióng nhổ tre đánh giặc.
-1|Trần Hưng Đạo nổi tiếng nhờ thắng quân xâm lược nào?|Mông - Nguyên|Nhà Minh|Nhà Thanh|Nhà Hán|Ông là tác giả Hịch tướng sĩ.
+1|Trần Hưng Đạo nổi tiếng nhờ thắng quân xâm lược nào?|Mông - Nguyên|Nhà Minh|Nam Hán|Nhà Thanh|Ông là tác giả Hịch tướng sĩ.
 1|Con tàu nào chìm năm 1912 sau khi đâm phải băng trôi?|Titanic|Lusitania|Bismarck|Mayflower|Tàu chìm ngay trong chuyến đi đầu tiên.
 1|Ai là người đầu tiên đặt chân lên Mặt Trăng?|Neil Armstrong|Yuri Gagarin|Buzz Aldrin|John Glenn|Yuri Gagarin là người đầu tiên bay vào vũ trụ.
 1|Các vị vua Ai Cập cổ đại được gọi là gì?|Pharaoh|Sultan|Sa hoàng|Shogun|Nhiều vị được ướp xác và chôn trong lăng mộ lớn.

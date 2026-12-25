@@ -64,6 +64,7 @@ form{display:flex;gap:8px}form input{flex:1;border:2px solid #9bcdf2;background:
 .reel{height:74px;overflow:hidden;background:var(--night);border-radius:20px;position:relative}.reel div div{height:74px;display:grid;place-items:center;text-align:center;color:#fff;font-weight:600;font-size:17px;line-height:1.25;padding:0 18px}
 .two{display:grid;grid-template-columns:1fr 1.5fr;gap:10px}.alt{border-radius:28px;background:#cfeaff;font-weight:700;min-height:58px}
 .facts{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;font-size:13px;color:#335c8d;line-height:1.3}.facts b{display:block;font:800 17px "Unbounded Variable";color:var(--night)}
+#stale{position:fixed;left:12px;right:12px;top:calc(10px + env(safe-area-inset-top));margin:auto;max-width:440px;z-index:13;display:flex;align-items:center;gap:10px;background:var(--gold);color:var(--night);border-radius:20px;padding:10px 12px 10px 18px;font-size:15px;font-weight:600;box-shadow:0 6px 20px #0006}#stale[hidden]{display:none}#stale span{flex:1}#stale button{background:var(--night);color:#fff;border-radius:16px;min-height:44px;padding:0 16px;font-weight:700}
 #toast{position:fixed;left:50%;top:64px;transform:translateX(-50%);background:var(--night);padding:10px 18px;border-radius:22px;z-index:12;font-size:15px;opacity:0;pointer-events:none;width:max-content;max-width:90vw}
 .fly{position:fixed;font-size:44px;pointer-events:none;z-index:11;left:0;top:0}
 @media(max-height:720px){.dock{gap:10px;padding-block:12px}.pad .a{height:92px}.q{min-height:92px;padding-block:12px 14px}.bar{padding-block:8px 10px}.logo{padding-top:10px}.logo h1 b{font-size:42px}}
@@ -170,3 +171,4 @@ form{display:flex;gap:8px}form input{flex:1;border:2px solid #9bcdf2;background:
 .faces:not(.nine):has(>:nth-child(6)){display:grid;grid-template-columns:repeat(3,1fr)}.faces:not(.nine):has(>:nth-child(7)){grid-template-columns:repeat(4,1fr)}
 .logo h1 b.xl{font-size:clamp(23px,6.9vw,54px)!important;line-height:1.3;padding-inline:52px;text-wrap:balance}@media(min-width:900px){.logo h1 b.xl{padding-inline:0}}
 .slots svg[viewBox="0 0 48 48"] path{fill:var(--gold)}
+#sb>#lgo,#sb>.two:has(#lgo){position:sticky;bottom:6px;z-index:2}

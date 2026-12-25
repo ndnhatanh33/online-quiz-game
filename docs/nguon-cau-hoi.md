@@ -391,6 +391,8 @@ File này do `npm run questions` viết ra, đừng sửa tay. Sửa ở `docs/n
 | 60 | Trò chơi nào thắng Game of the Year tại The Game Awards 2024? | Astro Bot | [en.wikipedia.org](<https://en.wikipedia.org/wiki/The_Game_Awards_2024>) |  |
 | 61 | Ai là tác giả bộ truyện kinh dị Uzumaki (Vòng xoáy)? | Junji Ito | [en.wikipedia.org](<https://en.wikipedia.org/wiki/Uzumaki>) |  |
 | 62 | Trong truyện tranh Nhật, thể loại "shonen" chủ yếu dành cho ai? | Con trai tuổi thiếu niên | [en.wikipedia.org](<https://en.wikipedia.org/wiki/Sh%C5%8Dnen_manga>) |  |
+| 63 | Trò chơi nào thắng Game of the Year tại The Game Awards 2026? | Grand Theft Auto VI | [gematsu.com](<https://gematsu.com/2026/12/the-game-awards-2026-winners-announced>) |  |
+| 64 | Giải Chung kết Thế giới Liên Minh Huyền Thoại 2026 do đội nào vô địch? | Bilibili Gaming | [dotesports.com](<https://dotesports.com/league-of-legends/news/blg-win-worlds-championship-2026>) |  |
 
 ## Giải trí
 
@@ -517,7 +519,7 @@ File này do `npm run questions` viết ra, đừng sửa tay. Sửa ở `docs/n
 | 9 | Trưởng nhóm BIGBANG là ai? | G-Dragon | [en.wikipedia.org](<https://en.wikipedia.org/wiki/G-Dragon>) |  |
 | 10 | Phim Train to Busan kể về thảm hoạ gì? | Dịch zombie | [en.wikipedia.org](<https://en.wikipedia.org/wiki/Train_to_Busan>) |  |
 | 11 | Trong Hậu duệ mặt trời, nam chính Yoo Si-jin làm nghề gì? | Quân nhân | [en.wikipedia.org](<https://en.wikipedia.org/wiki/Descendants_of_the_Sun>) |  |
-| 12 | Nhóm TWICE có mấy thành viên? | 9 | [en.wikipedia.org](<https://en.wikipedia.org/wiki/Twice>) |  |
+| 12 | Khi ra mắt năm 2015, TWICE có mấy thành viên? | 9 | [en.wikipedia.org](<https://en.wikipedia.org/wiki/Twice>) |  |
 | 13 | Hanbok là gì? | Trang phục truyền thống | [en.wikipedia.org](<https://en.wikipedia.org/wiki/Hanbok>) |  |
 | 14 | Phim Nàng Dae Jang Geum lấy bối cảnh ở đâu? | Hoàng cung Joseon | [en.wikipedia.org](<https://en.wikipedia.org/wiki/Dae_Jang_Geum>) |  |
 | 15 | Ba cô gái trong KPop Demon Hunters (2025) thuộc nhóm nhạc nào? | HUNTR/X | [en.wikipedia.org](<https://en.wikipedia.org/wiki/KPop_Demon_Hunters>) |  |

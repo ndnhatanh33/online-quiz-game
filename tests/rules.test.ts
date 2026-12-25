@@ -1,5 +1,5 @@
 import test from 'node:test'; import assert from 'node:assert/strict';
-import { TOPICS, build, dare, halved, losers, newPlay, options, right, view, type Match, type Play, type Q } from '../src/rules.ts';
+import { alike, TOPICS, build, dare, halved, losers, newPlay, options, right, view, type Match, type Play, type Q } from '../src/rules.ts';
 const q = (i: number, l: 1 | 2 | 3 = 1, t = 'Lịch sử'): Q => ({ id: 'q' + i, t, l, q: 'Câu ' + i, a: 'đúng' + i, w: ['s1', 's2', 's3'], e: '' });
 const ps = [{ u: 'a', n: 'A', z: 0 }, { u: 'b', n: 'B', z: 1 }], mk = (items: any[], base = items.length, p = ps): Match => ({ id: 'm1', at: 1, ps: p, base, items, dares: ['x', 'y', 'z'] });
 const P = (m: Match, a: string, o: Partial<Play> = {}): Play => ({ ...newPlay(), a: Object.fromEntries([...a].map((c, i) => [i, c === '+' ? right(m, i) : (right(m, i) + 1) % 4]).filter((_, i) => a[i] !== '.')), ...o });
@@ -50,4 +50,11 @@ test('bị nhắc đủ lần mà không chốt: tiền về người kia nếu 
 test('ai đúng và nhanh hơn thì được thêm tiền', () => {
   const m = mk([q(1), q(2)]), at = (s: string, ms: number) => ({ ...P(m, s), ms: { 0: ms } }); let v = V(m, at('+', 3000), at('+', 5000)); assert.deepEqual(v.rows.map(r => r.score), [150, 100]); assert.ok(v.turns[0].a.fast && !v.turns[0].b.fast);
   v = V(m, at('-', 1000), at('+', 9000)); assert.deepEqual(v.rows.map(r => r.score), [0, 150]); v = V(m, at('+', 4000), at('+', 4000)); assert.deepEqual(v.rows.map(r => r.score), [150, 150]); v = V(m, at('-', 1), at('-', 2)); assert.deepEqual(v.rows.map(r => r.score), [0, 0]);
+});
+test('câu gần giống nhau không ra chung một trận', () => {
+  const ps = [{ u: 'a', n: 'A', z: 0 }, { u: 'b', n: 'B', z: 1 }], mk = (i: number, q: string) => ({ id: 'g' + i, t: 'A', l: (i % 3 + 1) as 1, q, a: 'đ', w: ['x', 'y', 'z'] as [string, string, string], e: '' });
+  assert.ok(alike('Đội nào vô địch World Cup 2018?', 'Đội nào vô địch World Cup 2026?')); assert.ok(!alike('Thủ đô của Úc là thành phố nào?', 'Ai vẽ bức Đêm đầy sao?'));
+  const pool = [...[2010, 2014, 2018, 2022, 2026].map((y, i) => mk(i, `Đội nào vô địch World Cup ${y}?`)), ...[...Array(40)].map((_, i) => mk(i + 5, `chuyện${i} vật${i} người${i}`))];
+  for (let k = 0; k < 60; k++) { const m = build({ id: 'x' + k, at: 1, ps, count: 20, topics: [], pool, extra: [], only: false, own: {}, dares: [], seen: new Set() }); assert.equal(m.items.length, 23); assert.ok(m.items.filter(i => i.q.includes('World Cup')).length < 2); }
+  const few = build({ id: 'x', at: 1, ps, count: 10, topics: [], pool: pool.slice(0, 5), extra: [], only: false, own: {}, dares: [], seen: new Set() }); assert.equal(few.items.length, 5, 'kho ít thì vẫn lấy');
 });

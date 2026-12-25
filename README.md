@@ -2,7 +2,7 @@
 
 Nhiều trò chơi chung qua một đường link, chạy trên trình duyệt điện thoại hoặc máy tính. Người chơi không cần tài khoản.
 
-- **Trở thành Tỷ phú**: đố vui cho 2 đến 8 người, có sẵn 1.000 câu hỏi thuộc 18 chủ đề.
+- **Trở thành Tỷ phú**: đố vui cho 2 đến 8 người, có sẵn hơn 1.000 câu hỏi thuộc 18 chủ đề.
 - **Escape room**: 2 người cùng phe giải đố để thoát. Có 6 phòng: *Thoát tàu*, *Vụ án biệt thự*, *Bệnh viện bỏ hoang* (có hù dọa), *Kim tự tháp*, *Lâu đài phù thủy*, *Đêm ở bảo tàng*.
 
 Chọn trò ở màn hình đầu. Đã vào phòng thì chủ phòng bấm **Đổi trò**.
@@ -39,9 +39,9 @@ Bấm **Đổi trò** rồi chọn phòng. Mỗi phòng có 4 đến 5 màn, ch�
 - Nội dung từng phòng ở `src/rooms/data.ts`, hình ở `src/rooms/art.ts`, cách ghép màn ở `src/rooms/build.ts`.
 - **Bệnh viện bỏ hoang** có hình và tiếng giật mình. Vào **Menu** để giảm hù dọa, chỉ ảnh hưởng máy của mình.
 
-## Thoát tàu
+## Luật chung và phòng Thoát tàu
 
-Vào phòng rồi chủ phòng chọn **Thoát tàu**. Đúng 2 người, chơi cùng phe: lục phòng, nhặt đồ, giải 4 màn để thoát khỏi con tàu hỏng. Mỗi chuyến đổi mật mã, chỗ giấu pin, luật của từng ổ khoá (ví dụ bấm ngược, công tắc ngược với đèn) và dạng đố của hai lớp két sắt.
+Mọi phòng dùng chung luật dưới đây. Đúng 2 người, chơi cùng phe: lục phòng, nhặt đồ, giải từng màn để thoát. Phòng 5 màn được thêm 1/4 thời gian. Riêng Thoát tàu, mỗi chuyến đổi mật mã, chỗ giấu pin, luật của từng ổ khoá (ví dụ bấm ngược, công tắc ngược với đèn) và dạng đố của hai lớp két sắt.
 
 | Mức | Thời gian |
 |---|---|
@@ -55,7 +55,7 @@ Mỗi máy tự chọn hình **2D** hoặc **3D** ở phòng chờ, hoặc trong
 
 ### Không có bạn chơi cùng
 
-Bấm **Chơi một mình** ở màn hình đầu, chọn **Thoát tàu**, rồi chọn:
+Bấm **Chơi một mình** ở màn hình đầu, chọn **Escape room**, rồi chọn:
 
 - **Cùng Máy:** máy ngồi bên kia (`src/mate.ts`). Chạm vào manh mối rồi bấm **Kể cho Máy**, hoặc gõ trong chat. Máy kể lại thứ nó thấy, làm phần bên nó và giữ cần cùng bạn. Ở màn chung phòng, máy chỉ giải giúp khi kẹt lâu (dễ 1 phút, vừa 2 phút, khó hơn 3 phút); nhắn "giúp" để máy làm ngay, "khoan" để máy đợi.
 - **Một mình:** bạn điều khiển cả hai nhân vật, bấm nút **Đổi** để qua lại. Cầu dao giữ một lúc thì tự chốt.
@@ -76,7 +76,7 @@ Máy theo đúng luật như người, nhưng chỉ nhắc bạn tối đa 2 l�
 
 ## Nói chuyện bằng mic
 
-Bấm nút mic ở phòng chờ, trong trận hoặc trong Thoát tàu (`src/voice.ts`). Mic luôn tắt khi vừa vào trang. Tiếng đi thẳng giữa các máy bằng WebRTC, có mã hóa, không qua máy chủ nào và không ghi lại. Mạng không cho nối thẳng thì game vẫn chơi được qua MQTT nhưng không nói chuyện được; muốn chạy trên mọi mạng phải thêm máy chủ TURN.
+Bấm nút mic ở phòng chờ, trong trận hoặc trong escape room (`src/voice.ts`). Mic luôn tắt khi vừa vào trang. Tiếng đi thẳng giữa các máy bằng WebRTC, có mã hóa, không qua máy chủ nào và không ghi lại. Mạng không cho nối thẳng thì game vẫn chơi được qua MQTT nhưng không nói chuyện được; muốn chạy trên mọi mạng phải thêm máy chủ TURN.
 
 ## Nhạc nền
 
@@ -99,6 +99,10 @@ Nhạc do game tự tạo bằng Web Audio, giai điệu soạn riêng nên khô
 1. Vào repo > **Settings** > **Pages** > **Build and deployment** > **Source** > chọn **GitHub Actions**.
 2. Merge code vào nhánh `main`.
 3. Vào tab **Actions**, chờ workflow **Đưa game lên GitHub Pages** xong. Link game hiện trong bước `deploy`.
+
+## Khi vừa cập nhật game
+
+Hai máy phải mở cùng một bản, nếu không câu đố sẽ khác nhau. Mỗi bản có một mã (`ban.txt`), tính từ luật, câu đố và bộ câu hỏi. Máy nào giữ bản cũ thì game báo và hiện nút **Tải lại**, chưa cho bắt đầu.
 
 ## Giới hạn
 

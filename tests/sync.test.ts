@@ -43,3 +43,7 @@ test('câu người kia đã gặp cũng được tránh', () => {
   const met = new Set(pool.slice(3, 33).map(q => q.id)); assert.deepEqual(new Set(unpack(pool, pack(pool, met))), met); assert.equal(pack(pool, new Set()), ''); assert.equal(okState({ u: 'zz', sn: '<b>' })?.sn ?? '', '');
   const n = new Net(), a = n.game('a', true), b = n.game('b'); b.recall(pack(pool, met)); run(n, a, b); assert.ok(go(a)); run(n, a, b); const own = a.match!.items.map(x => x.id); assert.ok(own.length >= 10); assert.ok(own.every(id => !met.has(id)), own.join()); assert.equal(b.me.sn, '');
 });
+test('khác bản game thì không bắt đầu, bản giống nhau thì chơi được', () => {
+  const n = new Net(), a = n.game('a', true), b = n.game('b'); b.me.b = 'banCu'; b.touch(); run(n, a, b); assert.deepEqual(a.odd().map(s => s.u), ['b']); assert.equal(go(a), false); assert.equal(a.embark(), false); b.me.b = a.me.b; b.touch(); run(n, a, b); assert.equal(a.odd().length, 0); assert.ok(a.embark()); run(n, a, b); assert.equal(b.run!.id, a.run!.id);
+  const s = n.stores.get('b')!, x = JSON.parse(s.get('game')!); x.run.b = 'banCu'; s.set('game', JSON.stringify(x)); n.box.clear(); const c = n.game('b'); assert.equal(c.run, null); assert.ok(c.lost);
+});

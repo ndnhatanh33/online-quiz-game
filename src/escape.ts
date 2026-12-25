@@ -1,12 +1,12 @@
 // Escape room "Tàu Con Giáp 12": luật thuần, không đụng giao diện hay mạng.
 // Mỗi chuyến sinh từ một seed nên hai máy tự ra cùng mật mã. Trạng thái là TỔNG việc đã làm của cả hai: gộp theo thứ tự nào cũng ra một kết quả.
-import { hash, type Seat } from './rules.ts'; import { GH, GW, START, maze } from './maze.ts'; import { buildRoom, type Def } from './rooms/build.ts'; import { roomOf } from './rooms/data.ts'; import { CLUES } from './clues.ts'; import { Rnd, make, type Kind, type Puzzle, type Theme } from './rooms/kit.ts';
+import { VER, hash, type Seat } from './rules.ts'; import { GH, GW, START, maze } from './maze.ts'; import { buildRoom, type Def } from './rooms/build.ts'; import { roomOf } from './rooms/data.ts'; import { CLUES } from './clues.ts'; import { Rnd, make, type Kind, type Puzzle, type Theme } from './rooms/kit.ts';
 
 export const MIN = 60000, TIME = [25 * MIN, 18 * MIN, 12 * MIN], BAD = 30000, TIP = MIN, TIPS = 3, MORE = 10 * MIN, HOLD = { pow: 1500, go: 3000 } as const, ELV = ['Dễ', 'Vừa', 'Khó'];
 export const STAGES = ['Khoang ngủ đông', 'Phòng máy', 'Phòng thuyền trưởng', 'Buồng lái'], SPLIT = [true, false, false, true];
 /** Chơi một mình: ghế thứ hai là nhân vật này, cũng do người chơi điều khiển. */
 export const TWIN = 'nhan-vat-2'; export const lone = (r: Run) => r.ps[1].u === TWIN;
-export interface Run { id: string; at: number; seed: number; /** mức */ d: number; /** căn phòng, 'tau' là Thoát tàu */ k: string; ps: Seat[] }
+export interface Run { id: string; at: number; seed: number; /** mức */ d: number; /** căn phòng, 'tau' là Thoát tàu */ k: string; ps: Seat[]; /** mã bản game: khác bản thì cùng seed vẫn ra câu đố khác */ b: string }
 export interface EPlay { /** việc đã làm; với "gửi đồ" là số lần gửi */ f: Record<string, number>; bad: number; tip: string[]; /** ms đã chơi */ ms: number; /** số lần xin thêm giờ */ ag: number; /** đang giữ cần nào */ h: string; /** ô đang đứng trong bãi thiên thạch */ pos: number; /** đang nhìn góc nào */ v: number; /** chỗ đứng trong bản 3D: x, z, hướng, nhân 100; null là đang chơi 2D */ xy: [number, number, number] | null; /** một mình: đang điều khiển nhân vật thứ hai */ sw: boolean; /** một mình: cầu dao nào đã chốt */ kp: string }
 export const newE = (): EPlay => ({ f: {}, bad: 0, tip: [], ms: 0, ag: 0, h: '', pos: -1, v: 0, xy: null, sw: false, kp: '' });
 
@@ -108,5 +108,5 @@ export function okE(v: unknown): EPlay {
   p.bad = int(o.bad, 0, 200); p.tip = [...new Set((Array.isArray(o.tip) ? o.tip : []).filter(t => typeof t === 'string' && isFlag(t)))].slice(0, TIPS) as string[]; p.ms = int(o.ms, 0, 1e8); p.ag = int(o.ag, 0, 50); p.h = ['pow0', 'pow1', 'go'].includes(o.h) ? o.h : ''; p.pos = int(o.pos, -1, GW * GH - 1); p.v = int(o.v, 0, 2); p.sw = o.sw === true; p.kp = ['pow0', 'pow1'].includes(o.kp) ? o.kp : ''; if (Array.isArray(o.xy) && o.xy.length === 3) p.xy = [int(o.xy[0], -800, 800), int(o.xy[1], -800, 800), int(o.xy[2], -315, 315)]; return p;
 }
 export function okRun(v: unknown, seat: (v: unknown) => Seat | null): Run | null {
-  const o = obj(v); if (!o || typeof o.id !== 'string' || !/^e[\w-]{1,23}$/.test(o.id) || typeof o.at !== 'number' || !Number.isFinite(o.at)) return null; const ps = (Array.isArray(o.ps) ? o.ps : []).slice(0, 2).map(seat).filter((p): p is Seat => !!p); if (ps.length !== 2 || ps[0].u === ps[1].u) return null; return { id: o.id, at: Math.max(0, o.at), seed: int(o.seed, 0, 4294967295), d: int(o.d, 0, 2), k: typeof o.k === 'string' && roomOf(o.k) ? o.k : 'tau', ps };
+  const o = obj(v); if (!o || typeof o.id !== 'string' || !/^e[\w-]{1,23}$/.test(o.id) || typeof o.at !== 'number' || !Number.isFinite(o.at)) return null; const ps = (Array.isArray(o.ps) ? o.ps : []).slice(0, 2).map(seat).filter((p): p is Seat => !!p); if (ps.length !== 2 || ps[0].u === ps[1].u || (o.b ?? '') !== VER) return null; return { b: VER, id: o.id, at: Math.max(0, o.at), seed: int(o.seed, 0, 4294967295), d: int(o.d, 0, 2), k: typeof o.k === 'string' && roomOf(o.k) ? o.k : 'tau', ps };
 }
