@@ -1,0 +1,2 @@
+import { readFileSync } from 'node:fs'; const [a, b] = ['a', 'b'].map(r => JSON.parse(readFileSync(`dist-test/online-${r}.json`, 'utf8'))); let bad = 0;
+for (const x of a) { const y = b.find(v => v.k === x.k), ok = x.ok && y.ok && x.result === y.result && x.money === y.money; if (!ok) bad++; console.log(ok ? 'ĐẠT ' : 'HỎNG', x.k, '|', x.path, '|', x.money, ok ? '' : `<> ${y.money} | ${x.error ?? ''} | ${y.error ?? ''}`); } process.exit(bad ? 1 : 0);
