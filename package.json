@@ -11,8 +11,11 @@
     "e2e": "node tests/e2e.mjs"
   },
   "dependencies": {
-    "@fontsource/be-vietnam-pro": "^5.3.1",
-    "@fontsource/phudu": "^5.3.1",
+    "@fontsource-variable/lexend": "^5.3.1",
+    "@fontsource-variable/unbounded": "^5.3.1",
+    "@phosphor-icons/web": "^2.1.2",
+    "canvas-confetti": "^1.9.4",
+    "gsap": "^3.15.1",
     "qrcode-generator": "^2.0.4",
     "read-excel-file": "^9.3.32"
   },
