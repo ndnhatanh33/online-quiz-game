@@ -262,7 +262,7 @@ File này do `npm run questions` viết ra, đừng sửa tay. Sửa ở `docs/n
 
 | # | Câu hỏi | Đáp án | Nguồn | Ghi chú |
 |---|---|---|---|---|
-| 1 | Vịnh Hạ Long thuộc tỉnh nào? | Quảng Ninh | [vi.wikipedia.org](<https://vi.wikipedia.org/wiki/V%E1%BB%8Bnh_H%E1%BA%A1_Long>) |  |
+| 1 | Vịnh Hạ Long thuộc tỉnh, thành nào? | Quảng Ninh | [vi.wikipedia.org](<https://vi.wikipedia.org/wiki/V%E1%BB%8Bnh_H%E1%BA%A1_Long>) |  |
 | 2 | Thành phố nào được gọi là "thành phố ngàn hoa"? | Đà Lạt | [vi.wikipedia.org](<https://vi.wikipedia.org/wiki/%C4%90%C3%A0_L%E1%BA%A1t>) |  |
 | 3 | Chùa Một Cột nằm ở thành phố nào? | Hà Nội | [vi.wikipedia.org](<https://vi.wikipedia.org/wiki/Ch%C3%B9a_M%E1%BB%99t_C%E1%BB%99t>) |  |
 | 4 | Tháp Eiffel nằm ở thành phố nào? | Paris | [en.wikipedia.org](<https://en.wikipedia.org/wiki/Eiffel_Tower>) |  |
@@ -299,20 +299,20 @@ File này do `npm run questions` viết ra, đừng sửa tay. Sửa ở `docs/n
 | 35 | Thành phố bị núi lửa Vesuvius vùi lấp năm 79 tên là gì? | Pompeii | [en.wikipedia.org](<https://en.wikipedia.org/wiki/Pompeii>) |  |
 | 36 | Hồ nước ngọt tự nhiên nổi tiếng của Bắc Kạn cũ, nay thuộc Thái Nguyên, tên là gì? | Hồ Ba Bể | [vi.wikipedia.org](<https://vi.wikipedia.org/wiki/H%E1%BB%93_Ba_B%E1%BB%83>) |  |
 | 37 | Côn Đảo, nơi có nhà tù thời thuộc địa, thuộc địa phương nào từ tháng 7/2025? | TP.HCM | [vi.wikipedia.org](<https://vi.wikipedia.org/wiki/C%C3%B4n_%C4%90%E1%BA%A3o>) |  |
-| 38 | Từ tháng 7/2025, Việt Nam có bao nhiêu tỉnh, thành? | 34 | [vi.wikipedia.org](<https://vi.wikipedia.org/wiki/T%E1%BB%89nh_th%C3%A0nh_Vi%E1%BB%87t_Nam>) |  |
+| 38 | Từ tháng 7/2025, Việt Nam có bao nhiêu tỉnh, thành? | 34 | [thuvienphapluat.vn](<https://thuvienphapluat.vn/banan/tin-tuc/danh-sach-09-thanh-pho-truc-thuoc-trung-uong-cua-viet-nam-tu-2092026-gom-nhung-thanh-pho-nao-53042.html>) |  |
 | 39 | Ruộng bậc thang Mù Cang Chải nay thuộc tỉnh nào? | Lào Cai | [vi.wikipedia.org](<https://vi.wikipedia.org/wiki/M%C3%B9_Cang_Ch%E1%BA%A3i>) |  |
 | 40 | Kinh đô nào của Việt Nam nằm ở Ninh Bình vào thế kỷ 10? | Hoa Lư | [vi.wikipedia.org](<https://vi.wikipedia.org/wiki/C%E1%BB%91_%C4%91%C3%B4_Hoa_L%C6%B0>) |  |
 | 41 | Thành nhà Hồ, di sản thế giới xây bằng đá lớn, ở tỉnh nào? | Thanh Hoá | [vi.wikipedia.org](<https://vi.wikipedia.org/wiki/Th%C3%A0nh_nh%C3%A0_H%E1%BB%93>) |  |
 | 42 | Công trình Petra khắc trong vách đá hồng ở nước nào? | Jordan | [en.wikipedia.org](<https://en.wikipedia.org/wiki/Petra>) |  |
 | 43 | Quốc gia nào có nhiều múi giờ nhất, tính cả lãnh thổ hải ngoại? | Pháp | [en.wikipedia.org](<https://en.wikipedia.org/wiki/Time_zone>) |  |
-| 44 | Sân bay quốc tế Long Thành được xây ở tỉnh nào? | Đồng Nai | [vi.wikipedia.org](<https://vi.wikipedia.org/wiki/S%C3%A2n_bay_qu%E1%BB%91c_t%E1%BA%BF_Long_Th%C3%A0nh>) |  |
+| 44 | Sân bay quốc tế Long Thành được xây ở địa phương nào? | Đồng Nai | [vi.wikipedia.org](<https://vi.wikipedia.org/wiki/S%C3%A2n_bay_qu%E1%BB%91c_t%E1%BA%BF_Long_Th%C3%A0nh>) |  |
 | 45 | Sa mạc nóng lớn nhất thế giới là sa mạc nào? | Sahara | [en.wikipedia.org](<https://en.wikipedia.org/wiki/Sahara>) |  |
 | 46 | Thủ đô nào nằm cao nhất thế giới so với mực nước biển? | La Paz | [en.wikipedia.org](<https://en.wikipedia.org/wiki/La_Paz>) |  |
 | 47 | Cung điện Potala, nơi ở cũ của Đạt Lai Lạt Ma, nằm ở thành phố nào? | Lhasa | [en.wikipedia.org](<https://en.wikipedia.org/wiki/Potala_Palace>) |  |
 | 48 | Quần đảo Galápagos, nơi gợi ý tưởng cho Darwin, thuộc nước nào? | Ecuador | [en.wikipedia.org](<https://en.wikipedia.org/wiki/Gal%C3%A1pagos_Islands>) |  |
 | 49 | Cánh đồng Chum với hàng nghìn chum đá cổ ở nước nào? | Lào | [en.wikipedia.org](<https://en.wikipedia.org/wiki/Plain_of_Jars>) |  |
 | 50 | Đường hầm Channel nối Anh với nước nào? | Pháp | [en.wikipedia.org](<https://en.wikipedia.org/wiki/Channel_Tunnel>) |  |
-| 51 | Di sản nào của Việt Nam được UNESCO ghi danh tháng 7/2025, gắn với vua Trần Nhân Tông? | Yên Tử – Vĩnh Nghiêm – Côn Sơn, Kiếp Bạc | [vi.wikipedia.org](<https://vi.wikipedia.org/wiki/Qu%E1%BA%A7n_th%E1%BB%83_di_t%C3%ADch_v%C3%A0_danh_th%E1%BA%AFng_Y%C3%AAn_T%E1%BB%AD_%E2%80%93_V%C4%A9nh_Nghi%C3%AAm_%E2%80%93_C%C3%B4n_S%C6%A1n_%E2%80%93_Ki%E1%BA%BFp_B%E1%BA%A1c>) |  |
+| 51 | Di sản nào của Việt Nam được UNESCO ghi danh tháng 7/2025, gắn với vua Trần Nhân Tông? | Yên Tử – Vĩnh Nghiêm – Côn Sơn, Kiếp Bạc | [vi.wikipedia.org](<https://vi.wikipedia.org/wiki/Qu%E1%BA%A7n_th%E1%BB%83_di_t%C3%ADch_v%C3%A0_danh_th%E1%BA%AFng_Y%C3%AAn_T%E1%BB%AD_%E2%80%93_V%C4%A9nh_Nghi%C3%AAm_%E2%80%93_C%C3%B4n_S%C6%A1n,_Ki%E1%BA%BFp_B%E1%BA%A1c>) |  |
 | 52 | Nước nào nằm lọt hoàn toàn trong lãnh thổ Nam Phi? | Lesotho | [en.wikipedia.org](<https://en.wikipedia.org/wiki/Lesotho>) |  |
 | 53 | Cánh đồng muối lớn nhất thế giới, Salar de Uyuni, ở nước nào? | Bolivia | [en.wikipedia.org](<https://en.wikipedia.org/wiki/Salar_de_Uyuni>) |  |
 | 54 | Chùa vàng Shwedagon là biểu tượng của nước nào? | Myanmar | [en.wikipedia.org](<https://en.wikipedia.org/wiki/Shwedagon_Pagoda>) |  |
@@ -322,7 +322,7 @@ File này do `npm run questions` viết ra, đừng sửa tay. Sửa ở `docs/n
 | 58 | Cầu Rồng biết phun lửa và phun nước nằm ở thành phố nào? | Đà Nẵng | [vi.wikipedia.org](<https://vi.wikipedia.org/wiki/C%E1%BA%A7u_R%E1%BB%93ng>) |  |
 | 59 | Hồ Gươm ở Hà Nội còn có tên là gì? | Hồ Hoàn Kiếm | [vi.wikipedia.org](<https://vi.wikipedia.org/wiki/H%E1%BB%93_Ho%C3%A0n_Ki%E1%BA%BFm>) |  |
 | 60 | Tháp nghiêng nổi tiếng nhất thế giới nằm ở thành phố nào? | Pisa | [en.wikipedia.org](<https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa>) |  |
-| 61 | Nước nào có nhiều hòn đảo nhất thế giới? | Thuỵ Điển | [en.wikipedia.org](<https://en.wikipedia.org/wiki/List_of_sovereign_states_by_number_of_islands>) |  |
+| 61 | Nước nào có nhiều hòn đảo nhất thế giới? | Thuỵ Điển | [worldatlas.com](<https://www.worldatlas.com/articles/which-countries-have-the-most-islands.html>) |  |
 | 62 | Vườn quốc gia nào được thành lập đầu tiên ở Việt Nam, năm 1962? | Cúc Phương | [vi.wikipedia.org](<https://vi.wikipedia.org/wiki/V%C6%B0%E1%BB%9Dn_qu%E1%BB%91c_gia_C%C3%BAc_Ph%C6%B0%C6%A1ng>) |  |
 
 ## Game & anime
@@ -498,7 +498,7 @@ File này do `npm run questions` viết ra, đừng sửa tay. Sửa ở `docs/n
 | 45 | Hoạ sĩ người Mỹ nổi tiếng với cách nhỏ, vẩy sơn lên vải là ai? | Jackson Pollock | [en.wikipedia.org](<https://en.wikipedia.org/wiki/Jackson_Pollock>) |  |
 | 46 | Bức Trường học Athens là của hoạ sĩ nào? | Raphael | [en.wikipedia.org](<https://en.wikipedia.org/wiki/The_School_of_Athens>) |  |
 | 47 | Bức Tự do dẫn dắt nhân dân là của ai? | Eugène Delacroix | [en.wikipedia.org](<https://en.wikipedia.org/wiki/Liberty_Leading_the_People>) |  |
-| 48 | Bức Vườn xuân Trung Nam Bắc, bảo vật quốc gia, là của ai? | Nguyễn Gia Trí | [vi.wikipedia.org](<https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Gia_Tr%C3%AD>) |  |
+| 48 | Bức Vườn xuân Trung Nam Bắc, bảo vật quốc gia, là của ai? | Nguyễn Gia Trí | [vietnamnews.vn](<https://vietnamnews.vn/life-style/519422/lacquer-masterpiece-damaged-by-improper-cleaning-experts.html>) |  |
 | 49 | Từ "fresco" chỉ kỹ thuật vẽ nào? | Vẽ trên vữa còn ướt | [en.wikipedia.org](<https://en.wikipedia.org/wiki/Fresco>) |  |
 | 50 | Bức tranh nào của Leonardo da Vinci được bán giá 450 triệu đô la năm 2017? | Salvator Mundi | [en.wikipedia.org](<https://en.wikipedia.org/wiki/Salvator_Mundi_(Leonardo)>) |  |
 
@@ -838,7 +838,7 @@ File này do `npm run questions` viết ra, đừng sửa tay. Sửa ở `docs/n
 | 31 | Trong Cô bé quàng khăn đỏ, con vật nào giả làm bà? | Sói | [en.wikipedia.org](<https://en.wikipedia.org/wiki/Little_Red_Riding_Hood>) |  |
 | 32 | Lọ Lem đánh rơi vật gì ở cung điện? | Chiếc giày | [en.wikipedia.org](<https://en.wikipedia.org/wiki/Cinderella>) |  |
 | 33 | Nàng Bạch Tuyết sống cùng mấy chú lùn? | 7 | [en.wikipedia.org](<https://en.wikipedia.org/wiki/Snow_White>) |  |
-| 34 | Trong truyện Thạch Sanh, chàng đánh tiếng gì khiến quân giặc xin hàng? | Đàn | [vi.wikipedia.org](<https://vi.wikipedia.org/wiki/Th%E1%BA%A1ch_Sanh_(truy%E1%BB%87n_c%E1%BB%95_t%C3%ADch)>) |  |
+| 34 | Trong truyện Thạch Sanh, chàng đánh tiếng gì khiến quân giặc xin hàng? | Đàn | [scov.gov.vn](<https://scov.gov.vn/ban-sac-van-hoa/giai-thich-thanh-ngu-tuc-ngu/nieu-com-thach-sanh.html>) |  |
 | 35 | Trong Rùa và Thỏ chạy thi, ai về nhất? | Rùa | [en.wikipedia.org](<https://en.wikipedia.org/wiki/The_Tortoise_and_the_Hare>) |  |
 | 36 | Chú gấu Winnie-the-Pooh mê ăn gì nhất? | Mật ong | [en.wikipedia.org](<https://en.wikipedia.org/wiki/Winnie-the-Pooh>) |  |
 | 37 | Chàng Aladdin có vật gì chứa thần đèn? | Cây đèn | [en.wikipedia.org](<https://en.wikipedia.org/wiki/Aladdin>) |  |
@@ -853,7 +853,7 @@ File này do `npm run questions` viết ra, đừng sửa tay. Sửa ở `docs/n
 | 46 | Chinh phụ ngâm nguyên tác chữ Hán là của ai? | Đặng Trần Côn | [vi.wikipedia.org](<https://vi.wikipedia.org/wiki/Chinh_ph%E1%BB%A5_ng%C3%A2m>) |  |
 | 47 | Ai viết tiểu thuyết Chiến tranh và hoà bình? | Lev Tolstoy | [en.wikipedia.org](<https://en.wikipedia.org/wiki/Leo_Tolstoy>) |  |
 | 48 | Tiểu thuyết Rừng Na Uy (1987) là của nhà văn Nhật nào? | Haruki Murakami | [en.wikipedia.org](<https://en.wikipedia.org/wiki/Norwegian_Wood_(novel)>) |  |
-| 49 | Ai là tác giả bài thơ Tây Tiến? | Quang Dũng | [vi.wikipedia.org](<https://vi.wikipedia.org/wiki/Quang_D%C5%A9ng>) |  |
+| 49 | Ai là tác giả bài thơ Tây Tiến? | Quang Dũng | [tienphong.vn](<https://tienphong.vn/Van-Hoa/109582/Am-huong-60-nam-cua-bai-tho-Tay-Tien.html>) |  |
 | 50 | Tiểu thuyết Frankenstein (1818) là của ai? | Mary Shelley | [en.wikipedia.org](<https://en.wikipedia.org/wiki/Frankenstein>) |  |
 
 ## Showbiz Việt

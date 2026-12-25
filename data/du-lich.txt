@@ -1,5 +1,5 @@
 # Du lịch
-1|Vịnh Hạ Long thuộc tỉnh nào?|Quảng Ninh|Khánh Hoà|Nghệ An|Cà Mau|UNESCO công nhận vịnh là di sản thiên nhiên thế giới từ năm 1994.
+1|Vịnh Hạ Long thuộc tỉnh, thành nào?|Quảng Ninh|Khánh Hoà|Nghệ An|Cà Mau|UNESCO công nhận vịnh là di sản thiên nhiên thế giới từ năm 1994.
 1|Thành phố nào được gọi là "thành phố ngàn hoa"?|Đà Lạt|Hải Phòng|Vũng Tàu|Cần Thơ|Đà Lạt nằm trên cao nguyên Lâm Viên, khí hậu mát quanh năm.
 1|Chùa Một Cột nằm ở thành phố nào?|Hà Nội|Huế|TP.HCM|Đà Nẵng|Chùa có từ thời vua Lý Thái Tông.
 1|Tháp Eiffel nằm ở thành phố nào?|Paris|London|Rome|Berlin|Tháp hoàn thành năm 1889.
@@ -36,20 +36,20 @@
 2|Thành phố bị núi lửa Vesuvius vùi lấp năm 79 tên là gì?|Pompeii|Carthage|Sparta|Troy|Tro núi lửa giữ lại gần như nguyên vẹn nhiều ngôi nhà.
 2|Hồ nước ngọt tự nhiên nổi tiếng của Bắc Kạn cũ, nay thuộc Thái Nguyên, tên là gì?|Hồ Ba Bể|Hồ Núi Cốc|Hồ Thác Bà|Hồ Tơ Nưng|Núi Cốc và Thác Bà là hồ nhân tạo, Tơ Nưng ở Gia Lai.
 2|Côn Đảo, nơi có nhà tù thời thuộc địa, thuộc địa phương nào từ tháng 7/2025?|TP.HCM|Cần Thơ|Khánh Hoà|Cà Mau|Trước đó Côn Đảo thuộc tỉnh Bà Rịa – Vũng Tàu.
-2|Từ tháng 7/2025, Việt Nam có bao nhiêu tỉnh, thành?|34|63|44|28|Trong đó có 6 thành phố và 28 tỉnh.
+2|Từ tháng 7/2025, Việt Nam có bao nhiêu tỉnh, thành?|34|63|44|28|Lúc đó có 6 thành phố và 28 tỉnh. Từ ngày 20/9/2026 là 9 thành phố và 25 tỉnh.
 2|Ruộng bậc thang Mù Cang Chải nay thuộc tỉnh nào?|Lào Cai|Sơn La|Lai Châu|Phú Thọ|Trước tháng 7/2025, nơi này thuộc tỉnh Yên Bái.
 3|Kinh đô nào của Việt Nam nằm ở Ninh Bình vào thế kỷ 10?|Hoa Lư|Cổ Loa|Phong Châu|Tây Đô|Vua Lý Thái Tổ dời đô từ đây ra Thăng Long năm 1010.
 3|Thành nhà Hồ, di sản thế giới xây bằng đá lớn, ở tỉnh nào?|Thanh Hoá|Nghệ An|Ninh Bình|Hà Tĩnh|Thành được xây năm 1397, chỉ trong khoảng 3 tháng.
 3|Công trình Petra khắc trong vách đá hồng ở nước nào?|Jordan|Israel|Ai Cập|Iran|Người Nabataean xây thành phố này.
 3|Quốc gia nào có nhiều múi giờ nhất, tính cả lãnh thổ hải ngoại?|Pháp|Nga|Mỹ|Trung Quốc|Pháp có 12 múi giờ, Nga và Mỹ cùng có 11.
-3|Sân bay quốc tế Long Thành được xây ở tỉnh nào?|Đồng Nai|Tây Ninh|Lâm Đồng|Vĩnh Long|Sân bay này được xây để giảm tải cho Tân Sơn Nhất.
+3|Sân bay quốc tế Long Thành được xây ở địa phương nào?|Đồng Nai|Tây Ninh|Lâm Đồng|Vĩnh Long|Đồng Nai lên thành phố trực thuộc trung ương từ ngày 30/4/2026.
 3|Sa mạc nóng lớn nhất thế giới là sa mạc nào?|Sahara|Gobi|Kalahari|Ả Rập|Nếu tính cả vùng lạnh khô, Nam Cực mới là sa mạc lớn nhất.
 3|Thủ đô nào nằm cao nhất thế giới so với mực nước biển?|La Paz|Quito|Kathmandu|Bogotá|La Paz của Bolivia nằm ở độ cao khoảng 3.600 m.
 3|Cung điện Potala, nơi ở cũ của Đạt Lai Lạt Ma, nằm ở thành phố nào?|Lhasa|Kathmandu|Thimphu|Ulaanbaatar|Cung điện cao 13 tầng, nằm trên một ngọn đồi.
 3|Quần đảo Galápagos, nơi gợi ý tưởng cho Darwin, thuộc nước nào?|Ecuador|Chile|Peru|Colombia|Darwin tới đây năm 1835 trên tàu Beagle.
 3|Cánh đồng Chum với hàng nghìn chum đá cổ ở nước nào?|Lào|Campuchia|Myanmar|Thái Lan|Di tích nằm ở tỉnh Xiêng Khoảng.
 3|Đường hầm Channel nối Anh với nước nào?|Pháp|Bỉ|Hà Lan|Ireland|Đường hầm dài khoảng 50 km, mở năm 1994.
-3|Di sản nào của Việt Nam được UNESCO ghi danh tháng 7/2025, gắn với vua Trần Nhân Tông?|Yên Tử – Vĩnh Nghiêm – Côn Sơn, Kiếp Bạc|Đền Trần Nam Định|Hoàng thành Thăng Long|Chùa Hương|Vua là người lập ra thiền phái Trúc Lâm.
+3|Di sản nào của Việt Nam được UNESCO ghi danh tháng 7/2025, gắn với vua Trần Nhân Tông?|Yên Tử – Vĩnh Nghiêm – Côn Sơn, Kiếp Bạc|Quần thể đền Trần – Phủ Dầy, Nam Định|Hoàng thành Thăng Long|Danh thắng Chùa Hương|Vua là người lập ra thiền phái Trúc Lâm.
 3|Nước nào nằm lọt hoàn toàn trong lãnh thổ Nam Phi?|Lesotho|Eswatini|Botswana|Namibia|Trên thế giới chỉ có thêm Vatican và San Marino như vậy, đều nằm trong nước Ý.
 3|Cánh đồng muối lớn nhất thế giới, Salar de Uyuni, ở nước nào?|Bolivia|Argentina|Chile|Peru|Khi có lớp nước mỏng, nơi này giống tấm gương khổng lồ.
 3|Chùa vàng Shwedagon là biểu tượng của nước nào?|Myanmar|Thái Lan|Sri Lanka|Lào|Chùa nằm ở thành phố Yangon.
