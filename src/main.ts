@@ -207,6 +207,8 @@ $('dim').onclick = e => { const b = (e.target as Element).closest<HTMLElement>('
 const esc2 = initEsc({ g: () => g, open, shut, sheet: () => sheet, toast, play, chat, menu, boom, calm, best: (d, ms) => { const k = g?.run?.k; d += bot ? g?.alone ? 6 : 3 : 0; const at = k && k !== 'tau' ? k + d : d; const b = db.get('esc-best') ?? {}; if (ms) { b[at] = ms; db.set('esc-best', b); } return typeof b[at] === 'number' ? b[at] : 0; }, begun: (r, sig) => { const m = db.get('esc-seen') ?? {}, l = (m[r.k] ?? []).filter((x: any) => x.id !== r.id); m[r.k] = [...l, { id: r.id, s: sig }].slice(-4); db.set('esc-seen', m); }, soft: () => db.get('esc-soft') === true, three, bot: () => g?.run && !g.alone ? bot?.mate ?? null : null });
 
 /* ---------- Vòng lặp ---------- */
+/* Vẽ lại giữa lúc ngón tay đang chạm thì nút bị thay và cú chạm mất. Đợi nhấc tay, tối đa 0,3 giây để nút nhấn giữ vẫn cập nhật. */
+let down = 0; const raise = () => setTimeout(() => { down = 0; }); addEventListener('pointerdown', () => { down = performance.now(); }, true); addEventListener('pointerup', raise, true); addEventListener('pointercancel', raise, true);
 let sig = '';
 function draw() {
   if (!g) return; const v = g.view(), s = g.run ? 'esc' : !v ? 'lobby' : v.stage === 'end' && !(shown.endsWith('ask') && until) ? 'end' : 'game';
@@ -220,7 +222,7 @@ function clock() {
 }
 function loop() {
   if (!g || stopped) return; bot?.tick(); g.tick(); const v = g.view(), k = JSON.stringify([g.match?.id, g.run && esc2.key(), v?.i, v?.stage, v?.wait, v?.rows.map(r => r.score), g.here().map(p => [p.u, p.n, p.z, p.own.length]), g.cfg(), g.boss(), g.me.p.f, g.plays().size, [...g.plays().values()].map(p => p.sp), v?.wait.filter(u => g!.canSkip(u)), !g.match && room!.connected(), extra.length, own.length, dares.length, v?.stage === 'ask' && [Math.ceil(g.cool() / 1000), g.nudges()]]);
-  if (k !== sig || until) { sig = k; draw(); } clock(); esc2.tick(); hear(); void wake();
+  if ((k !== sig || until) && !(down && performance.now() - down < 300)) { sig = k; draw(); } clock(); esc2.tick(); hear(); void wake();
 }
 addEventListener('resize', () => { if (g?.match && !$('game').hidden) bals(g.view()!, false); else if (!$('lobby').hidden) slide(zoo, false); });
 requestAnimationFrame(() => { slide(zoo, false); paint(); }); if (location.hash === '#may' && db.get('name')) solo(db.get('name'), false); else if (code && db.get('name')) void (async () => { const t = (await secret(code)).topic; if (db.get('room:' + t)) await enter(db.get('name'), false); })().catch(() => {});
