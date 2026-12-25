@@ -38,6 +38,27 @@ jobs:
         with:
           name: online-${{ matrix.role }}
           path: dist-test/online-*.json
+  chat:
+    strategy:
+      fail-fast: false
+      matrix:
+        rtc: ['1', '0']
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - run: npm i --no-save --ignore-scripts playwright && npx playwright install --with-deps --only-shell chromium
+      - run: node tests/online-chat.mjs
+        env:
+          RTC: ${{ matrix.rtc }}
+      - if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: chat-${{ matrix.rtc }}
+          path: dist-test/chat
   compare:
     needs: play
     if: always()
