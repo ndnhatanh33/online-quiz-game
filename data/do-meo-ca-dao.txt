@@ -1,0 +1,63 @@
+# Đố mẹo & ca dao
+1|Bánh gì nghe tên như đang di chuyển trên nước?|Bánh trôi|Bánh giò|Bánh cuốn|Bánh khoai|"Trôi" là di chuyển theo dòng nước, nhưng bánh thì vẫn nằm yên trên đĩa.
+1|Con gì càng bơi càng lùi?|Con tôm|Con cá chép|Con rùa|Con vịt|Tôm co bụng, quạt đuôi nên phóng ngược về phía sau.
+1|Con gì đầu bò, thân bò, đuôi bò mà không gọi là con bò?|Con bê|Con trâu|Con dê|Con ngựa|Bê là con của bò, nên bộ phận nào cũng là của bò.
+1|Đố mẹo: con gì trên đầu có bánh xe?|Con đường|Con ngựa|Con thuyền|Con sông|Xe chạy trên mặt đường, nên bánh xe ở trên con đường.
+1|Cái gì khi ta đi hay đứng thì nằm, khi ta nằm thì lại đứng?|Bàn chân|Cái bóng|Cái gối|Mái tóc|Khi nằm ngửa, bàn chân dựng lên theo chiều thẳng đứng.
+1|Đố mẹo: con gì đầu ở dưới nước, đuôi lại ở trên rừng?|Cá voi|Cá sấu|Hải cẩu|Rái cá|Chữ "cá" sống dưới nước, chữ "voi" ở trên rừng.
+1|Đố mẹo: cá nào kêu rất to?|Cá hú|Cá mập|Cá lóc|Cá rô|"Hú" cũng là hành động kêu to.
+1|Đố mẹo: làm sao để con cua có chín chân?|Đem nấu chín|Gắn thêm chân|Nuôi thật lâu|Cho đi thi chạy|"Chín" ở đây là chín trong nấu nướng, không phải số 9.
+1|Đố mẹo: khi nào 5 + 7 = 1?|Khi tính bằng tháng|Khi tính bằng mét|Khi tính bằng ký|Khi tính bằng giây|5 tháng cộng 7 tháng là 12 tháng, tức 1 năm.
+1|Tỉnh, thành nào của Việt Nam có tên ngắn nhất?|Huế|Hà Nội|Cà Mau|Lào Cai|Tên này chỉ có 1 tiếng, 3 chữ cái.
+1|Sầu riêng là vua trái cây, vậy quả nào hay được gọi là nữ hoàng?|Măng cụt|Dâu tây|Chôm chôm|Thanh long|Măng cụt vị ngọt thanh, cuống trông giống chiếc vương miện.
+1|Đố mẹo: vì sao con chó đi qua sông mà không bị ướt?|Vì sông đã đóng băng|Vì chó biết bay|Vì chó mặc áo mưa|Vì sông toàn cá|Mùa đông ở xứ lạnh, mặt sông đóng băng nên đi bộ qua được.
+1|Con vật nào hay được gọi vui là "gà đồng"?|Ếch|Chim cút|Vịt trời|Cua đồng|Thịt ếch dai, ngọt nên được ví như thịt gà.
+1|Tỉnh nào thuộc miền Đông Nam Bộ mà trong tên lại có chữ "Tây"?|Tây Ninh|Đồng Nai|Bình Dương|Hà Tây|Tây Ninh nay đã sáp nhập với Long An, vẫn giữ tên Tây Ninh.
+1|Đố mẹo: bệnh gì mà bác sĩ phải "bó tay"?|Gãy tay|Đau răng|Cảm cúm|Đau bụng|Tay gãy thì phải bó bột, tức là "bó tay" thật.
+1|Đố mẹo: quần gì rộng nhất?|Quần đảo|Quần bò|Quần đùi|Quần thụng|Quần đảo là nhóm nhiều hòn đảo ở gần nhau.
+1|Đố mẹo: xã nào đông dân nhất?|Xã hội|Xã giao|Xã tắc|Xã luận|Xã hội gồm tất cả mọi người.
+1|1 kg bông và 1 kg sắt, bên nào nặng hơn?|Nặng bằng nhau|Bông|Sắt|Không so được|Cả hai đều là 1 kg, chỉ khác là bông chiếm nhiều chỗ hơn.
+1|Tục ngữ: "Ăn quả nhớ kẻ..." gì?|Trồng cây|Bán hàng|Hái quả|Tưới nước|Câu này nhắc ta biết ơn người đã tạo ra thành quả.
+1|Tục ngữ: "Có công mài sắt, có ngày nên..." gì?|Kim|Dao|Vàng|Người|Câu này khuyên ta kiên trì thì sẽ thành công.
+1|Ca dao: "Bầu ơi thương lấy bí cùng", bầu và bí chung cái gì?|Một giàn|Một gốc|Một vườn|Một nồi|Câu sau là "Tuy rằng khác giống nhưng chung một giàn".
+2|Đố chữ: từ nào có 5 chữ cái mà lại có tới 9 chữ H?|Chính|Thanh|Khinh|Hoành|"Chính" tách ra thành "chín" và "H", tức là 9 chữ H.
+2|Đố chữ: ghép ký hiệu của hai nguyên tố Li và Ti thì được từ có nghĩa gì?|Rất nhỏ|Rất to|Rất nhanh|Rất nóng|"Li ti" là nhỏ xíu. Li là liti, Ti là titan.
+2|Con gì đầu rắn mình rùa, tên nhân thì thành 9, trừ thì bằng 0?|Con ba ba|Con cá sấu|Con lươn|Con thằn lằn|Ba nhân ba bằng 9, ba trừ ba bằng 0.
+2|Đố chữ: từ nào chỉ số 8, bỏ một chữ cái thì thành 12?|Tám|Bát|Chục|Tạ|Bỏ chữ "m" còn "tá", mà một tá là 12.
+2|Từ nào vừa có nghĩa là toà nhà nhiều tầng, vừa là món mì nổi tiếng của Hội An?|Cao lầu|Mì Quảng|Hoành thánh|Bánh vạc|Cao lầu theo nghĩa đen là "lầu cao".
+2|Đố mẹo: con hổ kiêu căng, coi thường mọi người thì gọi là gì?|Hổ phách|Hổ mang|Hổ cốt|Hổ tướng|"Làm phách" là ra vẻ ta đây. Hổ phách thật ra là nhựa cây hoá đá.
+2|Loài cá nào mang tên bộ phận của con voi?|Cá tai tượng|Cá bống tượng|Cá ngựa|Cá đuối|"Tượng" trong tiếng Hán Việt nghĩa là voi.
+2|Tên con vật nào viết xuôi hay viết ngược đều đọc như nhau?|Cóc|Ếch|Rùa|Mèo|Bỏ qua dấu thì c-o-c đọc từ bên nào cũng vậy.
+2|Đố chữ: số nào có 3 chữ cái, bỏ 1 chữ thì thành người cha?|Bốn|Hai|Sáu|Bảy|Bỏ chữ "n" thì còn "bố".
+2|Đố mẹo: cái gì trong tiếng Việt có nhiều chữ nhất?|Từ điển tiếng Việt|Bảng chữ cái|Tờ lịch|Tấm biển số nhà|Từ điển chứa hàng chục nghìn từ.
+2|Đố chữ: để nguyên là chim, thêm dấu hỏi thì thành chỗ người ra kẻ vào, là chữ gì?|Công|Cò|Yến|Sáo|Công là con chim công, thêm dấu hỏi thành "cổng".
+2|Đố chữ: từ nào vừa chỉ mùa nóng, vừa có nghĩa là thấp xuống?|Hạ|Hè|Đông|Lùn|Mùa hạ là mùa hè, hạ xuống là đưa xuống thấp.
+2|Đố mẹo: con trai ăn món gì xong thì không thèm ngắm con gái?|Hamburger|Pizza|Mì Ý|Gà rán|Đọc lên nghe như "hăm bơ gơ": "bơ" là lờ đi, "gơ" giống "girl".
+2|"Khuyển" trong tiếng Hán Việt là con gì?|Chó|Mèo|Gà|Lợn|Từ này có trong "cảnh khuyển", tức chó nghiệp vụ.
+2|Trong phim cổ trang, Thái tử được gọi là gì?|Điện hạ|Bệ hạ|Hoàng thượng|Nương nương|Hoàng thượng và Bệ hạ là để gọi vua.
+2|"Thanh cua" ăn lẩu thường được làm từ gì?|Thịt cá xay|Thịt cua|Thịt tôm|Đậu hũ|Đó là surimi, tức cá xay nhuyễn trộn tinh bột và gia vị.
+2|Hai chàng rể gọi là "cột chèo", vậy hai nàng dâu gọi là gì?|Chị em bạn dâu|Chị em họ|Thông gia|Chị em kết nghĩa|Thông gia là cách gọi giữa cha mẹ hai bên.
+2|Thành ngữ "nước đổ lá khoai" nói về chuyện gì?|Khuyên mãi mà không nghe|Trồng khoai bị úng|Mưa to gió lớn|Làm việc rất nhanh|Lá khoai trơn nên nước đổ vào là trôi tuột hết.
+2|Thành ngữ nào nói về việc trình bày cho người không hiểu, thật phí công?|Đàn gảy tai trâu|Ếch ngồi đáy giếng|Thầy bói xem voi|Trâu buộc ghét trâu ăn|Trâu không hiểu nhạc nên đánh đàn cho nó nghe là vô ích.
+2|"Ếch ngồi đáy giếng" chỉ người thế nào?|Hiểu biết ít mà tự mãn|Bơi rất giỏi|Thích ở một mình|Hay nói to|Từ đáy giếng, ếch chỉ thấy một mảnh trời nhỏ.
+2|Tục ngữ: "Một con ngựa đau, cả tàu..." làm sao?|Bỏ cỏ|Bỏ chạy|Ăn thêm|Ngủ yên|"Tàu" ở đây là chuồng ngựa. Câu này nói về tình đoàn kết.
+3|Đố chữ Hán Việt: từ nào để nguyên là chồng, thêm dấu nặng thành cha?|Phu|Thê|Mẫu|Tử|"Phu" là chồng, "phụ" là cha, như trong "phụ huynh".
+3|"Lộc" trong tiếng Hán Việt là tên con vật nào?|Hươu|Ngựa|Cọp|Dê|Vì vậy sừng hươu non còn gọi là lộc nhung.
+3|"Văn" trong tiếng Hán Việt còn là tên con vật nào?|Muỗi|Kiến|Bướm|Ve sầu|Chữ này khác với chữ "văn" trong văn chương.
+3|"Lư" trong tiếng Hán Việt là con vật nào?|Lừa|Lợn|Lạc đà|Báo|Ngưu là trâu, mã là ngựa, lư là lừa.
+3|"Phong" ngoài nghĩa là gió, còn là tên Hán Việt của con gì?|Ong|Chuồn chuồn|Đại bàng|Dơi|Hai chữ Hán khác nhau nhưng đọc giống nhau.
+3|Trong phim kiếm hiệp hay có "chưởng", chữ này nghĩa gốc là gì?|Lòng bàn tay|Ngón tay|Cánh tay|Nắm đấm|"Thủ" là tay, "chỉ" là ngón tay.
+3|Tên Hán Việt của gà tây là gì?|Hoả kê|Kim kê|Sơn kê|Thuỷ kê|Hoả kê nghĩa đen là "gà lửa".
+3|"Vụ" trong từ Hán Việt "vân vụ" nghĩa là gì?|Sương mù|Mưa đá|Cầu vồng|Sấm sét|"Vân" là mây, "vụ" là sương mù.
+3|"Chương ngư" trong tiếng Hán Việt là con gì?|Bạch tuộc|Cá mập|Cá voi|Cá ngựa|Tên có chữ "ngư" là cá, nhưng bạch tuộc không phải là cá.
+3|Con ruồi trong tiếng Hán Việt gọi là gì?|Dăng|Trùng|Điệp|Nghĩ|"Điệp" là bướm, "nghĩ" là kiến.
+3|Câu ví cầu Sài Gòn xưa "Nhất..., nhì Móng, tam Bông" nhắc tới cầu nào đứng đầu?|Cầu Chữ Y|Cầu Mống|Cầu Kiệu|Cầu Bình Lợi|Cả câu là "Nhất Y, nhì Móng, tam Bông, tứ Đường, ngũ Nghè, lục Lợi".
+3|Đố chữ: "tru" là tiếng miền Trung chỉ con trâu, thêm "râu" vào thì thành con gì?|Lợn|Chó|Gà|Dê|Chữ "u" thêm râu thành "ư": "trư" là con lợn.
+3|"Hắc ngư" là tên Hán Việt của con cá nào?|Cá lóc|Cá chép|Cá trê|Cá thu|"Hắc" là đen, "ngư" là cá.
+3|Ốc sên bò từ đáy giếng 10 m: ngày leo 3 m, đêm tụt 2 m. Ngày thứ mấy lên tới miệng giếng?|Ngày thứ 8|Ngày thứ 10|Ngày thứ 7|Ngày thứ 9|Sau 7 ngày đêm ốc ở mức 7 m, ngày thứ 8 leo thêm 3 m là tới.
+3|5 máy làm 5 món đồ hết 5 phút. 100 máy làm 100 món đồ hết bao lâu?|5 phút|100 phút|20 phút|1 phút|Mỗi máy cần 5 phút cho 1 món, nên 100 máy cùng làm cũng hết 5 phút.
+3|Vợt và bóng giá tổng cộng 110 nghìn. Vợt đắt hơn bóng 100 nghìn. Bóng giá bao nhiêu?|5 nghìn|10 nghìn|15 nghìn|20 nghìn|Bóng 5 nghìn, vợt 105 nghìn, cộng lại đúng 110 nghìn.
+3|Bèo mỗi ngày nở gấp đôi, ngày thứ 30 thì kín ao. Ngày nào bèo phủ nửa ao?|Ngày 29|Ngày 15|Ngày 20|Ngày 28|Hôm trước nửa ao, hôm sau gấp đôi là kín ao.
+3|"Vừa gà vừa chó, bó lại cho tròn, 36 con, 100 chân chẵn". Có bao nhiêu con gà?|22|14|18|24|22 con gà có 44 chân, 14 con chó có 56 chân, cộng lại là 100.
+3|Trong phòng có 6 người, ai cũng bắt tay nhau đúng một lần. Có bao nhiêu cái bắt tay?|15|30|12|36|Tính 6 nhân 5 rồi chia 2, vì mỗi cái bắt tay có hai người.
+3|Đố chữ: từ nào bỏ chữ đầu thành câu hỏi, bỏ chữ cuối thành câu trả lời?|Tai|Mắt|Mũi|Miệng|Bỏ "t" còn "ai" (hỏi người), bỏ "i" còn "ta" (tự nhận).

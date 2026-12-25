@@ -29,3 +29,23 @@
 3|Ca khúc Nhạc rừng là của nhạc sĩ nào?|Hoàng Việt|Xuân Hồng|Phan Huỳnh Điểu|Trần Hoàn|Hoàng Việt cũng là tác giả bài Tình ca.
 3|Đàn T'rưng truyền thống được làm chủ yếu từ gì?|Ống tre nứa|Đồng|Gỗ mít|Đá|T'rưng là nhạc cụ của các dân tộc Tây Nguyên. Đàn làm bằng đá là đàn đá.
 3|Ca khúc Imagine là của ai?|John Lennon|Paul McCartney|Bob Dylan|George Harrison|Bài hát ra năm 1971, sau khi The Beatles tan rã.
+1|Đàn tranh Việt Nam loại phổ biến có bao nhiêu dây?|16|4|6|24|Vì vậy đàn còn được gọi là đàn thập lục.
+1|Ca khúc Baby Shark nổi tiếng nói về con gì?|Cá mập|Cá voi|Cá heo|Bạch tuộc|Bản của Pinkfong từng là video nhiều lượt xem nhất YouTube.
+1|Ca sĩ Taylor Swift là người nước nào?|Mỹ|Anh|Úc|Canada|Cô khởi nghiệp với nhạc đồng quê.
+1|Có mấy nốt nhạc cơ bản, từ Đô đến Si?|7|5|8|12|Đó là Đô, Rê, Mi, Pha, Son, La, Si.
+1|Nhạc cụ nào có phím đen và phím trắng?|Piano|Sáo|Trống|Violin|Bấm phím thì búa nhỏ bên trong gõ vào dây.
+1|Ai hát ca khúc My Heart Will Go On trong phim Titanic?|Céline Dion|Whitney Houston|Mariah Carey|Adele|Bài hát đoạt giải Oscar năm 1998.
+1|Bài Happy Birthday to You thường hát vào dịp nào?|Sinh nhật|Giáng sinh|Đám cưới|Năm mới|Giai điệu gốc là bài Good Morning to All của chị em nhà Hill.
+2|Ca khúc Shape of You (2017) là của ai?|Ed Sheeran|Charlie Puth|Justin Bieber|Sam Smith|Bài này đứng số 1 ở rất nhiều nước.
+2|Ca sĩ Adele là người nước nào?|Anh|Mỹ|Úc|Ireland|Các album của cô thường đặt tên theo tuổi: 19, 21, 25, 30.
+2|Ai sáng tác bài Tiếng gọi thanh niên, còn gọi là Thanh niên hành khúc?|Lưu Hữu Phước|Văn Cao|Đỗ Nhuận|Phạm Tuyên|Ông cũng viết bài Lên đàng.
+2|Đờn ca tài tử là loại nhạc đặc trưng của vùng nào?|Nam Bộ|Tây Bắc|Tây Nguyên|Đồng bằng sông Hồng|UNESCO ghi danh năm 2013.
+2|Không gian văn hoá cồng chiêng, di sản UNESCO, thuộc vùng nào?|Tây Nguyên|Đông Bắc|Nam Bộ|Bắc Trung Bộ|UNESCO công nhận năm 2005.
+2|Nghệ sĩ Bob Marley gắn liền với dòng nhạc nào?|Reggae|Jazz|Rock|Opera|Reggae ra đời ở Jamaica, quê hương ông.
+2|Nhạc cụ kèn saxophone do người nước nào phát minh?|Bỉ|Mỹ|Pháp|Ý|Tên kèn lấy theo họ của ông Adolphe Sax.
+3|Ai sáng tác tuyển tập Nocturne và nhiều bản Mazurka cho piano?|Chopin|Bach|Vivaldi|Wagner|Mazurka là điệu múa dân gian Ba Lan.
+3|Nhạc sĩ nào viết ca khúc Bài ca hy vọng (1958)?|Văn Ký|Hoàng Hiệp|Huy Du|Xuân Hồng|Bài hát ra đời khi đất nước còn chia cắt.
+3|Vở nhạc kịch Carmen do ai soạn nhạc?|Georges Bizet|Giuseppe Verdi|Giacomo Puccini|Mozart|Vở này diễn lần đầu ở Paris năm 1875.
+3|Đàn piano do ai phát minh khoảng năm 1700?|Bartolomeo Cristofori|Antonio Stradivari|Adolphe Sax|Leo Fender|Stradivari nổi tiếng với đàn violin.
+3|Album bán chạy nhất của ban nhạc Pink Floyd, có hình lăng kính trên bìa, là gì?|The Dark Side of the Moon|The Wall|Animals|Wish You Were Here|Album ra mắt năm 1973.
+3|Bob Dylan nhận giải Nobel nào năm 2016?|Văn học|Hoà bình|Âm nhạc|Kinh tế|Không có giải Nobel cho âm nhạc.

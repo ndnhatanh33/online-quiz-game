@@ -29,3 +29,23 @@
 3|Trong cờ vây, bên nào đi trước?|Quân đen|Quân trắng|Bên lớn tuổi hơn|Bên ít quân hơn|Vì đi trước có lợi nên quân trắng thường được cộng điểm bù gọi là komi.
 3|Bàn cờ vây tiêu chuẩn có bao nhiêu đường kẻ mỗi chiều?|19|15|17|21|Bàn 19 x 19 có 361 giao điểm.
 3|Ai là tác giả truyện bóng rổ Slam Dunk?|Takehiko Inoue|Yoichi Takahashi|Naoko Takeuchi|Rumiko Takahashi|Yoichi Takahashi là tác giả truyện bóng đá Tsubasa.
+1|Trong trò cờ caro kiểu phổ biến, cần bao nhiêu quân thẳng hàng để thắng?|5|3|4|6|Trên thế giới trò này gọi là Gomoku.
+1|Trò Bingo cần làm gì với các con số được gọi?|Đánh dấu trên phiếu|Cộng lại|Đoán tiếp|Viết ngược|Ai kín hàng trước thì hô "Bingo!".
+1|Ông già Noel thường mặc bộ đồ màu gì?|Đỏ|Xanh lá|Vàng|Tím|Xe của ông do đàn tuần lộc kéo.
+1|Chuột Mickey có bạn gái tên là gì?|Minnie|Daisy|Jessie|Betty|Daisy là bạn gái của Vịt Donald.
+1|Bộ xếp hình Tangram gồm mấy mảnh?|7|5|9|12|Trò này có gốc từ Trung Quốc.
+1|Trò domino truyền thống dùng các quân có in gì?|Các chấm tròn|Chữ cái|Hình thú|Lá bài|Mỗi quân chia làm hai nửa, mỗi nửa có từ 0 đến 6 chấm.
+1|Múa rối nước là loại hình nghệ thuật truyền thống của nước nào?|Việt Nam|Nhật Bản|Ấn Độ|Hàn Quốc|Loại hình này gắn với đồng bằng Bắc Bộ.
+2|Trong ô ăn quan, bàn chơi có mấy ô quan?|2|4|5|10|Bàn chơi còn có 10 ô dân.
+2|Trong cờ vua, nước đi cùng lúc của Vua và Xe gọi là gì?|Nhập thành|Chiếu hết|Phong cấp|Bắt tốt qua đường|Phong cấp là khi tốt đi tới hàng cuối.
+2|Trò Sudoku tiêu chuẩn có lưới bao nhiêu ô?|81|64|100|49|Lưới gồm 9 hàng và 9 cột.
+2|Mèo Tom và chuột Jerry do hai ông William Hanna và ai tạo ra?|Joseph Barbera|Walt Disney|Tex Avery|Chuck Jones|Hai ông cũng lập hãng Hanna-Barbera.
+2|Công viên giải trí Disneyland đầu tiên ở châu Á nằm ở đâu?|Tokyo|Hong Kong|Thượng Hải|Singapore|Công viên mở cửa năm 1983.
+2|Trong trò Scrabble, người chơi ghép cái gì để ghi điểm?|Chữ cái|Con số|Màu sắc|Hình khối|Bàn cờ Scrabble có 225 ô.
+2|Búp bê Barbie do hãng nào sản xuất?|Mattel|Hasbro|LEGO|Bandai|Barbie ra mắt năm 1959.
+3|Tên đầy đủ của búp bê Barbie là gì?|Barbara Millicent Roberts|Barbara Ann Smith|Barbie Jane Carson|Margaret Barbara Ryan|Barbara là tên con gái của bà Ruth Handler, người tạo ra búp bê.
+3|Trong bộ bài Tây, lá vua nào thường được vẽ không có ria mép?|K cơ|K bích|K rô|K chuồn|Lá này còn trông như đang cầm kiếm chỉa vào đầu mình.
+3|Ai là người đầu tiên lồng tiếng cho thỏ Bugs Bunny?|Mel Blanc|Walt Disney|Frank Welker|Jim Henson|Ông được gọi là "người đàn ông nghìn giọng".
+3|Gánh xiếc Cirque du Soleil nổi tiếng là của nước nào?|Canada|Pháp|Nga|Mỹ|Đoàn thành lập năm 1984 ở tỉnh Quebec.
+3|Trò xếp hình 3x3 của ông Rubik ban đầu có tên gọi là gì?|Magic Cube|Color Box|Twist Block|Puzzle Dice|Tên Rubik's Cube được dùng từ năm 1980.
+3|Ai là người tạo ra loạt Muppet và nhiều nhân vật của Sesame Street?|Jim Henson|Walt Disney|Chuck Jones|Stan Lee|Nhân vật nổi tiếng nhất của ông là ếch Kermit.

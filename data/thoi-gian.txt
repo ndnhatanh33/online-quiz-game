@@ -29,3 +29,23 @@
 3|Ở Bắc bán cầu, ngày nào có ban ngày dài nhất năm?|Hạ chí|Đông chí|Xuân phân|Thu phân|Hạ chí rơi vào khoảng 21/6.
 3|Hành tinh nào tự quay một vòng còn lâu hơn một năm của chính nó?|Sao Kim|Sao Hỏa|Sao Mộc|Sao Thổ|Sao Kim tự quay một vòng hết khoảng 243 ngày Trái Đất, còn quay quanh Mặt Trời hết khoảng 225 ngày.
 3|Giờ Ngọ là khoảng thời gian nào?|11 giờ đến 13 giờ|9 giờ đến 11 giờ|13 giờ đến 15 giờ|23 giờ đến 1 giờ|Vì vậy 12 giờ trưa còn gọi là chính ngọ.
+1|Một tuần có mấy ngày?|7|5|6|10|Nếu tính 52 tuần thì được 364 ngày, còn thiếu 1 ngày mới đủ năm.
+1|Nửa tiếng là bao nhiêu phút?|30|15|45|60|Một tiếng có 60 phút.
+1|Một năm có bao nhiêu tháng?|12|10|11|13|Trong đó có 7 tháng đủ 31 ngày.
+1|Con giáp nào đứng cuối cùng trong 12 con giáp?|Heo|Chó|Gà|Chuột|Chuột đứng đầu, heo đứng cuối.
+1|Mặt Trời mọc ở hướng nào?|Đông|Tây|Nam|Bắc|Đó là vì Trái Đất tự quay từ tây sang đông.
+1|Bây giờ là 9 giờ, 5 tiếng nữa là mấy giờ?|14 giờ|13 giờ|15 giờ|4 giờ|9 cộng 5 bằng 14, tức 2 giờ chiều.
+1|Mùa nào thường lạnh nhất trong năm?|Mùa đông|Mùa thu|Mùa xuân|Mùa hè|Ở Nam bán cầu, mùa đông rơi vào tháng 6 đến tháng 8.
+2|Trái Đất quay quanh Mặt Trời một vòng mất khoảng bao lâu?|365 ngày|30 ngày|24 giờ|100 ngày|Chính xác hơn là khoảng 365,25 ngày, nên mới có năm nhuận.
+2|Mặt Trăng quay quanh Trái Đất một vòng mất khoảng bao lâu?|27 ngày|7 ngày|60 ngày|365 ngày|Từ trăng tròn đến trăng tròn thì khoảng 29,5 ngày.
+2|Năm 2026 là năm con gì?|Ngựa|Rắn|Dê|Rồng|Tên can chi của năm là Bính Ngọ.
+2|Khi ở Việt Nam là 12 giờ trưa thì ở Tokyo là mấy giờ?|14 giờ|10 giờ|13 giờ|11 giờ|Nhật Bản ở múi giờ GMT+9, nhanh hơn Việt Nam 2 tiếng.
+2|Một thiên niên kỷ là bao nhiêu năm?|1.000 năm|100 năm|500 năm|10.000 năm|Thiên niên kỷ thứ ba bắt đầu từ năm 2001.
+2|Một phần tư thế kỷ là bao nhiêu năm?|25 năm|20 năm|40 năm|50 năm|100 chia 4 bằng 25.
+2|Xe đi 60 km/giờ thì đi 90 km mất bao lâu?|1 giờ 30 phút|1 giờ|2 giờ|1 giờ 15 phút|90 chia 60 bằng 1,5 giờ.
+3|Giờ Dần là khoảng thời gian nào?|3 giờ đến 5 giờ|1 giờ đến 3 giờ|5 giờ đến 7 giờ|7 giờ đến 9 giờ|Giờ Sửu là 1 đến 3 giờ, giờ Mão là 5 đến 7 giờ.
+3|Loại đồng vị nào dùng để đo tuổi cổ vật có nguồn gốc sinh vật?|Carbon-14|Urani-235|Coban-60|Iốt-131|Cứ khoảng 5.730 năm thì lượng carbon-14 giảm một nửa.
+3|Trái Đất khoảng bao nhiêu tuổi?|4,5 tỷ năm|65 triệu năm|13,8 tỷ năm|1 tỷ năm|13,8 tỷ năm là tuổi của vũ trụ.
+3|Khủng long (trừ nhóm thành chim) tuyệt chủng cách đây khoảng bao lâu?|66 triệu năm|6 triệu năm|250 triệu năm|1 triệu năm|Nguyên nhân chính được cho là một thiên thạch lớn.
+3|Kim giờ và kim phút trùng nhau bao nhiêu lần trong 12 giờ?|11|12|10|24|Trung bình cứ khoảng 65 phút 27 giây thì hai kim gặp nhau một lần.
+3|Hành tinh nào quay quanh Mặt Trời nhanh nhất, chỉ mất 88 ngày?|Sao Thuỷ|Sao Kim|Sao Hoả|Sao Mộc|Sao Thuỷ là hành tinh gần Mặt Trời nhất.

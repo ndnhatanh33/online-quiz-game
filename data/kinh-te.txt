@@ -29,3 +29,23 @@
 3|Tổ chức OPEC tập hợp các nước xuất khẩu mặt hàng gì?|Dầu mỏ|Cà phê|Gạo|Vàng|OPEC được thành lập tại Baghdad năm 1960.
 3|IPO là thuật ngữ chỉ việc gì?|Phát hành cổ phiếu ra công chúng lần đầu|Sáp nhập hai công ty|Tuyên bố phá sản|Chia cổ tức|IPO là Initial Public Offering.
 3|Đơn vị tiền tệ của Thụy Sĩ là gì?|Franc|Euro|Krona|Mark|Thụy Sĩ không thuộc Liên minh châu Âu và giữ đồng tiền riêng.
+1|Đơn vị tiền tệ của Mỹ là gì?|Đô la|Euro|Bảng|Peso|Một đô la bằng 100 cent.
+1|Tờ tiền Việt Nam mệnh giá lớn nhất là bao nhiêu?|500.000 đồng|200.000 đồng|1.000.000 đồng|100.000 đồng|Mặt sau in hình nhà Bác Hồ ở Kim Liên, Nghệ An.
+1|Mua 3 ly trà sữa, mỗi ly 35 nghìn, hết bao nhiêu tiền?|105 nghìn|95 nghìn|110 nghìn|70 nghìn|3 nhân 35 bằng 105.
+1|Hãng Honda nổi tiếng ở Việt Nam nhất với sản phẩm nào?|Xe máy|Điện thoại|Tủ lạnh|Máy tính|Honda là hãng của Nhật Bản.
+1|McDonald's nổi tiếng với món gì?|Hamburger|Pizza|Sushi|Phở|Biểu tượng của hãng là chữ M màu vàng.
+1|Quy tắc "mua 1 tặng 1" với cùng món đồ tương đương giảm bao nhiêu phần trăm mỗi món?|50%|25%|100%|33%|Trả tiền một món nhưng nhận hai món.
+1|Hãng nào làm giày thể thao có biểu tượng dấu phẩy (swoosh)?|Nike|Adidas|Puma|Converse|Adidas có biểu tượng ba sọc.
+2|Mệnh giá 100 nghìn đồng Việt Nam in hình Văn Miếu, còn 200 nghìn in cảnh gì?|Vịnh Hạ Long|Chùa Cầu|Cố đô Huế|Chợ Bến Thành|Chùa Cầu Hội An nằm trên tờ 20 nghìn.
+2|Ai là nhà đầu tư được gọi là "nhà tiên tri xứ Omaha"?|Warren Buffett|George Soros|Charlie Munger|Ray Dalio|Ông điều hành tập đoàn Berkshire Hathaway trong nhiều năm.
+2|Một món hàng giá 500 nghìn, cộng VAT 10% thành bao nhiêu?|550 nghìn|510 nghìn|600 nghìn|505 nghìn|10% của 500 nghìn là 50 nghìn.
+2|Hãng cà phê Starbucks bắt đầu ở thành phố nào của Mỹ?|Seattle|New York|Chicago|San Francisco|Cửa hàng đầu tiên mở năm 1971.
+2|Tỷ lệ thất nghiệp tính trên nhóm người nào?|Lực lượng lao động|Toàn bộ dân số|Học sinh, sinh viên|Người về hưu|Người không đi làm và cũng không tìm việc thì không được tính.
+2|Trên thị trường chứng khoán, "thị trường bò" (bull market) nghĩa là gì?|Giá đang tăng|Giá đang giảm|Ngừng giao dịch|Giá đứng yên|Ngược lại, giá giảm gọi là "thị trường gấu".
+2|Sàn thương mại điện tử Alibaba do ai sáng lập?|Jack Ma|Pony Ma|Robin Li|Lei Jun|Lei Jun là người sáng lập Xiaomi, Pony Ma lập Tencent.
+3|Đường cong Laffer mô tả quan hệ giữa thuế suất và cái gì?|Số thu thuế|Lạm phát|Tỷ giá|Dân số|Theo ý này, thuế quá cao có thể làm số thu giảm.
+3|Chỉ số Big Mac của tạp chí The Economist dùng để so sánh gì?|Sức mua của các đồng tiền|Chất lượng thịt bò|Lương đầu bếp|Số cửa hàng|Chỉ số ra đời năm 1986.
+3|"Bàn tay vô hình" là khái niệm nổi tiếng của ai?|Adam Smith|Karl Marx|John Maynard Keynes|Milton Friedman|Ý này nói lợi ích riêng có thể vô tình đem lại lợi ích chung.
+3|Gửi 100 triệu, lãi kép 10% một năm, sau 2 năm có tất cả bao nhiêu?|121 triệu|120 triệu|110 triệu|125 triệu|Năm hai tính lãi trên 110 triệu, được thêm 11 triệu.
+3|Đường cung và đường cầu cắt nhau ở điểm gọi là gì?|Điểm cân bằng|Điểm hoà vốn|Điểm bão hoà|Điểm gãy|Tại đó lượng người muốn mua bằng lượng người muốn bán.
+3|"Thiên nga đen" trong tài chính chỉ sự kiện thế nào?|Hiếm, khó đoán, tác động lớn|Lặp lại mỗi năm|Luôn có lợi|Đã được dự báo|Khái niệm này nổi tiếng nhờ sách của Nassim Nicholas Taleb.

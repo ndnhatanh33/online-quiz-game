@@ -1,0 +1,63 @@
+# Công nghệ & AI
+1|Chữ "AI" trong công nghệ là viết tắt của gì?|Trí tuệ nhân tạo|Mạng không dây|Tự động hoá|Thực tế ảo|Tiếng Anh là Artificial Intelligence.
+1|ChatGPT là sản phẩm của công ty nào?|OpenAI|Google|Meta|Microsoft|ChatGPT ra mắt tháng 11 năm 2022.
+1|Hãng nào làm ra điện thoại iPhone?|Apple|Samsung|Google|Sony|Samsung làm dòng Galaxy, Google làm dòng Pixel.
+1|Biểu tượng của hệ điều hành Android là gì?|Robot xanh lá|Quả táo cắn dở|Chim cánh cụt|Cửa sổ bốn ô|Chim cánh cụt là biểu tượng của Linux, cửa sổ là của Windows.
+1|Ứng dụng nhắn tin Zalo là của công ty nào?|VNG|FPT|Viettel|VNPT|Zalo ra mắt năm 2012.
+1|Mạng xã hội Facebook do ai sáng lập?|Mark Zuckerberg|Bill Gates|Elon Musk|Jeff Bezos|Ông lập Facebook năm 2004 khi học ở Harvard.
+1|TikTok thuộc sở hữu ban đầu của công ty nào?|ByteDance|Tencent|Alibaba|Baidu|Bản dùng trong nước Trung Quốc tên là Douyin.
+1|Phím tắt nào dùng để sao chép trên Windows?|Ctrl + C|Ctrl + V|Ctrl + X|Ctrl + Z|Ctrl + V là dán, Ctrl + X là cắt, Ctrl + Z là hoàn tác.
+1|Wi-Fi dùng để làm gì?|Kết nối mạng không dây|Sạc pin không dây|Tăng bộ nhớ máy|Diệt virus|Wi-Fi truyền dữ liệu bằng sóng vô tuyến.
+1|Mã QR có dạng hình gì?|Hình vuông|Hình tròn|Hình tam giác|Hình sao|QR là viết tắt của "quick response", nghĩa là phản hồi nhanh.
+1|YouTube thuộc sở hữu của công ty nào?|Google|Meta|Amazon|Apple|Google mua lại YouTube năm 2006.
+1|Windows là hệ điều hành của hãng nào?|Microsoft|Apple|Google|IBM|Apple có macOS, Google có ChromeOS.
+1|Ai là người đồng sáng lập và từng là gương mặt đại diện của Apple?|Steve Jobs|Bill Gates|Larry Page|Mark Zuckerberg|Ông lập Apple năm 1976 cùng Steve Wozniak và Ronald Wayne.
+1|Hãng xe điện VinFast là của tập đoàn nào?|Vingroup|Thaco|Viettel|Hoà Phát|Người sáng lập là ông Phạm Nhật Vượng.
+1|Elon Musk đổi tên Twitter thành gì?|X|Z|Threads|Bird|Việc đổi tên diễn ra tháng 7 năm 2023.
+1|Trợ lý giọng nói của iPhone tên là gì?|Siri|Alexa|Cortana|Bixby|Alexa là của Amazon, Cortana của Microsoft, Bixby của Samsung.
+1|1 GB xấp xỉ bằng bao nhiêu MB?|1.000|100|10|10.000|Theo cách tính của máy tính hệ nhị phân thì là 1.024.
+1|USB dùng để làm gì?|Kết nối thiết bị|Phát Wi-Fi|Chụp ảnh|Đo nhiệt độ|USB là viết tắt của Universal Serial Bus.
+1|Thư rác trong email thường được gọi là gì?|Spam|Draft|Inbox|Link|Tên này gắn với một tiểu phẩm hài về món thịt hộp Spam.
+1|Ứng dụng nào sau đây dùng để gọi video họp trực tuyến?|Zoom|Photoshop|Excel|Spotify|Zoom được dùng rất nhiều trong đại dịch COVID-19.
+1|Tính năng xác thực hai lớp giúp làm gì?|Bảo vệ tài khoản|Tăng tốc mạng|Tiết kiệm pin|Dọn bộ nhớ|Kẻ gian biết mật khẩu vẫn cần thêm một bước xác nhận nữa.
+2|Chữ "G" trong GPT là viết tắt của từ nào?|Generative|General|Global|Google|GPT là Generative Pre-trained Transformer.
+2|Trợ lý AI Gemini là của công ty nào?|Google|OpenAI|Anthropic|xAI|Trước đó sản phẩm này có tên là Bard.
+2|Trợ lý AI Claude là của công ty nào?|Anthropic|OpenAI|Google|Meta|Bản đầu tiên ra mắt năm 2023.
+2|DeepSeek là công ty AI của nước nào?|Trung Quốc|Mỹ|Hàn Quốc|Nhật Bản|Công ty có trụ sở ở Hàng Châu.
+2|Khi AI bịa ra thông tin sai mà nghe như thật, người ta gọi là gì?|Ảo giác|Nhiễu sóng|Đơ máy|Quá tải|Tiếng Anh gọi là hallucination, nên cần kiểm tra lại câu trả lời.
+2|"Deepfake" là gì?|Hình, tiếng giả do AI tạo|Virus khoá máy|Web lừa đảo|Tài khoản ảo|Từ này ghép từ "deep learning" và "fake".
+2|Lừa đảo "phishing" thường làm gì?|Giả mạo để lấy thông tin|Khoá dữ liệu đòi tiền|Làm nóng máy|Xoá file hệ thống|Khoá dữ liệu để đòi tiền chuộc là ransomware.
+2|iPhone đầu tiên bán ra năm nào?|2007|2005|2009|2010|Steve Jobs giới thiệu máy vào tháng 1 năm đó.
+2|Hãng nào chế tạo tên lửa Falcon 9 có thể hạ cánh để dùng lại?|SpaceX|Boeing|Blue Origin|NASA|SpaceX do Elon Musk lập năm 2002.
+2|Thuật ngữ "4K" trên màn hình chỉ điều gì?|Độ phân giải|Tần số quét|Độ sáng|Kích thước|Bề ngang của ảnh có khoảng 4.000 điểm ảnh.
+2|RAM trong máy tính là gì?|Bộ nhớ tạm|Ổ lưu trữ lâu dài|Bộ xử lý đồ hoạ|Nguồn điện|RAM thường mất hết dữ liệu khi tắt máy.
+2|Hãng NVIDIA nổi tiếng nhất nhờ sản phẩm gì?|Chip đồ hoạ (GPU)|Điện thoại|Máy in|Màn hình|Chip của hãng được dùng rất nhiều để huấn luyện AI.
+2|Ai là nhà đồng sáng lập và CEO của NVIDIA?|Jensen Huang|Lisa Su|Sam Altman|Satya Nadella|Lisa Su điều hành AMD, Satya Nadella điều hành Microsoft.
+2|Trong địa chỉ web, "https" có chữ "s" nghĩa là gì?|Bảo mật|Tốc độ|Đơn giản|Máy chủ|Dữ liệu được mã hoá trên đường truyền.
+2|Linh vật của hệ điều hành Linux là con gì?|Chim cánh cụt|Gấu trúc|Cáo|Voi|Chú chim cánh cụt này tên là Tux.
+2|Trình duyệt Firefox do tổ chức nào phát triển?|Mozilla|Google|Apple|Opera|Google làm Chrome, Apple làm Safari.
+2|Đồng tiền số đầu tiên phổ biến trên thế giới là gì?|Bitcoin|Ethereum|Dogecoin|Litecoin|Bitcoin ra đời năm 2009.
+2|Công nghệ Bluetooth được đặt theo tên của ai?|Một vị vua Bắc Âu|Một nhà khoa học|Một hải tặc Anh|Một vị thần Hy Lạp|Đó là vua Harald Bluetooth của Đan Mạch thế kỷ 10.
+2|GPS dùng cái gì để xác định vị trí của bạn?|Vệ tinh|Cáp quang|La bàn|Camera|Máy thu cần tín hiệu từ ít nhất 4 vệ tinh.
+2|Trong tháng 11/2022, ứng dụng AI nào ra mắt và tạo cơn sốt toàn cầu?|ChatGPT|Gemini|Siri|Midjourney|Ứng dụng đạt khoảng 100 triệu người dùng chỉ sau 2 tháng.
+2|Phím tắt nào mở Task Manager trực tiếp trên Windows?|Ctrl + Shift + Esc|Alt + F4|Ctrl + Alt + T|Windows + E|Windows + E mở File Explorer, Alt + F4 đóng cửa sổ.
+3|Phép thử đánh giá máy có "nghĩ" như người hay không mang tên ai?|Alan Turing|John McCarthy|Ada Lovelace|Claude Shannon|Turing đề xuất phép thử này năm 1950.
+3|Ai đặt ra thuật ngữ "trí tuệ nhân tạo" cho hội thảo Dartmouth 1956?|John McCarthy|Alan Turing|Marvin Minsky|Geoffrey Hinton|Ông cũng tạo ra ngôn ngữ lập trình Lisp.
+3|Phần mềm AlphaGo đánh bại kỳ thủ nào năm 2016?|Lee Sedol|Garry Kasparov|Magnus Carlsen|Kim Ji-seok|Tỷ số là 4 thắng 1 thua, môn cờ vây.
+3|Siêu máy tính nào thắng vua cờ Garry Kasparov năm 1997?|Deep Blue|AlphaZero|Watson|Stockfish|Máy này do hãng IBM chế tạo.
+3|Ai phát minh ra World Wide Web?|Tim Berners-Lee|Vint Cerf|Bill Gates|Linus Torvalds|Ông đề xuất ý tưởng năm 1989 khi làm việc ở CERN.
+3|Ai tạo ra nhân hệ điều hành Linux?|Linus Torvalds|Richard Stallman|Dennis Ritchie|Steve Wozniak|Ông cũng tạo ra công cụ Git cho lập trình viên.
+3|Người lập Bitcoin dùng bí danh gì?|Satoshi Nakamoto|Vitalik Buterin|Hal Finney|Nick Szabo|Đến nay danh tính thật vẫn chưa được xác nhận.
+3|Ngôn ngữ lập trình Python được đặt tên theo cái gì?|Nhóm hài Monty Python|Loài trăn|Một vị thần|Con tàu vũ trụ|Tác giả Guido van Rossum là người hâm mộ nhóm hài này.
+3|Trò chơi điện tử, web và ứng dụng chạy trên "đám mây" thực chất nằm ở đâu?|Trung tâm dữ liệu|Vệ tinh|Máy của người dùng|Trạm phát sóng|Đó là các toà nhà chứa hàng nghìn máy chủ.
+3|Google được Larry Page và Sergey Brin thành lập năm nào?|1998|1994|2001|2004|Hai người khi đó học tiến sĩ ở Đại học Stanford.
+3|Bài báo năm 2017 mở ra kiến trúc Transformer có tên gì?|Attention Is All You Need|Deep Learning|Computing Machinery and Intelligence|Generative Adversarial Nets|Transformer là nền tảng của ChatGPT và nhiều AI khác.
+3|Hai người nhận Nobel Vật lý 2024 nhờ nền tảng của máy học là John Hopfield và ai?|Geoffrey Hinton|Yann LeCun|Demis Hassabis|Yoshua Bengio|Demis Hassabis nhận Nobel Hoá học cùng năm đó.
+3|Mã QR ra đời năm 1994 ở nước nào?|Nhật Bản|Mỹ|Hàn Quốc|Đức|Công ty Denso Wave tạo ra để theo dõi phụ tùng ô tô.
+3|Email có dấu @ đầu tiên do ai gửi năm 1971?|Ray Tomlinson|Tim Berners-Lee|Vint Cerf|Steve Jobs|Ông chọn dấu @ để tách tên người dùng và tên máy.
+3|Android ban đầu được phát triển cho loại thiết bị nào?|Máy ảnh số|Máy in|Tivi|Máy nghe nhạc|Sau đó công ty chuyển hướng sang điện thoại, rồi được Google mua lại năm 2005.
+3|Con bọ máy tính nổi tiếng năm 1947 thực ra là con gì?|Bướm đêm|Gián|Ruồi|Kiến|Nó mắc trong máy Harvard Mark II và được dán vào sổ ghi chép.
+3|"Vibe coding" (từ năm 2025) nghĩa là gì?|Lập trình bằng cách nhờ AI viết|Vừa code vừa nghe nhạc|Code theo nhóm|Viết code trên giấy|Từ này do Andrej Karpathy đặt ra tháng 2 năm 2025.
+3|Từ của năm 2025 theo Merriam-Webster là "slop", chỉ điều gì?|Nội dung AI kém chất lượng|Người nghiện điện thoại|Tin nhắn thoại|Đồ công nghệ rẻ|Từ này gốc chỉ thức ăn thừa cho heo.
+3|Số nguyên tử của vật liệu làm chip phổ biến nhất, silic, là bao nhiêu?|14|6|26|29|Thung lũng Silicon được đặt tên theo nguyên tố này.
+3|"Hello, World!" thường là dòng chữ đầu tiên của người học gì?|Lập trình|Tiếng Anh|Thiết kế|Đánh máy|Câu này phổ biến nhờ cuốn sách về ngôn ngữ C của Kernighan và Ritchie.

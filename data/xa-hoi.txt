@@ -29,3 +29,23 @@
 3|Ngôn ngữ chính thức của Brazil là gì?|Tiếng Bồ Đào Nha|Tiếng Tây Ban Nha|Tiếng Anh|Tiếng Pháp|Brazil từng là thuộc địa của Bồ Đào Nha, khác với phần lớn các nước láng giềng.
 3|Eo biển nào ngăn cách châu Á với Bắc Mỹ?|Bering|Gibraltar|Malacca|Magellan|Eo Bering nằm giữa Nga và Alaska, chỗ hẹp nhất khoảng 85 km.
 3|Hồ nào sâu nhất thế giới?|Hồ Baikal|Hồ Tanganyika|Hồ Victoria|Hồ Superior|Hồ Baikal ở Siberia sâu hơn 1.600 m, chứa khoảng một phần năm lượng nước ngọt bề mặt không đóng băng.
+1|Quốc hoa được nhiều người Việt Nam chọn là hoa gì?|Hoa sen|Hoa đào|Hoa mai|Hoa cúc|Hoa sen có trong logo của Vietnam Airlines.
+1|Số điện thoại gọi cứu hoả ở Việt Nam là số nào?|114|113|115|111|113 là công an, 115 là cấp cứu, 111 là bảo vệ trẻ em.
+1|Đèn giao thông màu nào nghĩa là phải dừng?|Đỏ|Xanh|Vàng|Tím|Đèn vàng báo sắp chuyển sang đỏ.
+1|Trẻ em Việt Nam thường nhận gì vào dịp Tết?|Tiền lì xì|Kẹo bí ngô|Trứng sô cô la|Vớ treo quà|Trứng sô cô la gắn với lễ Phục sinh.
+1|Châu lục nào đông dân nhất thế giới?|Châu Á|Châu Phi|Châu Âu|Châu Mỹ|Khoảng 60% dân số thế giới sống ở đây.
+1|Lễ Halloween diễn ra vào ngày nào?|31/10|24/12|14/2|1/4|14/2 là Lễ tình nhân, 1/4 là ngày Cá tháng Tư.
+1|Dòng sông nào chảy qua Hà Nội?|Sông Hồng|Sông Hương|Sông Hậu|Sông Hàn|Sông Hương ở Huế, sông Hàn ở Đà Nẵng, sông Hậu ở miền Tây.
+2|Nước nào đông dân nhất thế giới từ năm 2023?|Ấn Độ|Trung Quốc|Mỹ|Indonesia|Trước đó Trung Quốc giữ vị trí này rất lâu.
+2|Dân số Việt Nam chạm mốc 100 triệu người vào năm nào?|2023|2015|2019|2010|Việt Nam là nước đông dân thứ 3 Đông Nam Á.
+2|Lễ hội Đền Hùng (Giỗ Tổ Hùng Vương) là ngày nào âm lịch?|Mùng 10 tháng 3|Mùng 5 tháng 5|Rằm tháng 7|Mùng 9 tháng 9|Đền Hùng nằm ở tỉnh Phú Thọ.
+2|Lễ Vu Lan báo hiếu rơi vào ngày nào âm lịch?|Rằm tháng 7|Rằm tháng 1|Rằm tháng 8|Mùng 1 tháng 7|Ngày này nhiều người cài hoa hồng lên áo để nhớ mẹ.
+2|Tổ chức UNICEF hoạt động vì ai?|Trẻ em|Người cao tuổi|Động vật|Vận động viên|UNICEF là quỹ của Liên Hợp Quốc, lập năm 1946.
+2|Đông Nam Á có bao nhiêu nước?|11|9|10|12|Đông Timor gia nhập ASEAN tháng 10 năm 2025.
+2|Ngôn ngữ nào có nhiều người dùng tiếng mẹ đẻ nhất thế giới?|Tiếng Quan Thoại|Tiếng Anh|Tiếng Tây Ban Nha|Tiếng Hindi|Nếu tính cả người học thêm thì tiếng Anh đứng đầu.
+3|Cờ của nước nào không phải hình chữ nhật?|Nepal|Bhutan|Sri Lanka|Mông Cổ|Cờ Nepal gồm hai hình tam giác chồng lên nhau.
+3|Chữ Quốc ngữ gắn với cuốn từ điển Việt - Bồ - La năm 1651 của ai?|Alexandre de Rhodes|Alexandre Yersin|Trương Vĩnh Ký|Pigneau de Béhaine|Cuốn từ điển được in ở Rome.
+3|Hát xoan, di sản UNESCO, là của tỉnh nào?|Phú Thọ|Bắc Ninh|Nghệ An|Thanh Hoá|Hát xoan từng nằm trong danh sách cần bảo vệ khẩn cấp.
+3|Quốc gia nào có diện tích lớn thứ hai thế giới?|Canada|Trung Quốc|Mỹ|Brazil|Nước lớn nhất là Nga.
+3|Giải Nobel Hoà bình được trao ở thành phố nào?|Oslo|Stockholm|Geneva|Copenhagen|Các giải Nobel khác trao ở Stockholm.
+3|Kênh đào Suez nối Địa Trung Hải với biển nào?|Biển Đỏ|Biển Đen|Biển Caspi|Biển Ả Rập|Kênh nằm ở Ai Cập, mở năm 1869.

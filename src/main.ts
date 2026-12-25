@@ -10,7 +10,7 @@ const esc = (s: string) => s.replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`), 
 const calm = matchMedia('(prefers-reduced-motion:reduce)').matches; if (calm) gsap.globalTimeline.timeScale(50);
 const POOL: Q[] = Object.values(import.meta.glob('../data/*.txt', { query: '?raw', import: 'default', eager: true }) as Record<string, string>).flatMap(s => parse(s).qs);
 const DARES = ['Hát một đoạn bài người thắng chọn', 'Bao người thắng một ly nước', 'Gọi người thắng là "đại gia" hết hôm nay', 'Kể một chuyện xấu hổ hồi đi học', 'Bắt chước tiếng con giáp của mình', 'Khen người thắng ba câu thật lòng', 'Để người thắng chọn món ăn lần tới', 'Gửi một tấm hình selfie mặt xấu'];
-const TICONS = ['globe-hemisphere-east', 'bank', 'mask-happy', 'palette', 'chart-line-up', 'soccer-ball', 'hourglass-medium', 'film-slate', 'music-notes', 'book-open'];
+const TICONS = ['globe-hemisphere-east', 'bank', 'mask-happy', 'palette', 'chart-line-up', 'soccer-ball', 'hourglass-medium', 'film-slate', 'music-notes', 'book-open', 'microphone-stage', 'smiley-wink', 'heart', 'game-controller', 'bowl-food', 'airplane-tilt', 'robot', 'puzzle-piece'];
 
 /* ---------- Lưu trên máy ---------- */
 const db = { get: (k: string): any => { try { return JSON.parse(localStorage.getItem('ttp:' + k) ?? 'null'); } catch { return null; } }, set: (k: string, v: unknown) => { try { localStorage.setItem('ttp:' + k, JSON.stringify(v)); } catch { /* máy chặn lưu */ } } };
@@ -57,15 +57,16 @@ async function enter(n: string, host: boolean) {
 let lamp: { release(): Promise<void> } | null = null; const wake = async () => { try { if (g?.match && !lamp && document.visibilityState === 'visible') { const l = await (navigator as any).wakeLock?.request('screen'); if (l) { lamp = l; l.addEventListener('release', () => lamp = null); } } } catch { /* máy không cho giữ sáng */ } };
 
 /* ---------- Sảnh ---------- */
-$('topics').innerHTML = H(TOPICS, (t, i) => `<button data-i="${i}">${ic(TICONS[i])}${esc(t)}</button>`); $('nums').innerHTML = H(COUNTS, c => `<button data-c="${c}">${c} câu</button>`);
+$('topics').innerHTML = `<button data-i="-1">${ic('shuffle')}Ngẫu nhiên</button>` + H(TOPICS, (t, i) => `<button data-i="${i}">${ic(TICONS[i])}${esc(t)}</button>`); $('nums').innerHTML = H(COUNTS, c => `<button data-c="${c}">${c} câu</button>`);
 const edit = (f: (c: { t: number[]; c: number }) => void) => { if (!g) return; if (!g.mine) { toast('Chủ phòng chọn phần này'); return; } const c = structuredClone(g.cfg()); f(c); g.me.cfg = c; db.set('cfg', c); g.touch(); play('tap'); draw(); };
-$('topics').onclick = e => { const b = (e.target as Element).closest<HTMLElement>('button'); if (b) edit(c => { const i = +b.dataset.i!, on = c.t.length ? c.t : TOPICS.map((_, k) => k), next = on.includes(i) ? on.filter(k => k !== i) : [...on, i]; if (!next.length) return toast('Cần ít nhất một chủ đề'); c.t = next.length === TOPICS.length ? [] : next; }); };
+// Danh sách chủ đề rỗng là "Ngẫu nhiên": game tự phối mọi chủ đề
+$('topics').onclick = e => { const b = (e.target as Element).closest<HTMLElement>('button'); if (b) edit(c => { const i = +b.dataset.i!, next = c.t.includes(i) ? c.t.filter(k => k !== i) : [...c.t, i]; c.t = i < 0 || next.length === TOPICS.length ? [] : next; }); };
 $('nums').onclick = e => { const b = (e.target as Element).closest<HTMLElement>('button'); if (b) edit(c => { c.c = +b.dataset.c!; }); };
 $('start').onclick = () => { if (!g) return; if (g.mine && g.here().length < 2) return invite(); if (g.start(POOL, extra, only, seen, DARES)) play('next'); };
 function drawLobby() {
   const s = g!, h = s.here(), cfg = s.cfg(), boss = s.boss(), mine = s.mine;
   $('crew').innerHTML = H(h, p => `<div class="m"><span style="background:${Z[p.z][1]}">${face(p.z)}</span><small>${p.u === boss ? ic('crown') : ''}${esc(p.u === uid ? 'Bạn' : p.n)}</small></div>`) + (h.length < 2 ? '<p>Chưa có ai khác. Bấm mã QR để mời.</p>' : '');
-  [...$('topics').children].forEach((b, i) => b.setAttribute('aria-pressed', String(!cfg.t.length || cfg.t.includes(i)))); [...$('nums').children].forEach(b => b.setAttribute('aria-pressed', String(+(b as HTMLElement).dataset.c! === cfg.c)));
+  [...$('topics').children].forEach((b, i) => b.setAttribute('aria-pressed', String(i ? cfg.t.includes(i - 1) : !cfg.t.length))); [...$('nums').children].forEach(b => b.setAttribute('aria-pressed', String(+(b as HTMLElement).dataset.c! === cfg.c)));
   $('room').classList.toggle('guest', !mine); $('town').lastElementChild!.textContent = `Đố nhau (${own.length})`; $('tdare').lastElementChild!.textContent = `Thử thách (${dares.length})`; $('txls').hidden = !mine; $('txls').lastElementChild!.textContent = `Excel (${extra.length})`;
   const b = $<HTMLButtonElement>('start'); b.disabled = !mine; b.textContent = mine ? h.length < 2 ? 'Mời bạn vào phòng' : 'Cất cánh' : boss ? `Chờ ${h.find(p => p.u === boss)?.n ?? 'chủ phòng'} bắt đầu` : room!.connected() ? 'Đang tìm chủ phòng' : 'Đang kết nối';
   const z = s.me.z; if (z !== zoo) { zoo = z; db.set('z', z); slide(z); } paint();

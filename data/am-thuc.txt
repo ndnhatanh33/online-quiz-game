@@ -1,0 +1,63 @@
+# Ẩm thực
+1|Cao lầu là đặc sản nổi tiếng của nơi nào?|Hội An|Huế|Hà Nội|Cần Thơ|Sợi mì dày, ăn cùng thịt xá xíu và rau sống.
+1|Phở truyền thống thường nấu với thịt gì?|Bò hoặc gà|Vịt|Dê|Cá|Nước dùng thường ninh từ xương và gia vị như quế, hồi.
+1|Sushi là món ăn của nước nào?|Nhật Bản|Hàn Quốc|Trung Quốc|Thái Lan|Thành phần chính là cơm trộn giấm.
+1|Kim chi là món ăn của nước nào?|Hàn Quốc|Nhật Bản|Mông Cổ|Việt Nam|Kim chi làm từ rau lên men, hay gặp nhất là cải thảo.
+1|Pizza có nguồn gốc từ nước nào?|Ý|Pháp|Mỹ|Hy Lạp|Thành phố Naples được xem là quê của pizza hiện đại.
+1|Bún bò là món đặc trưng của tỉnh thành nào?|Huế|Hải Phòng|Đà Lạt|Hà Giang|Nước dùng có mùi sả và mắm ruốc.
+1|Bánh mì Việt Nam ra đời nhờ ảnh hưởng ẩm thực nước nào?|Pháp|Anh|Tây Ban Nha|Nga|Người Pháp mang bánh mì baguette tới Việt Nam.
+1|Nguyên liệu chính để làm đậu phụ là gì?|Đậu nành|Đậu xanh|Gạo nếp|Đậu đỏ|Đậu nành còn dùng để làm sữa đậu nành và nước tương.
+1|Sô cô la được làm từ hạt của cây nào?|Ca cao|Cà phê|Điều|Mè|Hạt ca cao phải lên men, phơi khô rồi rang.
+1|Nước mắm được làm từ gì?|Cá và muối|Tôm và đường|Đậu nành và muối|Cua và giấm|Phú Quốc là nơi làm nước mắm nổi tiếng.
+1|Trà sữa trân châu ra đời ở đâu?|Đài Loan|Nhật Bản|Thái Lan|Singapore|Món này xuất hiện vào thập niên 1980.
+1|Trân châu trong trà sữa thường làm từ bột gì?|Bột năng|Bột mì|Bột ngô|Bột đậu xanh|Bột năng lấy từ củ sắn (khoai mì).
+1|Loại quả nào nặng mùi, hay bị cấm mang vào khách sạn và máy bay?|Sầu riêng|Mít|Dứa|Ổi|Nhiều người gọi nó là "vua của các loại trái cây".
+1|Bún chả là đặc sản gắn với thành phố nào?|Hà Nội|Huế|Đà Nẵng|TP.HCM|Năm 2016, Tổng thống Obama ăn bún chả ở Hà Nội cùng Anthony Bourdain.
+1|Mì Ý, món mì trộn sốt nổi tiếng, tên tiếng Ý là gì?|Spaghetti|Croissant|Paella|Taco|Croissant là của Pháp, Paella của Tây Ban Nha, Taco của Mexico.
+1|Wasabi, gia vị ăn kèm sushi, có màu gì?|Xanh lá|Vàng|Đỏ|Trắng|Nhiều loại wasabi bán sẵn thực ra làm từ cải ngựa pha màu.
+1|Món cơm trộn nhiều loại rau của Hàn Quốc tên là gì?|Bibimbap|Kimbap|Tteokbokki|Bulgogi|Kimbap là cơm cuộn, tteokbokki là bánh gạo cay, bulgogi là thịt nướng.
+1|Cốm là đặc sản mùa thu, làm từ gì?|Lúa nếp non|Ngô non|Đậu xanh|Hạt sen|Làng Vòng ở Hà Nội nổi tiếng với món này.
+2|Quả gì được dùng để làm món guacamole của Mexico?|Bơ|Chuối|Ổi|Xoài|Bơ được nghiền ra, trộn với chanh, hành và rau mùi.
+1|Bánh xèo có tên như vậy vì đâu?|Tiếng xèo khi đổ bột|Tên người làm ra|Hình dáng bánh|Màu của bánh|Bột gạo gặp chảo dầu nóng kêu "xèo".
+1|Món nem rán của miền Bắc, miền Nam gọi là gì?|Chả giò|Gỏi cuốn|Bánh cuốn|Bò bía|Gỏi cuốn là món cuốn tươi, không chiên.
+2|Món nào của Việt Nam gắn với đảo Lý Sơn và Hải Dương, làm từ "vàng trắng"?|Tỏi|Tiêu|Gừng|Muối|Lý Sơn được gọi là "vương quốc tỏi".
+2|Cơm hến là món đặc sản của nơi nào?|Huế|Quảng Ninh|Cà Mau|Lào Cai|Món này có cơm nguội, hến xào, rau sống và ruốc.
+3|Bánh cáy là đặc sản của làng nào ở Thái Bình cũ?|Làng Nguyễn|Làng Vòng|Làng Sình|Làng Chuông|Nay Thái Bình thuộc tỉnh Hưng Yên.
+2|Món tom yum, canh chua cay với tôm, là của nước nào?|Thái Lan|Malaysia|Ấn Độ|Campuchia|Món canh có sả, lá chanh, riềng và ớt.
+2|Phô mai mozzarella truyền thống làm từ sữa con gì?|Trâu|Dê|Cừu|Lạc đà|Ngày nay nhiều loại mozzarella làm từ sữa bò.
+2|Gia vị đắt nhất thế giới tính theo cân nặng là gì?|Nghệ tây (saffron)|Vani|Quế|Hồ tiêu|Gia vị này lấy từ nhuỵ hoa nên phải hái bằng tay.
+2|Nước nào uống cà phê bình quân đầu người thuộc loại nhiều nhất thế giới?|Phần Lan|Việt Nam|Brazil|Mỹ|Mỗi người Phần Lan dùng khoảng 12 kg cà phê mỗi năm.
+2|Việt Nam đứng thứ mấy thế giới về sản lượng cà phê?|Thứ hai|Thứ nhất|Thứ năm|Thứ mười|Đứng đầu là Brazil. Cà phê Việt Nam chủ yếu là loại robusta.
+2|Món sushi không có cơm, chỉ có lát cá sống gọi là gì?|Sashimi|Tempura|Ramen|Udon|Tempura là món chiên bột, ramen và udon là mì.
+2|Trong món Ý, "al dente" chỉ mì được nấu thế nào?|Còn hơi cứng khi cắn|Thật mềm|Chiên giòn|Để nguội|Cụm này nghĩa là "vừa răng".
+3|Món bánh tiramisu có tên nghĩa là gì trong tiếng Ý?|Kéo tôi dậy|Ngọt như mật|Mây trắng|Nụ hôn|Bánh có vị cà phê, nên cái tên này rất hợp.
+2|Món nào sau đây là món chính trong lễ Tạ ơn ở Mỹ?|Gà tây|Tôm hùm|Cừu nướng|Cá hồi|Lễ này vào thứ Năm tuần thứ tư của tháng 11.
+2|Rượu sake của Nhật được làm từ gì?|Gạo|Nho|Lúa mạch|Khoai lang|Rượu làm từ khoai lang thường là loại shochu.
+2|Món "phá lấu" ở Việt Nam có gốc từ ẩm thực của ai?|Người Hoa|Người Pháp|Người Chăm|Người Khmer|Món này gắn với người Triều Châu, làm từ lòng heo hoặc bò.
+2|Ớt cay là nhờ chất nào?|Capsaicin|Caffeine|Tannin|Curcumin|Curcumin là chất tạo màu vàng của nghệ.
+2|Uống sữa sẽ đỡ cay hơn uống nước vì sữa có gì?|Casein|Vitamin C|Muối|Tinh bột|Protein casein giúp cuốn chất cay khỏi lưỡi.
+2|Bánh pía là đặc sản nổi tiếng của địa phương nào?|Sóc Trăng|Bạc Liêu|Nha Trang|Nam Định|Sóc Trăng nay thuộc thành phố Cần Thơ.
+2|Bánh đậu xanh là đặc sản nổi tiếng của địa phương nào?|Hải Dương|Thanh Hoá|Bến Tre|Quảng Nam|Hải Dương nay thuộc thành phố Hải Phòng.
+2|Loại hạt nào Việt Nam xuất khẩu đứng đầu thế giới nhiều năm liền, vỏ có nhựa gây rát da?|Hạt điều|Hạt dẻ|Hạt mắc ca|Hạt dưa|Nhựa trong vỏ hạt có thể gây bỏng da.
+2|Bún đậu thường chấm với loại mắm nào?|Mắm tôm|Mắm nêm|Mắm ruốc Huế|Mắm cá linh|Mắm tôm được đánh bông với chanh, đường và ớt.
+2|Món phở được nhiều nhà nghiên cứu cho là ra đời ở vùng nào?|Miền Bắc|Miền Trung|Miền Nam|Tây Nguyên|Hà Nội và Nam Định là hai nơi hay được nhắc tới.
+3|Cà phê trứng do ông Nguyễn Văn Giảng nghĩ ra ở Hà Nội năm nào?|1946|1920|1975|1986|Lúc đó sữa khan hiếm nên ông dùng lòng đỏ trứng thay sữa.
+3|Ai sáng lập Michelin Guide, cuốn sách chấm sao nhà hàng?|Hãng lốp xe Michelin|Hãng bếp Michelin|Đầu bếp Michel|Tờ báo Le Monde|Hãng lốp xe phát sách từ năm 1900 để khuyến khích mọi người lái xe.
+3|Sao Michelin cao nhất mà một nhà hàng có thể nhận là mấy sao?|3|5|4|7|Ba sao nghĩa là xứng đáng cho cả một chuyến đi riêng.
+3|Năm 2023, quán ăn Việt Nam nào nằm trong nhóm đầu tiên nhận sao Michelin?|Anan Saigon|Bún chả Hương Liên|Phở Thìn|Bếp Mẹ Ỉn|Ba nơi còn lại ở Hà Nội là Gia, Hibana by Koki và Tầm Vị.
+3|Món haggis, dạ dày cừu nhồi nội tạng, là món truyền thống của đâu?|Scotland|Đức|Na Uy|Hà Lan|Người Scotland ăn món này vào đêm Burns mỗi tháng 1.
+3|Món ceviche, cá sống ướp nước chanh, được xem là món quốc hồn của nước nào?|Peru|Cuba|Tây Ban Nha|Philippines|UNESCO ghi danh món này năm 2023.
+3|Kopi luwak, loại cà phê đắt đỏ, được lấy từ phân của con gì?|Cầy hương|Voi|Khỉ|Dơi|Cầy ăn quả cà phê chín rồi thải hạt ra ngoài.
+3|Ai phát minh ra mì ăn liền năm 1958?|Momofuku Ando|Kikunae Ikeda|Soichiro Honda|Jiro Ono|Ông là người sáng lập hãng Nissin.
+3|Vị thứ năm "umami" do nhà hoá học nước nào đặt tên?|Nhật Bản|Trung Quốc|Pháp|Mỹ|Kikunae Ikeda tìm ra vị này năm 1908 từ nước dùng rong biển.
+3|Bột ngọt (mì chính) là muối của axit nào?|Glutamic|Citric|Axetic|Lactic|Axit axetic có trong giấm, axit citric có trong chanh.
+3|Rượu vang sủi chỉ được gọi là champagne nếu làm ở nước nào?|Pháp|Ý|Tây Ban Nha|Bồ Đào Nha|Rượu phải đến từ vùng Champagne.
+3|Bánh croissant có tổ tiên là bánh kipferl của nước nào?|Áo|Pháp|Bỉ|Thuỵ Sĩ|Croissant trong tiếng Pháp nghĩa là trăng lưỡi liềm.
+3|Món paella nổi tiếng xuất xứ từ vùng nào của Tây Ban Nha?|Valencia|Catalonia|Andalusia|Galicia|Bản truyền thống có thịt thỏ, gà và các loại đậu.
+3|Loại đường trong sữa khiến nhiều người đau bụng tên là gì?|Lactose|Fructose|Glucose|Maltose|Cơ thể thiếu men lactase thì khó tiêu hoá loại đường này.
+3|Chuối thực ra được ngành thực vật học xếp vào loại quả gì?|Quả mọng|Quả hạch|Quả kép|Quả khô|Trong khi đó, dâu tây lại không phải quả mọng thật.
+1|Bánh Trung thu có nguồn gốc từ nước nào?|Trung Quốc|Hàn Quốc|Nhật Bản|Mông Cổ|Bánh gắn với Tết Trung thu, rằm tháng Tám âm lịch.
+3|Món chè nào sau đây là của Singapore và Malaysia, có thạch xanh, đá bào và nước cốt dừa?|Cendol|Halo-halo|Bingsu|Mochi|Halo-halo là của Philippines, bingsu của Hàn Quốc, mochi của Nhật.
+3|Món pho mát xanh roquefort của Pháp làm từ sữa con gì?|Cừu|Bò|Trâu|Dê|Theo quy định, pho mát phải ủ trong hang ở Roquefort-sur-Soulzon.
+3|Nước nào sản xuất vani nhiều nhất thế giới?|Madagascar|Mexico|Ấn Độ|Brazil|Vani có gốc ở Mexico và phải thụ phấn bằng tay.
+2|Nem chua là đặc sản nổi tiếng của tỉnh nào?|Thanh Hoá|Lào Cai|Cà Mau|Tây Ninh|Nem làm từ thịt lợn và bì, lên men tự nhiên trong lá chuối.

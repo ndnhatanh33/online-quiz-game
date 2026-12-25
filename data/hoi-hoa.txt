@@ -29,3 +29,23 @@
 3|Georges Seurat nổi tiếng với kỹ thuật vẽ nào?|Vẽ bằng các chấm màu|Cắt dán giấy|Vảy sơn lên toan|Khắc gỗ|Kỹ thuật này gọi là điểm họa, mắt người tự trộn các chấm màu.
 3|Ai vẽ bức Las Meninas (Các cung nữ)?|Diego Velázquez|Francisco Goya|El Greco|Salvador Dalí|Velázquez vẽ cả chính mình đang đứng trước giá vẽ trong tranh.
 3|Bức khắc gỗ Sóng lừng ngoài khơi Kanagawa là của ai?|Hokusai|Hiroshige|Utamaro|Sharaku|Tranh nằm trong loạt Ba mươi sáu cảnh núi Phú Sĩ.
+1|Ba màu cơ bản thường dạy khi học vẽ là đỏ, vàng và màu gì?|Xanh dương|Xanh lá|Cam|Tím|Từ ba màu này có thể pha ra nhiều màu khác.
+1|Màu nào thường được gọi là màu lạnh?|Xanh dương|Đỏ|Cam|Vàng|Đỏ, cam, vàng là các màu nóng.
+1|Tranh vẽ núi, biển, đồng quê gọi là tranh gì?|Phong cảnh|Chân dung|Biếm hoạ|Tĩnh vật|Tranh vẽ người thì gọi là tranh chân dung.
+1|Nghệ thuật gấp giấy của Nhật Bản gọi là gì?|Origami|Ikebana|Bonsai|Kabuki|Ikebana là cắm hoa, bonsai là cây cảnh, kabuki là kịch.
+1|Tranh vẽ trực tiếp lên tường ngoài phố bằng sơn xịt gọi là gì?|Graffiti|Sơn mài|Khắc gỗ|Lụa|Nhiều thành phố có khu phố dành riêng cho loại tranh này.
+1|Pha màu đỏ với màu trắng được màu gì?|Hồng|Tím|Nâu|Cam|Càng nhiều trắng thì màu càng nhạt.
+1|Bức tượng David nổi tiếng là của ai?|Michelangelo|Leonardo da Vinci|Raphael|Donatello|Tượng cao hơn 5 m, đặt ở thành phố Florence.
+2|Tranh dân gian Hàng Trống ra đời ở thành phố nào?|Hà Nội|Huế|Bắc Ninh|Nam Định|Tranh nổi tiếng nhất là Ngũ hổ, Lý ngư vọng nguyệt.
+2|Chất liệu hội hoạ đặc trưng của Việt Nam, vẽ rồi mài, gọi là gì?|Sơn mài|Sơn dầu|Màu nước|Phấn màu|Tranh thường dùng vỏ trứng, vàng và bạc.
+2|Bức Bữa ăn tối cuối cùng của Leonardo da Vinci được vẽ ở đâu?|Trên tường tu viện|Trên vải|Trên gỗ sồi|Trên giấy|Bức tranh nằm trong tu viện Santa Maria delle Grazie ở Milan.
+2|Nữ hoạ sĩ Mexico nổi tiếng với tranh tự hoạ và hàng lông mày đậm là ai?|Frida Kahlo|Georgia O'Keeffe|Mary Cassatt|Tamara de Lempicka|Chồng bà là hoạ sĩ Diego Rivera.
+2|Loạt tranh lon súp Campbell là của nghệ sĩ nào?|Andy Warhol|Jackson Pollock|Roy Lichtenstein|Keith Haring|Đây là tác phẩm tiêu biểu của trào lưu Pop Art.
+2|Pablo Picasso là người nước nào?|Tây Ban Nha|Pháp|Ý|Bồ Đào Nha|Ông sinh ở Málaga nhưng sống phần lớn cuộc đời ở Pháp.
+2|Claude Monet vẽ khoảng 250 bức về loài hoa nào trong vườn nhà mình?|Hoa súng|Hoa hồng|Hoa lan|Hoa cúc|Khu vườn nằm ở Giverny, nước Pháp.
+3|Hoạ sĩ người Mỹ nổi tiếng với cách nhỏ, vẩy sơn lên vải là ai?|Jackson Pollock|Andy Warhol|Edward Hopper|Mark Rothko|Ông đặt vải trên sàn nhà để vẽ.
+3|Bức Trường học Athens là của hoạ sĩ nào?|Raphael|Michelangelo|Titian|Caravaggio|Tranh vẽ các triết gia Hy Lạp, trong đó có Plato và Aristotle.
+3|Bức Tự do dẫn dắt nhân dân là của ai?|Eugène Delacroix|Jacques-Louis David|Gustave Courbet|Édouard Manet|Tranh nói về cuộc cách mạng tháng Bảy năm 1830.
+3|Bức Vườn xuân Trung Nam Bắc, bảo vật quốc gia, là của ai?|Nguyễn Gia Trí|Tô Ngọc Vân|Nguyễn Sáng|Dương Bích Liên|Bức sơn mài được vẽ trong khoảng 20 năm.
+3|Từ "fresco" chỉ kỹ thuật vẽ nào?|Vẽ trên vữa còn ướt|Vẽ trên kính|Vẽ bằng sáp nóng|Vẽ trên lụa|Trần nhà nguyện Sistine được vẽ bằng kỹ thuật này.
+3|Bức tranh nào của Leonardo da Vinci được bán giá 450 triệu đô la năm 2017?|Salvator Mundi|Mona Lisa|Quý bà và con chồn|Ginevra de' Benci|Đây là giá cao nhất từng trả cho một bức tranh ở phiên đấu giá.

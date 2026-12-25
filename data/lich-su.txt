@@ -29,3 +29,23 @@
 3|Thành Constantinople rơi vào tay đế quốc Ottoman năm nào?|1453|1204|1517|1683|Sự kiện này chấm dứt đế quốc Đông La Mã.
 3|Hiệp định Paris về chấm dứt chiến tranh ở Việt Nam được ký năm nào?|1973|1954|1968|1972|Hiệp định được ký ngày 27/1/1973.
 3|Chiến thắng Ngọc Hồi - Đống Đa diễn ra vào Tết năm nào?|1789|1771|1785|1802|Vua Quang Trung đánh tan quân Thanh vào Tết Kỷ Dậu. Năm 1785 là trận Rạch Gầm - Xoài Mút.
+1|Bác Hồ sinh ở tỉnh nào?|Nghệ An|Hà Tĩnh|Thanh Hoá|Quảng Bình|Bác sinh ngày 19 tháng 5 năm 1890.
+1|Thánh Gióng cưỡi con vật gì ra trận?|Ngựa sắt|Voi trắng|Hổ vàng|Rồng lửa|Khi gậy sắt gãy, Gióng nhổ tre đánh giặc.
+1|Trần Hưng Đạo nổi tiếng nhờ thắng quân xâm lược nào?|Mông - Nguyên|Minh|Thanh|Hán|Ông là tác giả Hịch tướng sĩ.
+1|Con tàu nào chìm năm 1912 sau khi đâm phải băng trôi?|Titanic|Lusitania|Bismarck|Mayflower|Tàu chìm ngay trong chuyến đi đầu tiên.
+1|Ai là người đầu tiên đặt chân lên Mặt Trăng?|Neil Armstrong|Yuri Gagarin|Buzz Aldrin|John Glenn|Yuri Gagarin là người đầu tiên bay vào vũ trụ.
+1|Các vị vua Ai Cập cổ đại được gọi là gì?|Pharaoh|Sultan|Sa hoàng|Shogun|Nhiều vị được ướp xác và chôn trong lăng mộ lớn.
+1|Hai Bà Trưng tên là gì?|Trưng Trắc và Trưng Nhị|Trưng Lan và Trưng Huệ|Trưng Vân và Trưng Nga|Trưng An và Trưng Bình|Hai bà khởi nghĩa vào năm 40.
+2|Ai đưa quân ra Bắc đánh tan quân Thanh dịp Tết Kỷ Dậu 1789?|Quang Trung|Gia Long|Lê Lợi|Trần Nhân Tông|Người dân ăn mừng Tết sớm trước khi vua ra trận.
+2|Phi công người Việt Nam đầu tiên bay vào vũ trụ là ai?|Phạm Tuân|Nguyễn Văn Bảy|Nguyễn Văn Cốc|Trịnh Xuân Thuận|Ông bay cùng phi hành gia Liên Xô năm 1980.
+2|Ai là người đầu tiên bay vào vũ trụ?|Yuri Gagarin|Neil Armstrong|Alan Shepard|Gherman Titov|Chuyến bay năm 1961 kéo dài 108 phút.
+2|Hoàng đế Pháp nào thua trận Waterloo năm 1815?|Napoléon Bonaparte|Louis XIV|Louis XVI|Charles de Gaulle|Sau đó ông bị đày ra đảo Saint Helena.
+2|Chiến tranh thế giới thứ nhất bắt đầu năm nào?|1914|1905|1918|1939|Chiến tranh kết thúc tháng 11 năm 1918.
+2|Nelson Mandela là tổng thống nước nào?|Nam Phi|Nigeria|Kenya|Ghana|Ông từng bị giam 27 năm.
+2|Vua Lê Thánh Tông cho ban hành bộ luật nào?|Luật Hồng Đức|Luật Gia Long|Hình thư|Hình luật|Luật Gia Long ra đời thời nhà Nguyễn.
+3|Chiến thắng Rạch Gầm - Xoài Mút năm 1785 đánh bại quân nào?|Quân Xiêm|Quân Thanh|Quân Minh|Quân Pháp|Nguyễn Huệ chỉ huy trận này trên sông Tiền.
+3|Nước Vạn Xuân do ai lập ra năm 544?|Lý Bí|Mai Thúc Loan|Phùng Hưng|Khúc Thừa Dụ|Ông lên ngôi, tự xưng là Lý Nam Đế.
+3|Nước nào trao quyền bầu cử cho phụ nữ đầu tiên, năm 1893?|New Zealand|Anh|Mỹ|Phần Lan|Ở Mỹ, quyền này được ghi vào Hiến pháp năm 1920.
+3|Chiến tranh Trăm năm giữa Anh và Pháp thực ra kéo dài bao lâu?|116 năm|100 năm|87 năm|150 năm|Cuộc chiến diễn ra từ năm 1337 đến 1453.
+3|Vua nào của Pháp được gọi là "Vua Mặt Trời"?|Louis XIV|Louis XVI|Henry IV|Francis I|Ông trị vì 72 năm và cho mở rộng cung điện Versailles.
+3|Ai là vị vua trẻ của Ai Cập có lăng mộ gần nguyên vẹn được tìm ra năm 1922?|Tutankhamun|Ramses II|Khufu|Akhenaten|Nhà khảo cổ Howard Carter tìm ra lăng mộ này.

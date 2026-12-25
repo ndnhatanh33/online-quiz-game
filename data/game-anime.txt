@@ -1,0 +1,63 @@
+# Game & anime
+1|Trong Thám tử lừng danh Conan, Ran giỏi môn võ nào?|Karate|Judo|Taekwondo|Aikido|Ran là đội trưởng câu lạc bộ karate của trường.
+1|Trong Dragon Ball, cần tìm đủ mấy viên ngọc rồng để ước?|7|5|9|12|Đủ 7 viên thì gọi được Rồng Thần.
+1|Son Goku trong Dragon Ball thực ra là người gì?|Người Saiyan|Người Namek|Người sói|Người máy|Lúc nhỏ Goku có đuôi như khỉ.
+1|Nhân vật Mario có em trai tên là gì?|Luigi|Wario|Toad|Yoshi|Luigi thường mặc áo xanh lá, còn Mario mặc áo đỏ.
+1|Trong Pokémon, bạn đồng hành của Satoshi (Ash) là con nào?|Pikachu|Eevee|Charmander|Squirtle|Satoshi nhận Pikachu vì đến muộn, các Pokémon khởi đầu đã hết.
+1|Trong Among Us, kẻ phá hoại giấu mặt gọi là gì?|Impostor|Creeper|Ghost|Hunter|Những người còn lại là phi hành đoàn (Crewmate).
+1|Trong Minecraft, quái vật màu xanh hay phát nổ tên là gì?|Creeper|Zombie|Enderman|Skeleton|Nó lại gần người chơi rồi mới nổ.
+1|Trong Flappy Bird, người chơi điều khiển con gì?|Chim|Cá|Ong|Bướm|Tác giả trò chơi là Nguyễn Hà Đông, người Việt Nam.
+1|Trong Angry Birds, lũ chim phải tiêu diệt con gì?|Heo xanh|Mèo đen|Khỉ vàng|Chuột xám|Lũ heo đã ăn trộm trứng của chim.
+1|Trong PUBG, người thắng chung cuộc thấy dòng chữ nhắc tới món gì?|Gà|Pizza|Bít tết|Tôm hùm|Câu nguyên văn là "Winner winner chicken dinner".
+1|Nhân vật Luffy trong One Piece có khả năng gì?|Cơ thể co giãn như cao su|Tàng hình|Phun lửa|Điều khiển nước|Luffy có năng lực này do ăn trái ác quỷ.
+1|Totoro là nhân vật hoạt hình của hãng nào?|Studio Ghibli|Toei Animation|Pixar|Kyoto Animation|Totoro cũng là hình ảnh biểu tượng trên logo của hãng.
+1|Trò chơi Pac-Man có hình dạng giống cái gì bị cắt mất một miếng?|Bánh pizza|Quả táo|Chiếc bánh mì|Quả cam|Tác giả Iwatani kể rằng ông nghĩ tới chiếc pizza thiếu một miếng.
+1|Shin trong Cậu bé bút chì học ở đâu?|Trường mẫu giáo|Trường tiểu học|Trường trung học|Ở nhà|Shin 5 tuổi, học lớp Hoa Hướng Dương.
+1|Trong Naruto, con vật bị phong ấn trong người Naruto là gì?|Cáo chín đuôi|Rồng tám đầu|Hổ ba mắt|Rắn hai đầu|Con cáo này tên là Kurama.
+1|Trong Liên Minh Huyền Thoại, mỗi đội thường có mấy người?|5|3|4|10|Đội thắng là đội phá được nhà chính của đối phương.
+1|Trong Thanh gươm diệt quỷ, em gái Nezuko bị biến thành gì?|Quỷ|Hồ ly|Búp bê|Mèo|Anh trai Tanjiro đi tìm cách biến em trở lại thành người.
+1|Trong Doraemon, bạn nữ thân của Nobita tên là gì?|Shizuka|Ran|Sakura|Nami|Ran ở truyện Conan, Sakura ở Naruto, Nami ở One Piece.
+1|Trong Plants vs. Zombies, cây nào tạo ra "mặt trời"?|Hoa hướng dương|Đậu bắn súng|Quả óc chó|Ớt|Mặt trời là thứ dùng để mua cây trồng.
+1|Máy chơi game PlayStation là của hãng nào?|Sony|Nintendo|Microsoft|Sega|Microsoft làm Xbox, Nintendo làm Switch.
+1|Trong Candy Crush Saga, cần ghép ít nhất mấy viên kẹo giống nhau?|3|2|4|5|Ghép nhiều hơn 3 viên sẽ tạo ra kẹo đặc biệt.
+2|Ai là tác giả bộ truyện Dragon Ball?|Akira Toriyama|Masashi Kishimoto|Gosho Aoyama|Eiichiro Oda|Ông cũng vẽ truyện Dr. Slump.
+2|Ai là tác giả Thám tử lừng danh Conan?|Gosho Aoyama|Fujiko F. Fujio|Rumiko Takahashi|Naoko Takeuchi|Truyện bắt đầu đăng năm 1994.
+2|Ai là tác giả truyện Naruto?|Masashi Kishimoto|Tite Kubo|Akira Toriyama|Yoshihiro Togashi|Tite Kubo vẽ Bleach, Yoshihiro Togashi vẽ Hunter x Hunter.
+2|Hoạ sĩ nào vẽ truyện Doraemon?|Fujiko F. Fujio|Osamu Tezuka|Yoshito Usui|Leiji Matsumoto|Yoshito Usui vẽ Cậu bé bút chì, Osamu Tezuka vẽ Astro Boy.
+2|Trong Death Note, cuốn sổ có sức mạnh gì?|Ai bị ghi tên sẽ chết|Viết gì cũng thành thật|Đọc được suy nghĩ|Quay ngược thời gian|Người ghi phải nhớ mặt nạn nhân.
+2|Trong Death Note, thám tử đối đầu với Light Yagami tên là gì?|L|K|M|R|Light dùng biệt danh Kira.
+2|Attack on Titan kể về loài người chống lại ai?|Người khổng lồ|Ma cà rồng|Người ngoài hành tinh|Robot|Con người phải sống sau những bức tường thành rất cao.
+2|Hãng nào phát triển trò chơi Liên Minh Huyền Thoại?|Riot Games|Valve|Blizzard|Tencent|Riot Games cũng làm trò Valorant.
+2|Tuyển thủ Faker thi đấu nổi tiếng ở trò chơi nào?|Liên Minh Huyền Thoại|Dota 2|Valorant|Counter-Strike|Anh thi đấu cho đội T1 của Hàn Quốc.
+2|Dota 2 là trò chơi của công ty nào?|Valve|Riot Games|Ubisoft|Epic Games|Valve cũng vận hành kho game Steam.
+2|Trong Dragon Ball, chiêu nổi tiếng của Rùa tiên nhân là gì?|Kamehameha|Rasengan|Chidori|Hadouken|Rasengan và Chidori là chiêu trong Naruto, Hadouken là chiêu trong Street Fighter.
+2|Trong Spirited Away, cô bé Chihiro bị đổi tên thành gì?|Sen|Rin|Yuna|Mei|Mụ phù thuỷ Yubaba lấy đi tên thật của cô.
+2|Phim anime Your Name (2016) do ai đạo diễn?|Makoto Shinkai|Hayao Miyazaki|Mamoru Hosoda|Satoshi Kon|Ông cũng đạo diễn Weathering with You và Suzume.
+2|Nhân vật Sonic của hãng Sega là con gì?|Nhím|Cáo|Chuột|Mèo|Bạn thân của Sonic là chú cáo hai đuôi Tails.
+2|Trong loạt game The Legend of Zelda, nhân vật người chơi điều khiển tên là gì?|Link|Zelda|Ganon|Epona|Zelda là tên nàng công chúa.
+2|Thế giới trong Genshin Impact tên là gì?|Teyvat|Hyrule|Azeroth|Runeterra|Hyrule thuộc Zelda, Azeroth thuộc Warcraft, Runeterra thuộc Liên Minh Huyền Thoại.
+2|Trò chơi Grand Theft Auto là của hãng nào?|Rockstar Games|Electronic Arts|Activision|Capcom|Grand Theft Auto thường được gọi tắt là GTA.
+2|Sailor Moon tên thật là gì?|Usagi Tsukino|Ami Mizuno|Rei Hino|Minako Aino|Trong tiếng Nhật, "usagi" nghĩa là thỏ.
+2|Trong One Piece, tóc xanh, dùng ba thanh kiếm là ai?|Zoro|Sanji|Usopp|Franky|Sanji là đầu bếp, Usopp là xạ thủ, Franky là thợ đóng tàu.
+2|Trong cờ tỷ phú Monopoly bản gốc, đi qua ô GO được nhận bao nhiêu tiền?|200 đô la|100 đô la|50 đô la|500 đô la|Ô GO là ô xuất phát của bàn cờ.
+2|Nhân vật Pikachu tiến hoá thành con gì?|Raichu|Pichu|Ampharos|Jolteon|Pichu là dạng nhỏ hơn, tiến hoá thành Pikachu.
+3|Trò chơi điện tử bán chạy nhất lịch sử, với hơn 300 triệu bản, là gì?|Minecraft|Tetris|Wii Sports|GTA V|Mốc 300 triệu bản được công bố tháng 10 năm 2023.
+3|Ai là người tạo ra nhân vật Mario?|Shigeru Miyamoto|Satoru Iwata|Hideo Kojima|Gunpei Yokoi|Mario xuất hiện lần đầu trong Donkey Kong năm 1981.
+3|Trong Donkey Kong (1981), Mario ban đầu được gọi là gì?|Jumpman|Mr. Plumber|Super Man|Hammer Boy|Khi đó nhân vật này là thợ mộc.
+3|Ai sáng tạo ra Pokémon?|Satoshi Tajiri|Ken Sugimori|Shigeru Miyamoto|Junichi Masuda|Ý tưởng đến từ sở thích bắt côn trùng hồi nhỏ của ông.
+3|Phim anime nào đoạt Oscar Phim hoạt hình năm 2024?|Thiếu niên và chim diệc|Suzume|Your Name|Gió nổi|Đây là tượng vàng thứ hai của Hayao Miyazaki ở hạng mục này.
+3|Trong Fullmetal Alchemist, hai anh em nhà Elric mất cơ thể vì cố làm gì?|Hồi sinh mẹ|Luyện vàng|Trở nên bất tử|Triệu hồi quỷ|Edward mất một tay và một chân, Alphonse mất cả thân thể.
+3|Hoạ sĩ nào vẽ 20th Century Boys và Monster?|Naoki Urasawa|Junji Ito|Kentaro Miura|Takehiko Inoue|Junji Ito nổi tiếng với truyện kinh dị, Kentaro Miura vẽ Berserk.
+3|Nhân vật Astro Boy ra mắt lần đầu trong thập niên nào?|1950|1930|1970|1980|Truyện đăng từ năm 1952.
+3|Máy chơi game nào bán chạy nhất lịch sử tính đến cuối năm 2025?|PlayStation 2|Nintendo DS|Game Boy|Xbox 360|Máy bán được hơn 160 triệu chiếc.
+3|Máy Game Boy đầu tiên của Nintendo ra mắt năm nào?|1989|1983|1995|1998|Bản bán ở Mỹ kèm sẵn băng Tetris.
+3|Trò Pong nổi tiếng năm 1972 là của hãng nào?|Atari|Sega|Namco|Commodore|Trò này mô phỏng môn bóng bàn.
+3|Trong Neon Genesis Evangelion, robot khổng lồ được gọi là gì?|Eva|Gundam|Zord|Jaeger|Người lái chính là cậu thiếu niên Shinji Ikari.
+3|Phim anime Akira (1988) lấy bối cảnh thành phố nào?|Neo-Tokyo|Neo-Osaka|New Kyoto|Mega City|Câu chuyện diễn ra vào năm 2019.
+3|Ai là đạo diễn phim Mộ đom đóm (1988)?|Isao Takahata|Hayao Miyazaki|Satoshi Kon|Goro Miyazaki|Phim ra rạp cùng ngày với Hàng xóm của tôi là Totoro.
+3|Giải Chung kết Thế giới Liên Minh Huyền Thoại 2025 do đội nào vô địch?|T1|KT Rolster|Gen.G|Bilibili Gaming|T1 vô địch lần thứ sáu, và là lần thứ ba liên tiếp.
+3|Trong game The Witcher, nhân vật chính Geralt đến từ đâu?|Rivia|Skyrim|Novigrad|Hyrule|Loạt game dựa trên truyện của nhà văn Ba Lan Andrzej Sapkowski.
+3|Trò chơi nào thắng Game of the Year tại The Game Awards 2025?|Clair Obscur: Expedition 33|Hades II|Hollow Knight: Silksong|Death Stranding 2|Trò này do hãng Sandfall Interactive của Pháp làm.
+3|Trò chơi nào thắng Game of the Year tại The Game Awards 2024?|Astro Bot|Balatro|Black Myth: Wukong|Elden Ring|Nhân vật chính là một chú robot nhỏ của PlayStation.
+3|Ai là tác giả bộ truyện kinh dị Uzumaki (Vòng xoáy)?|Junji Ito|Kazuo Umezu|Hideshi Hino|Naoki Urasawa|Truyện kể về một thị trấn bị ám ảnh bởi hình xoắn ốc.
+3|Trong truyện tranh Nhật, thể loại "shonen" chủ yếu dành cho ai?|Con trai tuổi thiếu niên|Con gái tuổi thiếu niên|Người lớn tuổi|Trẻ mẫu giáo|Truyện cho con gái tuổi thiếu niên gọi là shojo.

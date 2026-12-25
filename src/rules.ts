@@ -14,7 +14,9 @@ export const newPlay = (): Play => ({ a: {}, r: 0, sk: [], f: -1, d: -1, sp: 0 }
 
 export const MONEY: Record<Level, number> = { 1: 100, 2: 200, 3: 300 };
 export const OWN = 200, STREAK_FROM = 3, STREAK = 50, TIES = 3, MAX = 8, COUNTS = [10, 15, 20], OWN_MAX = 5;
-export const TOPICS = ['Xã hội', 'Lịch sử', 'Giải trí', 'Hội hoạ', 'Kinh tế', 'Thể thao', 'Thời gian', 'Phim ảnh', 'Ca nhạc', 'Sách & tạp chí'];
+export const TOPICS = ['Xã hội', 'Lịch sử', 'Giải trí', 'Hội hoạ', 'Kinh tế', 'Thể thao', 'Thời gian', 'Phim ảnh', 'Ca nhạc', 'Sách & tạp chí',
+  // Phòng chơi lưu chủ đề theo số thứ tự: chỉ thêm vào cuối
+  'Showbiz Việt', 'Meme & Gen Z', 'K-pop & phim Hàn', 'Game & anime', 'Ẩm thực', 'Du lịch', 'Công nghệ & AI', 'Đố mẹo & ca dao'];
 export const LEVELS = ['', 'Dễ', 'Vừa', 'Khó'];
 
 /** Số giả ngẫu nhiên 0..1 từ một chuỗi, giống nhau trên mọi máy. */

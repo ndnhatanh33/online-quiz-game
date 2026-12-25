@@ -1,12 +1,12 @@
 # Trở thành Tỷ phú
 
-Game đố vui chạy trên trình duyệt cho 2 đến 8 người, chơi trên điện thoại hoặc máy tính. Có sẵn 300 câu hỏi thuộc 10 chủ đề. Người chơi không cần tài khoản.
+Game đố vui chạy trên trình duyệt cho 2 đến 8 người, chơi trên điện thoại hoặc máy tính. Có sẵn 1.000 câu hỏi thuộc 18 chủ đề. Người chơi không cần tài khoản.
 
 ## Cách chơi
 
 1. Mở trang, nhập tên và chọn con giáp.
 2. Bấm nút mã QR để mời: quét mã hoặc gửi link phòng.
-3. Chủ phòng chọn chủ đề, số câu (10, 15 hoặc 20) rồi bấm **Cất cánh**. Khách vào sau khi trận bắt đầu thì chỉ xem.
+3. Chủ phòng để **Ngẫu nhiên** cho game tự phối các chủ đề, hoặc tự chọn chủ đề. Chọn số câu (10, 15 hoặc 20) rồi bấm **Cất cánh**. Khách vào sau khi trận bắt đầu thì chỉ xem.
 4. Chọn đáp án rồi **nhấn giữ** nút ở giữa để chốt. Không giới hạn thời gian. Đủ người chốt mới lật đáp án.
 5. Tất cả bấm **Tiếp** để sang câu sau.
 

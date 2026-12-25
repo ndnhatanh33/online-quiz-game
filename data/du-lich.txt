@@ -1,0 +1,63 @@
+# Du lịch
+1|Vịnh Hạ Long thuộc tỉnh nào?|Quảng Ninh|Khánh Hoà|Nghệ An|Cà Mau|UNESCO công nhận vịnh là di sản thiên nhiên thế giới từ năm 1994.
+1|Thành phố nào được gọi là "thành phố ngàn hoa"?|Đà Lạt|Hải Phòng|Vũng Tàu|Cần Thơ|Đà Lạt nằm trên cao nguyên Lâm Viên, khí hậu mát quanh năm.
+1|Chùa Một Cột nằm ở thành phố nào?|Hà Nội|Huế|TP.HCM|Đà Nẵng|Chùa có từ thời vua Lý Thái Tông.
+1|Tháp Eiffel nằm ở thành phố nào?|Paris|London|Rome|Berlin|Tháp hoàn thành năm 1889.
+1|Cầu Vàng có đôi bàn tay khổng lồ nâng đỡ nằm ở đâu?|Bà Nà Hills, Đà Nẵng|Sa Pa, Lào Cai|Phú Quốc|Đà Lạt|Cầu mở cửa đón khách năm 2018.
+1|Chợ nổi Cái Răng nằm ở đâu?|Cần Thơ|An Giang|Cà Mau|Đồng Tháp|Người bán treo hàng lên cây sào để khách nhìn thấy từ xa.
+1|Tượng Nữ thần Tự do nằm ở thành phố nào?|New York|Los Angeles|Chicago|Paris|Tượng là món quà của người Pháp tặng nước Mỹ.
+1|Phố cổ Hội An nổi tiếng với loại đèn nào?|Đèn lồng|Đèn kéo quân|Đèn dầu|Đèn neon|Phố cổ thuộc tỉnh Quảng Nam cũ, nay là thành phố Đà Nẵng.
+1|Núi Phú Sĩ nằm ở nước nào?|Nhật Bản|Hàn Quốc|Trung Quốc|Indonesia|Đây là ngọn núi cao nhất Nhật Bản, 3.776 m.
+1|Đảo Phú Quốc thuộc tỉnh nào sau sáp nhập năm 2025?|An Giang|Cà Mau|Khánh Hoà|Vĩnh Long|Trước đó Phú Quốc thuộc tỉnh Kiên Giang.
+1|Vạn Lý Trường Thành nằm ở nước nào?|Trung Quốc|Mông Cổ|Ấn Độ|Nhật Bản|Phần còn lại ngày nay chủ yếu xây dưới thời nhà Minh.
+1|Angkor Wat nằm ở nước nào?|Campuchia|Lào|Thái Lan|Myanmar|Hình ngôi đền có trên quốc kỳ Campuchia.
+1|Chợ Bến Thành nằm ở thành phố nào?|TP.HCM|Hà Nội|Huế|Cần Thơ|Tháp đồng hồ ở cửa Nam là hình ảnh quen thuộc của chợ.
+1|Kinh đô triều Nguyễn, có Đại Nội và sông Hương, là nơi nào?|Huế|Hoa Lư|Thăng Long|Thanh Hoá|Quần thể di tích Cố đô Huế là di sản thế giới từ năm 1993.
+1|Nước nào có nhiều chuột túi kangaroo?|Úc|Nam Phi|Brazil|Canada|Kangaroo có trên quốc huy của Úc.
+1|Khu nghỉ mát Sa Pa thuộc tỉnh nào?|Lào Cai|Hà Giang|Điện Biên|Sơn La|Sa Pa có ruộng bậc thang và cáp treo lên Fansipan.
+1|Bãi biển Nha Trang thuộc tỉnh nào?|Khánh Hoà|Bình Thuận|Phú Yên|Quảng Ngãi|Từ năm 2025, tỉnh này sáp nhập thêm Ninh Thuận.
+1|Bến Nhà Rồng, nơi Bác Hồ ra đi tìm đường cứu nước, ở thành phố nào?|TP.HCM|Hải Phòng|Đà Nẵng|Vinh|Bác rời bến ngày 5 tháng 6 năm 1911.
+2|Hang Sơn Đoòng, hang động tự nhiên lớn nhất thế giới, thuộc tỉnh nào sau sáp nhập năm 2025?|Quảng Trị|Nghệ An|Hà Tĩnh|Thanh Hoá|Trước đó hang thuộc tỉnh Quảng Bình.
+2|Ai là người phát hiện ra hang Sơn Đoòng?|Hồ Khanh|Howard Limbert|Alexandre Yersin|Trần Đại Nghĩa|Ông thấy cửa hang khi đi rừng khoảng năm 1990.
+2|Mũi Né, nổi tiếng với đồi cát, nay thuộc tỉnh nào?|Lâm Đồng|Khánh Hoà|Đồng Nai|Gia Lai|Trước tháng 7/2025, Mũi Né thuộc tỉnh Bình Thuận.
+2|Khu đền tháp Mỹ Sơn là di tích của vương quốc nào?|Chăm Pa|Phù Nam|Chân Lạp|Đại Việt|UNESCO công nhận khu đền là di sản thế giới năm 1999.
+2|Quần thể danh thắng Tràng An nằm ở tỉnh nào?|Ninh Bình|Phú Thọ|Hà Giang|Nghệ An|Đây là di sản hỗn hợp, vừa văn hoá vừa thiên nhiên, đầu tiên của Việt Nam.
+2|Thác Bản Giốc nằm ở tỉnh nào?|Cao Bằng|Lạng Sơn|Lào Cai|Lai Châu|Thác nằm ngay biên giới Việt Nam và Trung Quốc.
+2|Machu Picchu, thành phố cổ của người Inca, ở nước nào?|Peru|Mexico|Chile|Bolivia|Thành phố nằm ở độ cao hơn 2.400 m trên dãy Andes.
+2|Đền Taj Mahal ở Ấn Độ được xây để làm gì?|Lăng mộ cho hoàng hậu|Cung điện mùa hè|Đền thờ thần|Pháo đài|Vua Shah Jahan xây để tưởng nhớ vợ là Mumtaz Mahal.
+2|Toà nhà cao nhất thế giới năm 2025, Burj Khalifa, ở thành phố nào?|Dubai|Abu Dhabi|Doha|Riyadh|Toà nhà cao 828 m, mở cửa năm 2010.
+2|Opera House hình cánh buồm là biểu tượng của thành phố nào?|Sydney|Melbourne|Singapore|Auckland|Người thiết kế là kiến trúc sư Đan Mạch Jørn Utzon.
+2|Thành phố nào nằm trên cả hai châu lục Á và Âu?|Istanbul|Cairo|Moscow|Athens|Eo biển Bosphorus chia thành phố thành hai phần.
+2|Thành phố Venice của Ý nổi tiếng với phương tiện nào?|Thuyền gondola|Xe ngựa|Tàu điện ngầm|Cáp treo|Thành phố nằm trên hơn 100 hòn đảo nhỏ.
+2|Tượng Chúa Cứu Thế dang tay nhìn xuống thành phố nào của Brazil?|Rio de Janeiro|São Paulo|Brasília|Salvador|Tượng đặt trên đỉnh núi Corcovado.
+2|Cột cờ Lũng Cú nằm ở tỉnh nào sau sáp nhập năm 2025?|Tuyên Quang|Cao Bằng|Lạng Sơn|Lào Cai|Trước đó nơi này thuộc tỉnh Hà Giang.
+2|Nước nào có nhiều người đến thăm nhất thế giới nhiều năm liền?|Pháp|Mỹ|Ý|Nhật Bản|Năm 2024, nước này đón khoảng 100 triệu lượt khách quốc tế.
+2|Cực Nam trên đất liền của Việt Nam nằm ở tỉnh nào?|Cà Mau|An Giang|Vĩnh Long|Đồng Tháp|Nơi này có biểu tượng con thuyền ở Đất Mũi.
+2|Thành phố bị núi lửa Vesuvius vùi lấp năm 79 tên là gì?|Pompeii|Carthage|Sparta|Troy|Tro núi lửa giữ lại gần như nguyên vẹn nhiều ngôi nhà.
+2|Hồ nước ngọt tự nhiên nổi tiếng của Bắc Kạn cũ, nay thuộc Thái Nguyên, tên là gì?|Hồ Ba Bể|Hồ Núi Cốc|Hồ Thác Bà|Hồ Tơ Nưng|Núi Cốc và Thác Bà là hồ nhân tạo, Tơ Nưng ở Gia Lai.
+2|Côn Đảo, nơi có nhà tù thời thuộc địa, thuộc địa phương nào từ tháng 7/2025?|TP.HCM|Cần Thơ|Khánh Hoà|Cà Mau|Trước đó Côn Đảo thuộc tỉnh Bà Rịa – Vũng Tàu.
+2|Từ tháng 7/2025, Việt Nam có bao nhiêu tỉnh, thành?|34|63|44|28|Trong đó có 6 thành phố và 28 tỉnh.
+2|Ruộng bậc thang Mù Cang Chải nay thuộc tỉnh nào?|Lào Cai|Sơn La|Lai Châu|Phú Thọ|Trước tháng 7/2025, nơi này thuộc tỉnh Yên Bái.
+3|Kinh đô nào của Việt Nam nằm ở Ninh Bình vào thế kỷ 10?|Hoa Lư|Cổ Loa|Phong Châu|Tây Đô|Vua Lý Thái Tổ dời đô từ đây ra Thăng Long năm 1010.
+3|Thành nhà Hồ, di sản thế giới xây bằng đá lớn, ở tỉnh nào?|Thanh Hoá|Nghệ An|Ninh Bình|Hà Tĩnh|Thành được xây năm 1397, chỉ trong khoảng 3 tháng.
+3|Công trình Petra khắc trong vách đá hồng ở nước nào?|Jordan|Israel|Ai Cập|Iran|Người Nabataean xây thành phố này.
+3|Quốc gia nào có nhiều múi giờ nhất, tính cả lãnh thổ hải ngoại?|Pháp|Nga|Mỹ|Trung Quốc|Pháp có 12 múi giờ, Nga và Mỹ cùng có 11.
+3|Sân bay quốc tế Long Thành được xây ở tỉnh nào?|Đồng Nai|Tây Ninh|Lâm Đồng|Vĩnh Long|Sân bay này được xây để giảm tải cho Tân Sơn Nhất.
+3|Sa mạc nóng lớn nhất thế giới là sa mạc nào?|Sahara|Gobi|Kalahari|Ả Rập|Nếu tính cả vùng lạnh khô, Nam Cực mới là sa mạc lớn nhất.
+3|Thủ đô nào nằm cao nhất thế giới so với mực nước biển?|La Paz|Quito|Kathmandu|Bogotá|La Paz của Bolivia nằm ở độ cao khoảng 3.600 m.
+3|Cung điện Potala, nơi ở cũ của Đạt Lai Lạt Ma, nằm ở thành phố nào?|Lhasa|Kathmandu|Thimphu|Ulaanbaatar|Cung điện cao 13 tầng, nằm trên một ngọn đồi.
+3|Quần đảo Galápagos, nơi gợi ý tưởng cho Darwin, thuộc nước nào?|Ecuador|Chile|Peru|Colombia|Darwin tới đây năm 1835 trên tàu Beagle.
+3|Cánh đồng Chum với hàng nghìn chum đá cổ ở nước nào?|Lào|Campuchia|Myanmar|Thái Lan|Di tích nằm ở tỉnh Xiêng Khoảng.
+3|Đường hầm Channel nối Anh với nước nào?|Pháp|Bỉ|Hà Lan|Ireland|Đường hầm dài khoảng 50 km, mở năm 1994.
+3|Di sản nào của Việt Nam được UNESCO ghi danh tháng 7/2025, gắn với vua Trần Nhân Tông?|Yên Tử – Vĩnh Nghiêm – Côn Sơn, Kiếp Bạc|Đền Trần Nam Định|Hoàng thành Thăng Long|Chùa Hương|Vua là người lập ra thiền phái Trúc Lâm.
+3|Nước nào nằm lọt hoàn toàn trong lãnh thổ Nam Phi?|Lesotho|Eswatini|Botswana|Namibia|Trên thế giới chỉ có thêm Vatican và San Marino như vậy, đều nằm trong nước Ý.
+3|Cánh đồng muối lớn nhất thế giới, Salar de Uyuni, ở nước nào?|Bolivia|Argentina|Chile|Peru|Khi có lớp nước mỏng, nơi này giống tấm gương khổng lồ.
+3|Chùa vàng Shwedagon là biểu tượng của nước nào?|Myanmar|Thái Lan|Sri Lanka|Lào|Chùa nằm ở thành phố Yangon.
+3|Cây cầu dây văng lớn của Việt Nam bắc qua sông Tiền, khánh thành năm 2000, tên là gì?|Mỹ Thuận|Cần Thơ|Rạch Miễu|Bãi Cháy|Đây là cầu dây văng đầu tiên của Việt Nam, xây với sự giúp đỡ của Úc.
+3|Hòn đảo lớn nhất thế giới là đảo nào?|Greenland|Madagascar|Borneo|New Guinea|Greenland là vùng tự trị thuộc Vương quốc Đan Mạch.
+3|Thủ đô của Kazakhstan từ năm 1997 là thành phố nào?|Astana|Almaty|Tashkent|Bishkek|Thành phố từng đổi tên thành Nur-Sultan từ 2019 đến 2022.
+1|Cầu Rồng biết phun lửa và phun nước nằm ở thành phố nào?|Đà Nẵng|Hải Phòng|Cần Thơ|Huế|Cầu bắc qua sông Hàn.
+1|Hồ Gươm ở Hà Nội còn có tên là gì?|Hồ Hoàn Kiếm|Hồ Tây|Hồ Trúc Bạch|Hồ Bảy Mẫu|Tên hồ gắn với truyền thuyết vua Lê Lợi trả gươm cho Rùa Vàng.
+1|Tháp nghiêng nổi tiếng nhất thế giới nằm ở thành phố nào?|Pisa|Milan|Venice|Naples|Tháp nghiêng vì nền đất một bên quá mềm.
+3|Nước nào có nhiều hòn đảo nhất thế giới?|Thuỵ Điển|Indonesia|Philippines|Hy Lạp|Thuỵ Điển có khoảng 267.000 đảo, phần lớn không có người ở.
+3|Vườn quốc gia nào được thành lập đầu tiên ở Việt Nam, năm 1962?|Cúc Phương|Cát Bà|Ba Vì|Yok Đôn|Vườn nằm trên địa bàn Ninh Bình, Phú Thọ và Thanh Hoá.

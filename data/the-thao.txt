@@ -29,3 +29,23 @@
 3|Ai là người khởi xướng Olympic hiện đại?|Pierre de Coubertin|Jules Rimet|Juan Antonio Samaranch|Jesse Owens|Jules Rimet là người khởi xướng World Cup bóng đá.
 3|Michael Jordan giành cả 6 chức vô địch NBA cùng đội nào?|Chicago Bulls|Los Angeles Lakers|Boston Celtics|Washington Wizards|Các năm 1991-1993 và 1996-1998.
 3|Hoàng Xuân Vinh giành huy chương vàng Olympic 2016 ở nội dung nào?|10 m súng ngắn hơi nam|50 m súng ngắn nam|10 m súng trường hơi nam|25 m súng ngắn bắn nhanh|Anh còn giành thêm huy chương bạc ở nội dung 50 m súng ngắn.
+1|Cầu thủ Cristiano Ronaldo là người nước nào?|Bồ Đào Nha|Tây Ban Nha|Brazil|Argentina|Biệt danh của anh là CR7.
+1|Trong bóng đá, thẻ đỏ nghĩa là gì?|Bị đuổi khỏi sân|Bị nhắc nhở|Được đá phạt|Được thay người|Hai thẻ vàng trong một trận cũng thành thẻ đỏ.
+1|Bơi kiểu nào giống động tác của con ếch?|Bơi ếch|Bơi sải|Bơi ngửa|Bơi bướm|Đây là kiểu bơi chậm nhất trong bốn kiểu thi đấu.
+1|Môn cầu lông dùng dụng cụ gì để đánh?|Vợt|Gậy|Tay không|Chân|Quả cầu thường gắn lông vịt hoặc lông ngỗng.
+1|Taekwondo là môn võ của nước nào?|Hàn Quốc|Nhật Bản|Trung Quốc|Thái Lan|Môn này nổi tiếng với các đòn đá.
+1|Quả bóng nào nhỏ nhất trong các môn sau?|Bóng bàn|Bóng rổ|Bóng chuyền|Bóng đá|Bóng bàn có đường kính 40 mm.
+1|Đội tuyển bóng đá nào có biệt danh "Những chiến binh Sao Vàng"?|Việt Nam|Thái Lan|Malaysia|Indonesia|Biệt danh lấy từ ngôi sao vàng trên quốc kỳ.
+2|Nước nào vô địch World Cup bóng đá nam nhiều nhất, với 5 lần?|Brazil|Đức|Ý|Argentina|Các năm đó là 1958, 1962, 1970, 1994 và 2002.
+2|World Cup 2026 tổ chức ở Mỹ, Mexico và nước nào?|Canada|Brazil|Costa Rica|Cuba|Đây là kỳ đầu tiên có 48 đội.
+2|Đội nào vô địch World Cup 2022?|Argentina|Pháp|Croatia|Maroc|Argentina thắng Pháp ở loạt luân lưu trong trận chung kết.
+2|Nguyễn Thị Ánh Viên nổi tiếng ở môn thể thao nào?|Bơi lội|Điền kinh|Cầu lông|Bắn súng|Cô giành 8 huy chương vàng tại SEA Games 2015.
+2|Vận động viên nào giữ kỷ lục thế giới chạy 100 m nam với 9,58 giây?|Usain Bolt|Carl Lewis|Tyson Gay|Yohan Blake|Anh lập kỷ lục năm 2009 ở Berlin.
+2|HLV nào dẫn U23 Việt Nam vào chung kết U23 châu Á 2018?|Park Hang-seo|Kim Sang-sik|Philippe Troussier|Henrique Calisto|Trận chung kết đá ở Thường Châu, Trung Quốc.
+2|Trong gôn, "hole-in-one" nghĩa là gì?|Vào lỗ chỉ với một gậy|Trượt lỗ|Đánh bóng xuống nước|Thắng cả giải|Cú này còn được gọi là "ace".
+3|Đội nào vô địch World Cup 2026?|Tây Ban Nha|Argentina|Pháp|Anh|Trận chung kết đá ở sân MetLife, bang New Jersey.
+3|Ai là HLV đưa Việt Nam vô địch ASEAN Cup 2024?|Kim Sang-sik|Park Hang-seo|Philippe Troussier|Toshiya Miura|Việt Nam thắng Thái Lan ở chung kết, tháng 1 năm 2025.
+3|Nadia Comăneci đạt điểm 10 tuyệt đối đầu tiên ở Olympic trong môn nào?|Thể dục dụng cụ|Nhảy cầu|Trượt băng|Bơi nghệ thuật|Đó là Olympic Montreal 1976.
+3|Tour de France là cuộc đua gì?|Đua xe đạp|Chạy bộ|Đua ô tô|Đua thuyền|Người dẫn đầu mặc áo vàng.
+3|Tay vợt nào có 24 danh hiệu Grand Slam đơn nam tính đến hết năm 2025?|Novak Djokovic|Roger Federer|Rafael Nadal|Pete Sampras|Nadal có 22, Federer có 20.
+3|SEA Games đầu tiên năm 1959 (tên cũ là SEAP Games) tổ chức ở thành phố nào?|Bangkok|Rangoon|Kuala Lumpur|Singapore|Khi đó giải có 6 đoàn tham dự.

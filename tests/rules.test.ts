@@ -1,5 +1,5 @@
 import test from 'node:test'; import assert from 'node:assert/strict';
-import { build, dare, halved, losers, newPlay, options, right, view, type Match, type Play, type Q } from '../src/rules.ts';
+import { TOPICS, build, dare, halved, losers, newPlay, options, right, view, type Match, type Play, type Q } from '../src/rules.ts';
 const q = (i: number, l: 1 | 2 | 3 = 1, t = 'Lịch sử'): Q => ({ id: 'q' + i, t, l, q: 'Câu ' + i, a: 'đúng' + i, w: ['s1', 's2', 's3'], e: '' });
 const ps = [{ u: 'a', n: 'A', z: 0 }, { u: 'b', n: 'B', z: 1 }], mk = (items: any[], base = items.length, p = ps): Match => ({ id: 'm1', at: 1, ps: p, base, items, dares: ['x', 'y', 'z'] });
 const P = (m: Match, a: string, o: Partial<Play> = {}): Play => ({ ...newPlay(), a: Object.fromEntries([...a].map((c, i) => [i, c === '+' ? right(m, i) : (right(m, i) + 1) % 4]).filter((_, i) => a[i] !== '.')), ...o });
@@ -36,4 +36,8 @@ test('dựng trận: đủ số câu, khó dần, ưu tiên câu mới, câu đ�
   const m = build({ id: 'x', at: 1, ps, count: 10, topics: [], pool, extra: [], only: false, own, dares: [], seen }); assert.equal(m.base, 14); assert.equal(m.items.length, 17); assert.equal(m.items.filter(i => i.by === 'a').length, 2); assert.equal(m.items.filter(i => i.by === 'b').length, 2);
   const main = m.items.slice(0, 14).filter(i => !i.by); assert.deepEqual(main.map(i => i.l), [1, 1, 1, 1, 2, 2, 2, 3, 3, 3]); assert.ok(!m.items.some(i => seen.has(i.id))); assert.equal(new Set(m.items.map(i => i.id)).size, 17); assert.ok(m.items.slice(14).every(i => i.l === 3));
   const one = build({ id: 'x', at: 1, ps, count: 10, topics: ['B'], pool, extra: [], only: false, own: {}, dares: [], seen: new Set() }); assert.ok(one.items.every(i => i.t === 'B')); assert.equal(one.base, 10);
+});
+test('ngẫu nhiên: trận 10 câu phối 10 chủ đề khác nhau, trận sau khác trận trước', () => {
+  const pool = TOPICS.flatMap((t, k) => [...Array(45)].map((_, i) => q(k * 100 + i, (i % 3 + 1) as 1, t))), go = () => build({ id: 'x', at: 1, ps, count: 10, topics: [], pool, extra: [], only: false, own: {}, dares: [], seen: new Set() }), key = (m: Match) => m.items.map(i => i.id).join();
+  const ms = [...Array(20)].map(go); for (const m of ms) assert.equal(new Set(m.items.slice(0, m.base).map(i => i.t)).size, 10); assert.equal(new Set(ms.map(key)).size, 20); assert.equal(new Set(ms.flatMap(m => m.items.map(i => i.t))).size, TOPICS.length);
 });

@@ -29,3 +29,23 @@
 3|Truyện Kiều có bao nhiêu câu thơ?|3.254|2.254|1.254|4.254|Viết theo thể lục bát.
 3|Truyền kỳ mạn lục là tác phẩm của ai?|Nguyễn Dữ|Lê Thánh Tông|Ngô Sĩ Liên|Đoàn Thị Điểm|Chuyện người con gái Nam Xương nằm trong tập truyện này.
 3|Ai là tác giả Giết con chim nhại?|Harper Lee|Toni Morrison|Sylvia Plath|Virginia Woolf|Sách đoạt giải Pulitzer năm 1961.
+1|Trong Cô bé quàng khăn đỏ, con vật nào giả làm bà?|Sói|Cáo|Gấu|Hổ|Truyện có bản của Perrault và của anh em nhà Grimm.
+1|Lọ Lem đánh rơi vật gì ở cung điện?|Chiếc giày|Chiếc nhẫn|Vương miện|Chiếc khăn|Trong bản của Perrault, đó là giày thuỷ tinh.
+1|Nàng Bạch Tuyết sống cùng mấy chú lùn?|7|5|6|8|Truyện có trong tuyển tập của anh em nhà Grimm.
+1|Trong truyện Thạch Sanh, chàng đánh tiếng gì khiến quân giặc xin hàng?|Đàn|Trống|Sáo|Chiêng|Thạch Sanh còn đãi quân giặc bằng niêu cơm ăn mãi không hết.
+1|Trong Rùa và Thỏ chạy thi, ai về nhất?|Rùa|Thỏ|Hoà nhau|Không ai|Thỏ chủ quan, ngủ quên giữa đường.
+1|Chú gấu Winnie-the-Pooh mê ăn gì nhất?|Mật ong|Cà rốt|Chuối|Bánh mì|Tác giả là nhà văn Anh A. A. Milne.
+1|Chàng Aladdin có vật gì chứa thần đèn?|Cây đèn|Cái chai|Chiếc hộp|Cái bình hoa|Truyện thường được xếp trong Nghìn lẻ một đêm.
+2|Chí Phèo là nhân vật của nhà văn nào?|Nam Cao|Ngô Tất Tố|Vũ Trọng Phụng|Nguyễn Công Hoan|Thị Nở nấu cho Chí Phèo bát cháo hành.
+2|Ai là tác giả tiểu thuyết Đất rừng phương Nam?|Đoàn Giỏi|Sơn Nam|Nguyễn Quang Sáng|Hồ Biểu Chánh|Nhân vật chính là cậu bé An.
+2|Thám tử Hercule Poirot là nhân vật của nhà văn nào?|Agatha Christie|Arthur Conan Doyle|Dan Brown|Stephen King|Bà cũng viết Án mạng trên chuyến tàu tốc hành Phương Đông.
+2|Ai viết bộ Chúa tể những chiếc nhẫn?|J. R. R. Tolkien|C. S. Lewis|George R. R. Martin|J. K. Rowling|C. S. Lewis viết Biên niên sử Narnia.
+2|Tam quốc diễn nghĩa kể về ba nước Nguỵ, Thục và nước nào?|Ngô|Tề|Sở|Tần|Tác giả là La Quán Trung.
+2|Tác phẩm Nhật ký trong tù được Bác Hồ viết bằng chữ gì?|Chữ Hán|Chữ Quốc ngữ|Chữ Nôm|Chữ Pháp|Tên gốc là Ngục trung nhật ký.
+2|Ai viết tác phẩm Hai vạn dặm dưới đáy biển?|Jules Verne|H. G. Wells|Victor Hugo|Alexandre Dumas|Tàu ngầm trong truyện tên là Nautilus.
+3|Nhà văn Hàn Quốc nào nhận Nobel Văn học 2024?|Han Kang|Shin Kyung-sook|Cho Nam-joo|Kim Young-ha|Bà là tác giả cuốn Người ăn chay.
+3|Chinh phụ ngâm nguyên tác chữ Hán là của ai?|Đặng Trần Côn|Đoàn Thị Điểm|Nguyễn Gia Thiều|Phan Huy Ích|Bản dịch Nôm nổi tiếng thường được gắn với Đoàn Thị Điểm.
+3|Ai viết tiểu thuyết Chiến tranh và hoà bình?|Lev Tolstoy|Fyodor Dostoevsky|Anton Chekhov|Maxim Gorky|Ông cũng viết Anna Karenina.
+3|Tiểu thuyết Rừng Na Uy (1987) là của nhà văn Nhật nào?|Haruki Murakami|Yasunari Kawabata|Yukio Mishima|Natsume Soseki|Tên sách lấy từ bài hát Norwegian Wood của The Beatles.
+3|Ai là tác giả bài thơ Tây Tiến?|Quang Dũng|Chính Hữu|Hoàng Cầm|Hữu Loan|Bài thơ viết năm 1948 về đoàn quân Tây Tiến.
+3|Tiểu thuyết Frankenstein (1818) là của ai?|Mary Shelley|Bram Stoker|Edgar Allan Poe|Emily Brontë|Frankenstein là tên nhà khoa học, không phải tên con quái vật.
