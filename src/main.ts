@@ -3,20 +3,21 @@ import gsap from 'gsap'; import confetti from 'canvas-confetti'; import qrcode f
 import { COUNTS, GAP, LAST, LEVELS, LIMIT, MONEY, NUDGES, OWN, OWN_MAX, STREAK, STREAK_FROM, TIES, TOPICS, dare, halved, losers, money, options, right, worth, type Q, type View } from './rules.ts';
 import { EMO, Game, okCfg, okQ, qid, text, ZOO, type Ev, type Store } from './sync.ts';
 import { newCode, okCode, p2pRoom, secret, type RoomLike } from './p2p.ts';
-import { cells, fromFile, questions } from './import.ts'; import { parse } from './bank.ts'; import { play, snd } from './sound.ts'; import { balloon, face, Z } from './zoo.ts';
+import { cells, fromFile, questions } from './import.ts'; import { parse } from './bank.ts'; import { bgm, music, play, snd } from './sound.ts'; import { Bot, LEVEL, pair } from './bot.ts'; import { balloon, face, Z } from './zoo.ts';
 
 const $ = <T extends HTMLElement = HTMLElement>(i: string) => document.getElementById(i) as T, H = <T,>(a: readonly T[], f: (x: T, i: number) => string) => a.map(f).join('');
 const esc = (s: string) => s.replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`), ic = (n: string) => `<i class="ph ph-${n}"></i>`, all = <T extends HTMLElement = HTMLElement>(s: string) => [...document.querySelectorAll<T>(s)];
 const calm = matchMedia('(prefers-reduced-motion:reduce)').matches; if (calm) gsap.globalTimeline.timeScale(50);
 const POOL: Q[] = Object.values(import.meta.glob('../data/*.txt', { query: '?raw', import: 'default', eager: true }) as Record<string, string>).flatMap(s => parse(s).qs);
 const DARES = ['Hát một đoạn bài người thắng chọn', 'Bao người thắng một ly nước', 'Gọi người thắng là "đại gia" hết hôm nay', 'Kể một chuyện xấu hổ hồi đi học', 'Bắt chước tiếng con giáp của mình', 'Khen người thắng ba câu thật lòng', 'Để người thắng chọn món ăn lần tới', 'Gửi một tấm hình selfie mặt xấu'];
+const SOLO_DARES = ['Hít đất 10 cái', 'Uống hết một ly nước', 'Đứng dậy vươn vai 30 giây', 'Hát to một câu nhạc Tết', 'Nhắn tin khen một người bạn', 'Cất điện thoại 10 phút', 'Dọn gọn bàn trong 2 phút', 'Bắt chước tiếng con giáp của mình'];
 const TICONS = ['globe-hemisphere-east', 'bank', 'mask-happy', 'palette', 'chart-line-up', 'soccer-ball', 'hourglass-medium', 'film-slate', 'music-notes', 'book-open', 'microphone-stage', 'smiley-wink', 'heart', 'game-controller', 'bowl-food', 'airplane-tilt', 'robot', 'puzzle-piece'];
 
 /* ---------- Lưu trên máy ---------- */
 const db = { get: (k: string): any => { try { return JSON.parse(localStorage.getItem('ttp:' + k) ?? 'null'); } catch { return null; } }, set: (k: string, v: unknown) => { try { localStorage.setItem('ttp:' + k, JSON.stringify(v)); } catch { /* máy chặn lưu */ } } };
-const uid: string = /^[\w-]{12}$/.test(db.get('uid') ?? '') ? db.get('uid') : newCode().slice(0, 12); db.set('uid', uid); snd.on = db.get('snd') !== false;
+const uid: string = /^[\w-]{12}$/.test(db.get('uid') ?? '') ? db.get('uid') : newCode().slice(0, 12); db.set('uid', uid); snd.on = db.get('snd') !== false; bgm.on = db.get('bgm') !== false;
 let own: Q[] = (db.get('own') ?? []).map(okQ).filter(Boolean).slice(0, OWN_MAX), dares: string[] = (db.get('dares') ?? []).map((d: unknown) => text(d, 90)).filter(Boolean), extra: Q[] = (db.get('extra') ?? []).map(okQ).filter(Boolean), only = db.get('only') === true; const seen = new Set<string>(db.get('seen') ?? []);
-let zoo = Number.isInteger(db.get('z')) ? Math.min(ZOO - 1, Math.max(0, db.get('z'))) : Math.floor(Math.random() * ZOO), code = '', g: Game | null = null, room: RoomLike | null = null, stopped = false;
+let zoo = Number.isInteger(db.get('z')) ? Math.min(ZOO - 1, Math.max(0, db.get('z'))) : Math.floor(Math.random() * ZOO), code = '', g: Game | null = null, room: RoomLike | null = null, stopped = false, bot: Bot | null = null, level = [0, 1, 2].includes(db.get('lv')) ? db.get('lv') as number : 1;
 
 /* ---------- Cảnh nền, thông báo ---------- */
 all('.beams').forEach(b => { b.innerHTML = '<i></i><i></i><i></i>'; [...b.children].forEach((x, i) => calm ? gsap.set(x, { rotation: -32 + i * 32 }) : gsap.fromTo(x, { rotation: -44 + i * 32 }, { rotation: -20 + i * 32, duration: 5 + i, yoyo: true, repeat: -1, ease: 'sine.inOut' })); });
@@ -41,18 +42,28 @@ $('pick').onclick = e => { const b = (e.target as Element).closest('button'); if
 
 /* ---------- Vào phòng ---------- */
 const hashCode = () => { const c = new URLSearchParams(location.hash.slice(1)).get('r') ?? ''; return okCode(c) ? c : ''; };
-code = hashCode(); const setHome = () => { $('hint').textContent = code ? 'Bạn được mời vào phòng. Chọn con giáp và đặt tên.' : 'Chọn con giáp, đặt tên rồi rủ bạn vào chơi.'; $('join').textContent = code ? 'Vào phòng' : 'Tạo phòng'; $<HTMLInputElement>('name').value = db.get('name') ?? ''; }; setHome();
-$('enter').onsubmit = e => { e.preventDefault(); const n = text($<HTMLInputElement>('name').value, 14); if (!n) { toast('Bạn chưa đặt tên'); $('name').focus(); return; } db.set('name', n); const host = !code; if (host) { code = newCode(); history.replaceState(null, '', '#r=' + code); } void enter(n, host); };
+code = hashCode(); const setHome = () => { $('hint').textContent = code ? 'Bạn được mời vào phòng. Chọn con giáp và đặt tên.' : 'Chọn con giáp, đặt tên rồi rủ bạn vào chơi.'; $('join').textContent = code ? 'Vào phòng' : 'Tạo phòng'; $<HTMLInputElement>('name').value = db.get('name') ?? ''; $('solo').hidden = !!code; }; setHome();
+const nick = () => { const n = text($<HTMLInputElement>('name').value, 14); if (!n) { toast('Bạn chưa đặt tên'); $('name').focus(); } else db.set('name', n); return n; };
+$('enter').onsubmit = e => { e.preventDefault(); const n = nick(); if (!n) return; const host = !code; if (host) { code = newCode(); history.replaceState(null, '', '#r=' + code); } void enter(n, host); };
 addEventListener('hashchange', () => { if (hashCode() !== code) location.reload(); });
 async function enter(n: string, host: boolean) {
   $<HTMLButtonElement>('join').disabled = true; let s: Awaited<ReturnType<typeof secret>>; try { s = await secret(code); room = await p2pRoom(s); } catch (e) { console.error(e); $<HTMLButtonElement>('join').disabled = false; toast('Trình duyệt này không mở được phòng. Hãy dùng link https.'); return; }
   // chỉ giữ dữ liệu của 5 phòng gần nhất
-  const list: string[] = [s.topic, ...(db.get('rooms') ?? []).filter((r: string) => r !== s.topic)]; for (const r of list.splice(5)) try { localStorage.removeItem('ttp:room:' + r); } catch { /* bỏ qua */ } db.set('rooms', list);
-  const store: Store = { get: () => db.get('room:' + s.topic), set: (_k, v) => db.set('room:' + s.topic, v) };
-  g = new Game(room, store, { u: uid, n, z: zoo, h: host, cfg: okCfg(db.get('cfg')), own, dr: dares }); g.me.xn = extra.length; g.onNote = toast; g.onEvent = onEvent; g.onLine = l => { if (l.u !== uid) play('msg'); bubble(l.s, l.u); if (sheet === 'chat') drawLog(); else if (l.u !== uid) { all('#oc,#lchat,#echat').forEach(b => b.classList.add('new')); if ($('game').hidden) toast(l.n + ': ' + l.s); } };
+  const list: string[] = [s.topic, ...(db.get('rooms') ?? []).filter((r: string) => r !== s.topic)]; for (const r of list.splice(5)) try { localStorage.removeItem('ttp:room:' + r); } catch { /* bỏ qua */ } db.set('rooms', list); sit(n, host, s.topic); if (host) invite();
+}
+/** Đấu với máy: không dùng mạng, phòng nằm trong trang. #may trên địa chỉ để tải lại trang vẫn vào đúng trận. */
+function solo(n: string, fresh: boolean) {
+  if (fresh) for (const k of ['may', 'may-bot']) db.set('room:' + k, null); history.replaceState(null, '', '#may'); const [a, b] = pair('chơi với máy, không cần mạng'); room = a; sit(n, true, 'may');
+  bot = new Bot(b, { get: () => db.get('room:may-bot'), set: (_k, v) => db.set('room:may-bot', v) }, (zoo + 6) % ZOO, okCfg(null), g!.me.jo, () => level); $('invite').hidden = $('town').hidden = true; $('lv').hidden = false; loop();
+}
+$('solo').onclick = () => { const n = nick(); if (n) solo(n, true); };
+$('lv').onclick = () => { if (g?.match) return; level = (level + 1) % 3; db.set('lv', level); play('tap'); draw(); };
+function sit(n: string, host: boolean, topic: string) {
+  const store: Store = { get: () => db.get('room:' + topic), set: (_k, v) => db.set('room:' + topic, v) };
+  g = new Game(room!, store, { u: uid, n, z: zoo, h: host, cfg: okCfg(db.get('cfg')), own, dr: dares }); g.me.xn = extra.length; g.onNote = toast; g.onEvent = onEvent; g.onLine = l => { if (l.u !== uid) play('msg'); bubble(l.s, l.u); if (sheet === 'chat') drawLog(); else if (l.u !== uid) { all('#oc,#lchat,#echat').forEach(b => b.classList.add('new')); if ($('game').hidden) toast(l.n + ': ' + l.s); } };
   // cùng một người mở hai tab: tab mới chơi tiếp, tab cũ dừng
-  try { const me = newCode(), bc = new BroadcastChannel('ttp-' + s.topic); bc.onmessage = e => { if (e.data !== me && !stopped) { stopped = true; open('dup', 'Đang mở ở tab khác', '<p>Game đang chạy ở một tab khác trên máy này.</p><button class="go" id="here">Chơi ở tab này</button>'); $('here').onclick = () => location.reload(); } }; bc.postMessage(me); } catch { /* trình duyệt cũ */ }
-  $('home').hidden = true; $('room').hidden = false; setInterval(loop, 100); loop(); if (host) invite();
+  try { const me = newCode(), bc = new BroadcastChannel('ttp-' + topic); bc.onmessage = e => { if (e.data !== me && !stopped) { stopped = true; open('dup', 'Đang mở ở tab khác', '<p>Game đang chạy ở một tab khác trên máy này.</p><button class="go" id="here">Chơi ở tab này</button>'); $('here').onclick = () => location.reload(); } }; bc.postMessage(me); } catch { /* trình duyệt cũ */ }
+  $('home').hidden = true; $('room').hidden = false; setInterval(loop, 100); loop();
 }
 let lamp: { release(): Promise<void> } | null = null; const wake = async () => { try { if (g?.match && !lamp && document.visibilityState === 'visible') { const l = await (navigator as any).wakeLock?.request('screen'); if (l) { lamp = l; l.addEventListener('release', () => lamp = null); } } } catch { /* máy không cho giữ sáng */ } };
 
@@ -62,13 +73,13 @@ const edit = (f: (c: { t: number[]; c: number }) => void) => { if (!g) return; i
 // Danh sách chủ đề rỗng là "Ngẫu nhiên": game tự phối mọi chủ đề
 $('topics').onclick = e => { const b = (e.target as Element).closest<HTMLElement>('button'); if (b) edit(c => { const i = +b.dataset.i!, next = c.t.includes(i) ? c.t.filter(k => k !== i) : [...c.t, i]; c.t = i < 0 || next.length === TOPICS.length ? [] : next; }); };
 $('nums').onclick = e => { const b = (e.target as Element).closest<HTMLElement>('button'); if (b) edit(c => { c.c = +b.dataset.c!; }); };
-$('start').onclick = () => { if (!g) return; if (g.mine && g.here().length < 2) return invite(); if (g.start(POOL, extra, only, seen, DARES)) play('next'); };
+$('start').onclick = () => { if (!g) return; if (g.mine && g.here().length < 2) return invite(); if (g.start(POOL, extra, only, seen, bot ? SOLO_DARES : DARES)) play('next'); };
 let railT: string | null = null; // chủ đề khách thấy lần trước: đổi thì cuộn tới chỗ đang chọn
 function drawLobby() {
   const s = g!, h = s.here(), cfg = s.cfg(), boss = s.boss(), mine = s.mine;
   $('crew').innerHTML = H(h, p => `<div class="m"><span style="background:${Z[p.z][1]}">${face(p.z)}</span><small>${p.u === boss ? ic('crown') : ''}${esc(p.u === uid ? 'Bạn' : p.n)}</small></div>`) + (h.length < 2 ? '<p>Chưa có ai khác. Bấm mã QR để mời.</p>' : '');
   [...$('topics').children].forEach((b, i) => b.setAttribute('aria-pressed', String(i ? cfg.t.includes(i - 1) : !cfg.t.length))); if (!mine && railT !== (railT = cfg.t.join())) { const r = $('topics'), b = r.querySelector<HTMLElement>('[aria-pressed=true]'); if (b) r.scrollLeft += b.getBoundingClientRect().left - r.getBoundingClientRect().left - 16; } [...$('nums').children].forEach(b => b.setAttribute('aria-pressed', String(+(b as HTMLElement).dataset.c! === cfg.c)));
-  $('room').classList.toggle('guest', !mine); $('town').lastElementChild!.textContent = `Đố nhau (${own.length})`; $('tdare').lastElementChild!.textContent = `Thử thách (${dares.length})`; $('txls').hidden = !mine; $('txls').lastElementChild!.textContent = `Excel (${extra.length})`;
+  $('room').classList.toggle('guest', !mine); $('town').lastElementChild!.textContent = `Đố nhau (${own.length})`; $('tdare').lastElementChild!.textContent = `Thử thách (${dares.length})`; $('lv').lastElementChild!.textContent = 'Máy: ' + LEVEL[level]; $('txls').hidden = !mine; $('txls').lastElementChild!.textContent = `Excel (${extra.length})`;
   const b = $<HTMLButtonElement>('start'); b.disabled = !mine; b.textContent = mine ? h.length < 2 ? 'Mời bạn vào phòng' : 'Cất cánh' : boss ? `Chờ ${h.find(p => p.u === boss)?.n ?? 'chủ phòng'} bắt đầu` : room!.connected() ? 'Đang tìm chủ phòng' : 'Đang kết nối';
   const z = s.me.z; if (z !== zoo) { zoo = z; db.set('z', z); slide(z); } paint();
 }
@@ -98,15 +109,16 @@ $('txls').onclick = () => {
   $('xa').onclick = async () => { const f = $<HTMLInputElement>('xf').files?.[0], s = $<HTMLTextAreaElement>('xt').value; if (!f && !s.trim()) return toast('Dán ô hoặc chọn file trước'); try { take(f ? await fromFile(f) : questions(cells(s))); $<HTMLInputElement>('xf').value = $<HTMLTextAreaElement>('xt').value = ''; } catch (e) { console.warn(e); $('xe').textContent = 'Không đọc được file này. Hãy lưu lại dạng .xlsx.'; } };
 };
 // số trong luật lấy thẳng từ rules.ts để không lệch với cách game tính
+const flipBgm = () => { bgm.on = !bgm.on; db.set('bgm', bgm.on); music(); paintBgm(); }, paintBgm = () => { $('bgm').classList.toggle('off', !bgm.on); $('bgm').setAttribute('aria-pressed', String(bgm.on)); }; paintBgm(); $('bgm').onclick = flipBgm;
 const law = () => { const sec = (ms: number) => ms / 1000, part = (i: string, t: string, l: string[], tag = 'ul') => `<section><h3>${ic(i)}${t}</h3><${tag}>${H(l, x => `<li>${x}</li>`)}</${tag}></section>`; open('law', 'Luật chơi', `<div class="law">${[
-  part('game-controller', 'Cách chơi', ['Tạo phòng rồi gửi link hoặc mã QR cho bạn.', 'Chủ phòng chọn chủ đề, số câu rồi bấm <b>Cất cánh</b>.', 'Chọn đáp án rồi <b>nhấn giữ</b> nút ở giữa để chốt.', 'Mọi người chốt xong thì lật đáp án. Ai cũng bấm <b>Tiếp</b> mới sang câu sau.'], 'ol'),
+  part('game-controller', 'Cách chơi', ['Tạo phòng rồi gửi link hoặc mã QR cho bạn. Chơi một mình thì bấm <b>Đấu với máy</b>.', 'Chủ phòng chọn chủ đề, số câu rồi bấm <b>Cất cánh</b>.', 'Chọn đáp án rồi <b>nhấn giữ</b> nút ở giữa để chốt.', 'Mọi người chốt xong thì lật đáp án. Ai cũng bấm <b>Tiếp</b> mới sang câu sau.'], 'ol'),
   part('trophy', 'Tính điểm', [`Đúng câu dễ, vừa, khó: <b>${MONEY[1]}, ${MONEY[2]}, ${MONEY[3]} triệu</b>. Câu đố nhau: <b>${OWN} triệu</b>.`, `Đúng từ câu thứ ${STREAK_FROM} liên tiếp: thêm <b>${STREAK} triệu</b> mỗi câu.`, `Hoà điểm cao nhất thì có tối đa ${TIES} câu phụ.`, 'Người thua quay thử thách.']),
   part('hourglass-medium', 'Thời gian và nhắc', [`Mỗi câu tối đa <b>${sec(LIMIT)} giây</b>. Chưa chốt thì 0 điểm.`, `Chốt rồi thì nhắc được bạn, tối đa <b>${NUDGES} lần</b>, cách nhau ${sec(GAP)} giây.`, `Bị nhắc lần ${NUDGES} mà ${sec(LAST)} giây sau chưa chốt thì mất điểm câu đó. Phòng 2 người: người kia <b>trả lời đúng</b> thì nhận luôn phần điểm này.`]),
   part('lightning', 'Trợ giúp, mỗi thứ 1 lần mỗi trận', ['<b>50:50</b>: bỏ 2 đáp án sai.', '<b>x2</b>: đúng thì nhân đôi điểm của mình. Bấm trước khi chốt.']),
 ].join('')}</div><button class="go" id="lawok">Đã hiểu</button>`); $('lawok').onclick = shut; };
 $('how').onclick = law;
-const menu = () => { open('menu', 'Menu', `<p>Kết nối: ${room!.via()}. ${H(g!.here(), p => esc(p.u === uid ? 'Bạn' : p.n)).length ? 'Trong phòng: ' + g!.here().map(p => esc(p.u === uid ? 'Bạn' : p.n)).join(', ') + '.' : ''}</p><div class="menu-l"><button id="ms">${ic(snd.on ? 'speaker-high' : 'speaker-slash')} Âm thanh: ${snd.on ? 'bật' : 'tắt'}</button><button id="mi">${ic('share-network')} Mời bạn</button><button id="ml">${ic('book-open')} Luật chơi</button>${g!.match && g!.mine ? `<button id="me">${ic('arrows-clockwise')} Dừng trận này</button>` : ''}<button id="mh">${ic('house')} Rời phòng</button></div>`);
-  $('ms').onclick = () => { snd.on = !snd.on; db.set('snd', snd.on); shut(); menu(); }; $('mi').onclick = () => { shut(); invite(); }; $('ml').onclick = () => { shut(); law(); }; if ($('me')) $('me').onclick = e => { const b = e.currentTarget as HTMLElement; if (b.dataset.sure) { g!.close(); shut(); } else { b.dataset.sure = '1'; b.textContent = 'Bấm lần nữa để dừng, tiền trận này sẽ mất'; } }; $('mh').onclick = () => { history.replaceState(null, '', location.pathname); location.reload(); }; };
+const menu = () => { open('menu', 'Menu', `<p>Kết nối: ${room!.via()}. ${H(g!.here(), p => esc(p.u === uid ? 'Bạn' : p.n)).length ? 'Trong phòng: ' + g!.here().map(p => esc(p.u === uid ? 'Bạn' : p.n)).join(', ') + '.' : ''}</p><div class="menu-l"><button id="ms">${ic(snd.on ? 'speaker-high' : 'speaker-slash')} Âm thanh: ${snd.on ? 'bật' : 'tắt'}</button><button id="mb">${ic('music-notes')} Nhạc nền: ${bgm.on ? 'bật' : 'tắt'}</button>${bot ? '' : `<button id="mi">${ic('share-network')} Mời bạn</button>`}<button id="ml">${ic('book-open')} Luật chơi</button>${g!.match && g!.mine ? `<button id="me">${ic('arrows-clockwise')} Dừng trận này</button>` : ''}<button id="mh">${ic('house')} Rời phòng</button></div>`);
+  $('ms').onclick = () => { snd.on = !snd.on; db.set('snd', snd.on); shut(); menu(); }; $('mb').onclick = () => { flipBgm(); shut(); menu(); }; if (!bot) $('mi').onclick = () => { shut(); invite(); }; $('ml').onclick = () => { shut(); law(); }; if ($('me')) $('me').onclick = e => { const b = e.currentTarget as HTMLElement; if (b.dataset.sure) { g!.close(); shut(); } else { b.dataset.sure = '1'; b.textContent = 'Bấm lần nữa để dừng, tiền trận này sẽ mất'; } }; $('mh').onclick = () => { history.replaceState(null, '', location.pathname); location.reload(); }; };
 $('lmenu').onclick = $('gmenu').onclick = menu;
 
 /* ---------- Bàn chơi ---------- */
@@ -172,7 +184,7 @@ $('dares').onclick = e => { if ((e.target as Element).closest('.spin')) { g!.spi
 let sig = '';
 function draw() {
   if (!g) return; const v = g.view(), s = !v ? 'lobby' : v.stage === 'end' && !(shown.endsWith('ask') && until) ? 'end' : 'game';
-  for (const id of ['lobby', 'game', 'end']) $(id).hidden = id !== s; if (s === 'lobby') { if (shown || ek) { shown = qk = ek = ''; requestAnimationFrame(() => slide(zoo, false)); } drawLobby(); } else if (s === 'game') { ek = ''; drawGame(v!); } else drawEnd(v!);
+  for (const id of ['lobby', 'game', 'end']) $(id).hidden = id !== s; if (bgm.low !== (s === 'game')) { bgm.low = s === 'game'; music(); } if (s === 'lobby') { if (shown || ek) { shown = qk = ek = ''; requestAnimationFrame(() => slide(zoo, false)); } drawLobby(); } else if (s === 'game') { ek = ''; drawGame(v!); } else drawEnd(v!);
 }
 let sec = -1;
 function clock() {
@@ -181,8 +193,8 @@ function clock() {
   if (s !== sec) { sec = s; if (me && s <= 5 && s) play('tap'); }
 }
 function loop() {
-  if (!g || stopped) return; g.tick(); const v = g.view(), k = JSON.stringify([g.match?.id, v?.i, v?.stage, v?.wait, v?.rows.map(r => r.score), g.here().map(p => [p.u, p.n, p.z, p.own.length]), g.cfg(), g.boss(), g.me.p.f, g.plays().size, [...g.plays().values()].map(p => p.sp), v?.wait.filter(u => g!.canSkip(u)), !g.match && room!.connected(), extra.length, own.length, dares.length, v?.stage === 'ask' && [Math.ceil(g.cool() / 1000), g.nudges()]]);
+  if (!g || stopped) return; bot?.tick(); g.tick(); const v = g.view(), k = JSON.stringify([g.match?.id, v?.i, v?.stage, v?.wait, v?.rows.map(r => r.score), g.here().map(p => [p.u, p.n, p.z, p.own.length]), g.cfg(), g.boss(), g.me.p.f, g.plays().size, [...g.plays().values()].map(p => p.sp), v?.wait.filter(u => g!.canSkip(u)), !g.match && room!.connected(), extra.length, own.length, dares.length, v?.stage === 'ask' && [Math.ceil(g.cool() / 1000), g.nudges()]]);
   if (k !== sig || until) { sig = k; draw(); } clock(); void wake();
 }
 addEventListener('resize', () => { if (g?.match && !$('game').hidden) bals(g.view()!, false); else if (!$('lobby').hidden) slide(zoo, false); });
-requestAnimationFrame(() => { slide(zoo, false); paint(); }); if (code && db.get('name')) void (async () => { const t = (await secret(code)).topic; if (db.get('room:' + t)) await enter(db.get('name'), false); })().catch(() => {});
+requestAnimationFrame(() => { slide(zoo, false); paint(); }); if (location.hash === '#may' && db.get('name')) solo(db.get('name'), false); else if (code && db.get('name')) void (async () => { const t = (await secret(code)).topic; if (db.get('room:' + t)) await enter(db.get('name'), false); })().catch(() => {});

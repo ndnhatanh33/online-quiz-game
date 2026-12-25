@@ -6,13 +6,13 @@
 <meta name="theme-color" content="#0a4db0"><meta name="referrer" content="no-referrer">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 158'%3E%3Cpath d='M50 2c30 0 47 21 47 44 0 25-22 38-29 52H32C25 84 3 71 3 46 3 23 20 2 50 2z' fill='%23ffcb3d'/%3E%3Cpath d='M27 125h46l-5 27H32z' fill='%23b8742f'/%3E%3C/svg%3E">
 </head><body><div id="app">
-<section class="view" id="lobby"><div class="beams"></div>
+<section class="view" id="lobby"><div class="beams"></div><button class="ic bgm" id="bgm" aria-label="Nhạc nền"><i class="ph ph-music-notes"></i></button>
  <header class="logo"><h1>Trở thành <b>Tỷ phú</b></h1></header>
  <div class="pick" id="pick" role="group" aria-label="Chọn con giáp"></div>
- <div class="dock" id="home"><form id="enter" class="stack"><label for="name" id="hint"></label><input id="name" maxlength="14" autocomplete="nickname" placeholder="Tên của bạn"><button class="go" id="join"></button><button type="button" class="alt how" id="how"><i class="ph ph-book-open"></i> Luật chơi</button></form></div>
+ <div class="dock" id="home"><form id="enter" class="stack"><label for="name" id="hint"></label><input id="name" maxlength="14" autocomplete="nickname" placeholder="Tên của bạn"><button class="go" id="join"></button><div class="half"><button type="button" class="alt how" id="solo"><i class="ph ph-robot"></i> Đấu với máy</button><button type="button" class="alt how" id="how"><i class="ph ph-book-open"></i> Luật chơi</button></div></form></div>
  <div class="dock" id="room" hidden><div class="crew"><div class="rail2" id="crew"></div><button class="ic" id="invite" aria-label="Mời bạn"><i class="ph ph-qr-code"></i></button><button class="ic" id="lchat" aria-label="Mở chat"><i class="ph ph-chat-circle-dots"></i></button><button class="ic" id="lmenu" aria-label="Menu"><i class="ph ph-list"></i></button></div>
  <div class="rail" id="topics" role="group" aria-label="Chủ đề"></div><div class="nums" id="nums" role="group" aria-label="Số câu"></div>
- <div class="tools"><button id="town"><i class="ph ph-pencil-line"></i><span></span></button><button id="tdare"><i class="ph ph-fire"></i><span></span></button><button id="txls"><i class="ph ph-file-xls"></i><span></span></button></div>
+ <div class="tools"><button id="lv" hidden><i class="ph ph-robot"></i><span></span></button><button id="town"><i class="ph ph-pencil-line"></i><span></span></button><button id="tdare"><i class="ph ph-fire"></i><span></span></button><button id="txls"><i class="ph ph-file-xls"></i><span></span></button></div>
  <button class="go" id="start"></button></div>
 </section>
 <section class="view" id="game" hidden>

@@ -25,6 +25,22 @@ Trong game có mục **Luật chơi** ở màn hình đầu và trong menu.
 - **Thử thách**: người thua quay ngẫu nhiên, được đổi 1 lần.
 - Ai mất kết nối quá 30 giây thì người còn lại có nút **Bỏ qua**. Mở lại link phòng trên cùng máy, cùng trình duyệt thì chơi tiếp với điểm cũ.
 
+## Đấu với máy
+
+Bấm **Đấu với máy** ở màn hình đầu. Không cần bạn chơi cùng và không cần mạng sau khi trang đã mở. Ở phòng chờ, bấm nút **Máy** để đổi mức:
+
+| Mức | Tỉ lệ máy đúng ở câu dễ / vừa / khó |
+|---|---|
+| Dễ | 55% / 40% / 25% |
+| Vừa | 75% / 60% / 45% |
+| Khó | 92% / 80% / 65% |
+
+Máy theo đúng luật như người, nhưng chỉ nhắc bạn tối đa 2 lần mỗi câu.
+
+## Nhạc nền
+
+Nhạc do game tự tạo bằng Web Audio, giai điệu soạn riêng nên không dính bản quyền. Tắt hoặc bật bằng nút nốt nhạc ở góc trên, hoặc trong menu.
+
 ## Thêm câu hỏi
 
 **Dùng riêng trên máy bạn:** ở phòng chờ, chủ phòng bấm **Excel**, rồi dán ô copy từ Excel hoặc chọn file `.xlsx`. Có link tải file mẫu ngay trong đó.

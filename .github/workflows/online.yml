@@ -69,6 +69,11 @@ jobs:
           node-version: 22
       - run: npm i --no-save --ignore-scripts playwright && npx playwright install --with-deps --only-shell chromium
       - run: node tests/online-solo.mjs
+      - if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: solo
+          path: dist-test/solo
   compare:
     needs: play
     if: always()
