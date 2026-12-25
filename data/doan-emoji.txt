@@ -1,0 +1,143 @@
+# Đoán emoji
+1|🦁👑 // Phim hoạt hình nào đây?|Vua sư tử|Madagascar|Cậu bé rừng xanh|Kỷ băng hà|Chú sư tử Simba lớn lên và giành lại ngôi vua.
+1|❄️👸⛄ // Phim hoạt hình nào đây?|Nữ hoàng băng giá|Bạch Tuyết|Lọ Lem|Người đẹp ngủ trong rừng|Nữ hoàng Elsa làm ra băng tuyết, người tuyết là Olaf.
+1|🐠🔍👨 // Phim hoạt hình nào đây?|Đi tìm Nemo|Nàng tiên cá|Hàm cá mập|Moana|Cá bố Marlin vượt đại dương đi tìm con trai Nemo.
+1|🐼🥋🍜 // Phim hoạt hình nào đây?|Kung Fu Panda|Zootopia|Gấu Pooh|Madagascar|Gấu trúc Po mê mì và trở thành Thần Long Đại Hiệp.
+1|🚢🧊💔 // Phim nào đây?|Titanic|Cướp biển vùng Caribbean|Cuộc đời của Pi|Hàm cá mập|Con tàu đâm vào băng trôi, chuyện tình của Jack và Rose dang dở.
+1|🕷️👦🏙️ // Siêu anh hùng nào đây?|Người Nhện|Người Kiến|Người Dơi|Người Sắt|Peter Parker đu tơ giữa thành phố New York.
+1|🧹⚡👓 // Bộ truyện nào đây?|Harry Potter|Biên niên sử Narnia|Phù thủy xứ Oz|Chúa tể những chiếc nhẫn|Harry có vết sẹo tia chớp, đeo kính và chơi Quidditch trên chổi bay.
+1|😀😢😡😱🧠 // Phim hoạt hình nào đây?|Những mảnh ghép cảm xúc|Vút bay|Hành trình cảm xúc|Coco|Phim Inside Out: các cảm xúc sống trong đầu cô bé Riley.
+1|👸🍎💤 // Truyện cổ tích nào đây?|Bạch Tuyết|Công chúa tóc mây|Nàng tiên cá|Cô bé bán diêm|Công chúa cắn quả táo độc của hoàng hậu.
+1|🎃👠🕛 // Truyện cổ tích nào đây?|Cô bé Lọ Lem|Công chúa hạt đậu|Tấm Cám|Người đẹp và quái vật|Xe bí ngô và váy áo biến mất lúc nửa đêm, chỉ còn chiếc giày.
+1|👦🏠🎄🤕 // Phim nào đây?|Ở nhà một mình|Bí kíp luyện rồng|Charlie và nhà máy sô-cô-la|Vua sư tử|Cậu bé Kevin bị bỏ quên dịp Giáng sinh và đặt bẫy bọn trộm.
+1|🍌💛👓 // Nhân vật nào đây?|Minions|SpongeBob|Pikachu|Gà con Tweety|Đám Minions màu vàng, đeo kính và mê chuối.
+1|🦈👶🎵 // Bài hát thiếu nhi nào đây?|Baby Shark|Cá vàng bơi|Chú ếch con|Bé yêu biển lắm|Bài Baby Shark do Pinkfong làm nổi tiếng khắp thế giới.
+1|🐸👶🎵 // Bài hát thiếu nhi nào đây?|Chú ếch con|Cả nhà thương nhau|Gà trống thổi kèn|Một con vịt|Bài hát kể về chú ếch con có đôi mắt tròn.
+1|🦋💛🎵 // Bài hát thiếu nhi nào đây?|Kìa con bướm vàng|Con cào cào|Chị ong nâu và em bé|Đàn gà con|Bài này dùng giai điệu Frère Jacques của Pháp.
+1|1️⃣🦆🎵 // Bài hát thiếu nhi nào đây?|Một con vịt|Đàn gà con|Hai con thằn lằn con|Chim chích bông|Một con vịt xòe ra hai cái cánh.
+1|🐘👶🎵 // Bài hát thiếu nhi nào đây?|Chú voi con ở Bản Đôn|Chú ếch con|Trời nắng trời mưa|Đố bạn|Bài hát của nhạc sĩ Phạm Tuyên.
+1|🎄🔔🛷 // Bài hát nào đây?|Jingle Bells|Happy New Year|Silent Night|Last Christmas|Tiếng chuông leng keng trên chiếc xe trượt tuyết.
+1|🚶🏠❤️ // Bài hát nào của Đen Vâu và JustaTee?|Đi về nhà|Hai triệu năm|Mười năm|Lối nhỏ|Đi đâu xa rồi cũng muốn trở về nhà.
+1|💵🏠👩 // Bài hát nào của Đen Vâu?|Mang tiền về cho mẹ|Trốn tìm|Bài này chill phết|Nấu ăn cho em|Bài hát ra mắt cuối năm 2021, có Nguyên Thảo hát cùng.
+1|👴🐔👵🦆 // Câu thành ngữ nào đây?|Ông nói gà, bà nói vịt|Gà cùng một mẹ|Nước đổ đầu vịt|Mẹ gà con vịt|Mỗi người nói một đằng, không ai hiểu ai.
+1|🐜🐜🍚🏠 // Câu tục ngữ nào đây?|Kiến tha lâu cũng đầy tổ|Đất lành chim đậu|Ăn cây nào rào cây ấy|Con sâu làm rầu nồi canh|Chăm chỉ từng chút rồi cũng thành công.
+1|🐸⬇️🕳️ // Câu thành ngữ nào đây?|Ếch ngồi đáy giếng|Cóc kiện trời|Chó cắn áo rách|Đầu voi đuôi chuột|Chỉ người hiểu biết ít mà tưởng mình biết hết.
+1|👀🐘🤷 // Câu thành ngữ nào đây?|Thầy bói xem voi|Được voi đòi tiên|Cưỡi ngựa xem hoa|Đầu voi đuôi chuột|Mỗi thầy sờ một chỗ rồi cãi nhau con voi trông ra sao.
+1|🍎💭🌳 // Câu tục ngữ nào đây?|Ăn quả nhớ kẻ trồng cây|Uống nước nhớ nguồn|Gieo gió gặt bão|Trồng cây có ngày ăn quả|Hưởng thành quả thì phải nhớ ơn người làm ra.
+1|🌧️➡️☀️ // Câu nói nào đây?|Sau cơn mưa trời lại sáng|Chớp đông nhay nháy gà gáy thì mưa|Nắng mưa là bệnh của trời|Mưa dầm thấm lâu|Khó khăn rồi sẽ qua.
+1|🐋😋🐟 // Câu tục ngữ nào đây?|Cá lớn nuốt cá bé|Cá không ăn muối cá ươn|Cá mè một lứa|Con cá mất là con cá to|Kẻ mạnh lấn át kẻ yếu.
+1|🐂🍜 // Món ăn nào đây?|Phở bò|Bún cá|Miến gà|Bún ốc|Bò là thịt, tô là phở.
+1|🦀🍅🍜 // Món ăn nào đây?|Bún riêu cua|Bún chả|Phở gà|Mì Quảng|Nước dùng nấu từ cua đồng và cà chua.
+1|☕🥛🧊 // Đồ uống nào đây?|Cà phê sữa đá|Trà sữa trân châu|Cà phê trứng|Sữa chua đánh đá|Cà phê, sữa đặc và đá.
+1|☕🥚 // Đồ uống nào đây?|Cà phê trứng|Cà phê cốt dừa|Cà phê muối|Bạc xỉu|Món cà phê nổi tiếng của Hà Nội, có lớp kem trứng ở trên.
+1|🗼🥐🍷 // Nước nào đây?|Pháp|Bỉ|Thụy Sĩ|Đức|Tháp Eiffel, bánh sừng bò và rượu vang.
+1|🗻🌸🍣 // Nước nào đây?|Nhật Bản|Hàn Quốc|Trung Quốc|Thái Lan|Núi Phú Sĩ, hoa anh đào và sushi.
+1|🦘🐨🏄 // Nước nào đây?|Úc|Brazil|Nam Phi|New Zealand|Kangaroo và koala là hai loài thú nổi tiếng của Úc.
+1|🍁🏒🥞 // Nước nào đây?|Canada|Na Uy|Thụy Điển|Nga|Lá phong, khúc côn cầu và bánh kếp với si rô phong.
+1|🍕🍝🛵 // Nước nào đây?|Ý|Tây Ban Nha|Hy Lạp|Mexico|Pizza, mì ống và xe Vespa.
+1|🥟🐼🧧 // Nước nào đây?|Trung Quốc|Nhật Bản|Hàn Quốc|Singapore|Gấu trúc chỉ sống hoang dã ở Trung Quốc.
+1|🐢🐇🏁 // Truyện ngụ ngôn nào đây?|Rùa và Thỏ|Cáo và Quạ|Kiến và Châu Chấu|Sói và Cừu non|Thỏ ngủ quên nên thua Rùa.
+1|👧🔴🐺👵 // Truyện cổ tích nào đây?|Cô bé quàng khăn đỏ|Ba chú heo con|Hansel và Gretel|Chó sói và bảy chú dê con|Chó sói giả làm bà ngoại để lừa cô bé.
+1|🐷🐷🐷🏠🐺 // Truyện cổ tích nào đây?|Ba chú heo con|Chú mèo đi hia|Cô bé quàng khăn đỏ|Nhạc sĩ thành Bremen|Chỉ ngôi nhà bằng gạch đứng vững trước chó sói.
+1|⛰️🆚🌊 // Truyện dân gian nào đây?|Sơn Tinh, Thủy Tinh|Con Rồng cháu Tiên|Sự tích hồ Gươm|Mai An Tiêm|Thần Núi và Thần Nước cùng muốn cưới Mị Nương.
+1|🐟👠👑 // Truyện dân gian nào đây?|Tấm Cám|Thạch Sanh|Cây khế|Sọ Dừa|Cá bống, chiếc hài đánh rơi và ngôi hoàng hậu.
+1|👃🤥🧚 // Nhân vật nào đây?|Pinocchio|Peter Pan|Aladdin|Doraemon|Cứ nói dối là mũi cậu bé người gỗ dài ra.
+1|🐱🤖🔔 // Nhân vật nào đây?|Doraemon|Hello Kitty|Garfield|Tom|Mèo máy đeo chuông vàng ở cổ.
+1|🍄👨🐢 // Trò chơi nào đây?|Super Mario|Sonic|Pac-Man|Contra|Mario ăn nấm để lớn và nhảy lên đầu rùa.
+1|🐦😡🐷 // Trò chơi nào đây?|Angry Birds|Flappy Bird|Candy Crush|Crossy Road|Bầy chim giận dữ vì lũ heo xanh trộm trứng.
+2|🦖🏞️🚙 // Phim nào đây?|Công viên kỷ Jura|King Kong|Kỷ băng hà|Godzilla|Khủng long được hồi sinh trong một công viên.
+2|👻🚫🔫 // Phim nào đây?|Biệt đội săn ma|Chuyến tàu sinh tử|Ma trận|Người nhện|Phim Ghostbusters, logo là con ma trong biển cấm.
+2|🏠🎈👴👦 // Phim hoạt hình nào đây?|Vút bay|Robinson nhí|Ngôi nhà quái vật|Coco|Phim Up: ông Carl buộc bóng bay cho cả căn nhà bay lên.
+2|🐀🍲🗼 // Phim hoạt hình nào đây?|Chú chuột đầu bếp|Tom và Jerry|Chú chuột Stuart|Công chúa và chàng ếch|Phim Ratatouille: chú chuột Remy nấu ăn ở Paris.
+2|🤖🌱🌍 // Phim hoạt hình nào đây?|WALL-E|Biệt đội Big Hero 6|Transformers|Astro Boy|Robot dọn rác tìm thấy mầm cây trên Trái Đất bỏ hoang.
+2|🧞🐒🕌 // Phim hoạt hình nào đây?|Aladdin|Tarzan|Mulan|Cậu bé rừng xanh|Thần đèn, chú khỉ Abu và xứ Agrabah.
+2|👧🌹👹 // Phim nào đây?|Người đẹp và quái vật|Công chúa tóc mây|Gã chằn tinh Shrek|Lọ Lem|Bông hồng rụng hết cánh thì lời nguyền thành vĩnh viễn.
+2|🌼🌿👦👦 // Phim Việt nào đây?|Tôi thấy hoa vàng trên cỏ xanh|Mắt biếc|Cánh đồng bất tận|Đất rừng phương Nam|Phim của Victor Vũ về hai anh em Thiều và Tường.
+2|👁️💙👧 // Phim Việt nào đây?|Mắt biếc|Em là bà nội của anh|Cô gái đến từ hôm qua|Tháng năm rực rỡ|Ngạn yêu Hà Lan, cô bạn có đôi mắt biếc.
+2|🔴🌧️⚔️ // Phim Việt nào đây?|Mưa đỏ|Địa đạo|Mùi cỏ cháy|Đừng đốt|Phim năm 2025 về trận chiến Thành cổ Quảng Trị.
+2|🌳🌾🐊👦 // Phim Việt nào đây?|Đất rừng phương Nam|Mùa len trâu|Cánh đồng hoang|Áo lụa Hà Đông|Cậu bé An đi tìm cha giữa miền sông nước Nam Bộ.
+2|🃏🤡🕺 // Phim nào đây?|Joker|Gã hề ma quái|Người Dơi|Deadpool|Arthur Fleck nhảy trên cầu thang trong lốt hề.
+2|🦍🏙️✈️ // Phim nào đây?|King Kong|Tarzan|Hành tinh khỉ|Godzilla|Con khỉ khổng lồ leo lên tòa nhà Empire State.
+2|💍🌋🧙 // Phim nào đây?|Chúa tể những chiếc nhẫn|Harry Potter|Biên niên sử Narnia|Công chúa phép thuật|Frodo phải ném chiếc nhẫn vào núi lửa.
+2|🚗🤖🚚 // Phim nào đây?|Transformers|Quá nhanh quá nguy hiểm|Vương quốc xe hơi|Người Sắt|Robot biến hình thành xe hơi và xe tải.
+2|🐰👮🦊 // Phim hoạt hình nào đây?|Zootopia|Robin Hood|Thỏ Peter|Bí mật của thú cưng|Cảnh sát thỏ Judy và cáo Nick cùng phá án.
+2|💗👱👠 // Phim nào đây?|Barbie|Yêu nữ thích hàng hiệu|Lọ Lem|Công chúa ngủ trong rừng|Margot Robbie đóng vai búp bê Barbie.
+2|🧊🐘🐿️ // Phim hoạt hình nào đây?|Kỷ băng hà|Dumbo|Madagascar|Nữ hoàng băng giá|Voi ma mút Manny và chú sóc Scrat mê hạt dẻ.
+2|🐉👦🗡️ // Phim hoạt hình nào đây?|Bí kíp luyện rồng|Mulan|Công chúa tóc mây|Raya và rồng thần cuối cùng|Cậu bé Hiccup làm bạn với rồng Răng Sún.
+2|🦑🎮💰 // Phim Hàn nào đây?|Trò chơi con mực|Hạ cánh nơi anh|Ký sinh trùng|Vương triều xác sống|Squid Game: thua trò chơi trẻ con là mất mạng.
+2|🚄🧟🇰🇷 // Phim nào đây?|Chuyến tàu sinh tử|Ký sinh trùng|Quái vật sông Hàn|Vương triều xác sống|Train to Busan: xác sống xuất hiện trên tàu cao tốc.
+2|🏃💨😨 // Bài hát nào của Sơn Tùng M-TP?|Chạy ngay đi|Lạc trôi|Nơi này có anh|Có chắc yêu là đây|Tên bài hát chính là lời giục chạy thật nhanh.
+2|📍👦🎵 // Bài hát nào của Sơn Tùng M-TP?|Nơi này có anh|Hãy trao cho anh|Muộn rồi mà sao còn|Chạy ngay đi|Ghim vị trí là nơi này, còn lại là anh.
+2|🌧️🚶🎵 // Bài hát nào của Sơn Tùng M-TP?|Cơn mưa ngang qua|Em của ngày hôm qua|Nắng ấm xa dần|Chúng ta của hiện tại|Bài hát đầu tiên giúp Sơn Tùng được biết đến rộng rãi.
+2|🌸🥇🎵 // Bài hát nào của Quân A.P?|Bông hoa đẹp nhất|Hoa cỏ lau|Hoa nở không màu|Hoa hải đường|Hoa đứng hạng nhất là bông hoa đẹp nhất.
+2|🐶👎🐱 // Câu thành ngữ nào đây?|Chó chê mèo lắm lông|Mèo khen mèo dài đuôi|Như chó với mèo|Chó treo mèo đậy|Chê người khác điều mà mình cũng có.
+2|🦊👑🐯 // Câu thành ngữ nào đây?|Cáo mượn oai hùm|Hổ phụ sinh hổ tử|Cõng rắn cắn gà nhà|Thả hổ về rừng|Dựa vào thế lực người khác để dọa nạt.
+2|🐛😢🍲 // Câu tục ngữ nào đây?|Con sâu làm rầu nồi canh|Cháo múc tiền trao|Ăn cháo đá bát|Kiến tha lâu cũng đầy tổ|Một người xấu làm ảnh hưởng cả tập thể.
+2|🎸👂🐃 // Câu thành ngữ nào đây?|Đàn gảy tai trâu|Trâu chậm uống nước đục|Trâu buộc ghét trâu ăn|Đầu trâu mặt ngựa|Nói điều hay với người không hiểu.
+2|🐭🍚😋 // Câu thành ngữ nào đây?|Chuột sa chĩnh gạo|Đầu voi đuôi chuột|Mèo mù vớ cá rán|Cháy nhà ra mặt chuột|Gặp may, rơi vào nơi đầy đủ.
+2|🐘➡️🐭 // Câu thành ngữ nào đây?|Đầu voi đuôi chuột|Chuột sa chĩnh gạo|Được voi đòi tiên|Ném chuột sợ vỡ bình|Việc lúc đầu rầm rộ, về sau chẳng ra gì.
+2|🐘➡️🧚 // Câu thành ngữ nào đây?|Được voi đòi tiên|Lên voi xuống chó|Thầy bói xem voi|Trăm voi không được bát nước xáo|Có cái này lại đòi thêm cái khác tốt hơn.
+2|🌱🐦🏡 // Câu tục ngữ nào đây?|Đất lành chim đậu|Chim sa cá lặn|Chim khôn kêu tiếng rảnh rang|Én bay thấp mưa ngập bờ ao|Nơi tốt thì người ta tìm tới sống.
+2|🐝👕😬 // Câu thành ngữ nào đây?|Nuôi ong tay áo|Mật ngọt chết ruồi|Áo gấm đi đêm|Con ong cái kiến|Giúp đỡ kẻ sau này phản lại mình.
+2|🖌️🐍👣 // Câu thành ngữ nào đây?|Vẽ rắn thêm chân|Cõng rắn cắn gà nhà|Đánh rắn động cỏ|Khẩu phật tâm xà|Làm thêm điều thừa khiến hỏng việc.
+2|🐐🔄🐕 // Câu thành ngữ nào đây?|Treo đầu dê, bán thịt chó|Chó cắn áo rách|Lên voi xuống chó|Chó ngáp phải ruồi|Quảng cáo một đằng, bán một nẻo.
+2|🐟🍍🍅🍲 // Món ăn nào đây?|Canh chua cá|Cá kho tộ|Bún chả cá|Lẩu gà lá é|Vị chua thường từ me, thêm thơm và cà chua.
+2|🐷🥚🥥 // Món ăn ngày Tết nào đây?|Thịt kho trứng|Bánh tét|Giò lụa|Canh khổ qua|Thịt heo và trứng kho với nước dừa.
+2|⚽☕💃 // Nước nào đây?|Brazil|Argentina|Tây Ban Nha|Colombia|Bóng đá, cà phê và điệu samba ở lễ hội hóa trang Rio.
+2|🧀⌚🏔️ // Nước nào đây?|Thụy Sĩ|Hà Lan|Áo|Pháp|Phô mai, đồng hồ và dãy Alps.
+2|🌷🚲🧀 // Nước nào đây?|Hà Lan|Đan Mạch|Thụy Sĩ|Bỉ|Hoa tulip, xe đạp và phô mai Gouda.
+2|🐉🌉🔥 // Thành phố nào đây?|Đà Nẵng|Hải Phòng|Huế|Cần Thơ|Cầu Rồng phun lửa vào buổi tối cuối tuần.
+2|🐉⬇️🌊⛰️ // Địa danh nào đây?|Vịnh Hạ Long|Hồ Ba Bể|Đảo Phú Quốc|Sông Hương|Hạ Long nghĩa là rồng đáp xuống.
+2|🍉🏝️👨 // Truyện dân gian nào đây?|Mai An Tiêm|Cây khế|Thạch Sanh|Sự tích trầu cau|Sự tích dưa hấu: Mai An Tiêm bị đày ra đảo hoang.
+2|🤴🐸💋 // Truyện cổ tích nào đây?|Hoàng tử Ếch|Hoàng tử hạnh phúc|Con ngỗng vàng|Bầy chim thiên nga|Chàng hoàng tử bị phù phép thành ếch.
+2|🌹🦊⭐👦 // Cuốn sách nào đây?|Hoàng tử bé|Robinson Crusoe|Tom Sawyer|Không gia đình|Hoàng tử bé có một bông hồng và kết bạn với con cáo.
+2|🕵️🎻🔍 // Nhân vật nào đây?|Sherlock Holmes|Hercule Poirot|Conan|Tintin|Thám tử của Conan Doyle hay chơi vĩ cầm khi suy nghĩ.
+2|👦🍜🦊🌀 // Bộ truyện tranh nào đây?|Naruto|One Piece|Dragon Ball|Bleach|Naruto mê mì ramen và mang Cửu Vĩ Hồ trong người.
+2|👒⚓🍖 // Bộ truyện tranh nào đây?|One Piece|Naruto|Thám tử lừng danh Conan|Dragon Ball|Luffy Mũ Rơm mê ăn thịt và muốn làm Vua Hải Tặc.
+2|🧟🌻🏡 // Trò chơi nào đây?|Plants vs. Zombies|Nông trại vui vẻ|Minecraft|Clash of Clans|Trồng cây để chặn xác sống vào nhà.
+2|⛏️🌳🐷 // Trò chơi nào đây?|Minecraft|Angry Birds|Terraria|Hay Day|Đào khối, chặt cây và nuôi heo trong thế giới khối vuông.
+2|🏃🚇👮 // Trò chơi nào đây?|Subway Surfers|Temple Run|Among Us|Super Mario|Cậu bé chạy trên đường ray để trốn chú bảo vệ.
+3|🍫🏭🎩 // Phim nào đây?|Charlie và nhà máy sô-cô-la|Matilda|Cuộc phiêu lưu của Alice|Phù thủy xứ Oz|Ông Willy Wonka mời năm đứa trẻ thăm nhà máy.
+3|🕰️🚗⚡ // Phim nào đây?|Trở lại tương lai|Kẻ hủy diệt|Quá nhanh quá nguy hiểm|Vương quốc xe hơi|Chiếc xe DeLorean du hành thời gian nhờ tia sét.
+3|🔴💊🔵 // Phim nào đây?|Ma trận|Kẻ đánh cắp giấc mơ|Hố đen tử thần|Kẻ hủy diệt|Neo chọn giữa viên thuốc đỏ và viên thuốc xanh.
+3|🌽🚀🕳️⏳ // Phim nào đây?|Hố đen tử thần|Người về từ Sao Hỏa|Cuộc chiến không trọng lực|Avatar|Interstellar: một nông dân bay qua lỗ sâu để tìm nhà mới cho loài người.
+3|🐯🚣🌊 // Phim nào đây?|Cuộc đời của Pi|Cậu bé rừng xanh|Hai Phượng|Robinson trên hoang đảo|Pi trôi trên biển cùng con hổ Richard Parker.
+3|👠👿👜 // Phim nào đây?|Yêu nữ thích hàng hiệu|Tiểu thư đỏng đảnh|Barbie|Người đàn bà đẹp|Cô trợ lý Andy và nữ tổng biên tập tạp chí thời trang khó tính.
+3|👧🐷🐷♨️ // Phim hoạt hình nào đây?|Vùng đất linh hồn|Hàng xóm của tôi là Totoro|Công chúa Mononoke|Lâu đài bay của pháp sư Howl|Bố mẹ Chihiro biến thành heo, cô bé làm việc ở nhà tắm.
+3|🤡🎈🌧️ // Phim nào đây?|Gã hề ma quái|Joker|Búp bê ma ám|Ám ảnh kinh hoàng|Phim It: gã hề Pennywise cầm bóng bay đỏ.
+3|🌹🐴🔫 // Phim nào đây?|Bố già|Người đẹp và quái vật|Cuốn theo chiều gió|Thiện, ác, tà|The Godfather: bông hồng trên áo và cái đầu ngựa.
+3|🏝️🏐👨 // Phim nào đây?|Một mình trên hoang đảo|Cuộc đời của Pi|Titanic|Bãi biển|Cast Away: Tom Hanks làm bạn với quả bóng chuyền Wilson.
+3|🏃🍤🍫 // Phim nào đây?|Forrest Gump|Rocky|Chạy đi Lola|Charlie và nhà máy sô-cô-la|Forrest chạy khắp nước Mỹ, đi bắt tôm và ví đời như hộp sô-cô-la.
+3|🤫🐑🐑 // Phim nào đây?|Sự im lặng của bầy cừu|Chú cừu Shaun|Vùng đất câm lặng|Babe, chú heo chăn cừu|Nữ đặc vụ Clarice phải hỏi chuyện Hannibal Lecter.
+3|👽🚲🌕 // Phim nào đây?|E.T. Sinh vật ngoài hành tinh|Người ngoài hành tinh|Đặc vụ áo đen|Cuộc chiến giữa các hành tinh|Chiếc xe đạp bay ngang qua mặt trăng.
+3|💀🎸🌼 // Phim hoạt hình nào đây?|Coco|Cô dâu ma|Đêm kinh hoàng trước Giáng sinh|Encanto|Cậu bé Miguel mê đàn và lạc vào thế giới bên kia đúng dịp lễ Người chết.
+3|⚛️💣🎩 // Phim nào đây?|Oppenheimer|Trò chơi giải mã|Thuyết yêu thương|Chiến dịch hủy diệt|Phim về nhà vật lý dẫn dắt việc chế tạo bom nguyên tử.
+3|🧠💤🌀 // Phim nào đây?|Kẻ đánh cắp giấc mơ|Ma trận|Những mảnh ghép cảm xúc|Đảo kinh hoàng|Inception: giấc mơ nằm trong giấc mơ.
+3|🚪👧👾 // Phim hoạt hình nào đây?|Công ty quái vật|Gru, kẻ trộm Mặt Trăng|Lilo và Stitch|Coraline|Monsters, Inc.: quái vật đi qua cửa tủ vào phòng trẻ con.
+3|🧛🍎🌲 // Phim nào đây?|Chạng vạng|Dracula|Khách sạn huyền bí|Bạch Tuyết và chàng thợ săn|Twilight: Bella yêu ma cà rồng Edward, bìa truyện có quả táo.
+3|🏹🔥👧 // Phim nào đây?|Đấu trường sinh tử|Mulan|Công chúa tóc xù|Nữ thần chiến binh|The Hunger Games: Katniss bắn cung và có chiếc váy lửa.
+3|🥊🥩🏃 // Phim nào đây?|Rocky|Triệu phú khu ổ chuột|Cô gái triệu đô|Forrest Gump|Rocky đấm vào thịt bò treo để tập quyền anh.
+3|🐰🗣️🎙️ // Phim Việt nào đây?|Thỏ ơi!!|Bẫy ngọt ngào|Nhà bà Nữ|Chị chị em em|Phim Tết 2026 của đạo diễn Trấn Thành.
+3|🧨💥🕺 // Bài hát nào của BTS?|Dynamite|Butter|Fire|Permission to Dance|Dynamite nghĩa là thuốc nổ.
+3|🧈😎🎵 // Bài hát nào của BTS?|Butter|Dynamite|Boy With Luv|Spring Day|Butter nghĩa là bơ.
+3|💃👑🎵 // Bài hát nào của ABBA?|Dancing Queen|Mamma Mia|Happy New Year|Waterloo|Dancing Queen nghĩa là nữ hoàng khiêu vũ.
+3|🐯👁️🥊 // Bài hát nào đây?|Eye of the Tiger|We Will Rock You|Roar|The Final Countdown|Bài của ban nhạc Survivor trong phim Rocky III.
+3|💛🌊🚢 // Bài hát nào của The Beatles?|Yellow Submarine|Yesterday|Let It Be|Hey Jude|Yellow Submarine nghĩa là tàu ngầm màu vàng.
+3|🏨🌴🎸 // Bài hát nào đây?|Hotel California|Africa|Californication|Summer of '69|Bài nổi tiếng nhất của ban nhạc Eagles.
+3|🛣️🐴👍 // Câu tục ngữ nào đây?|Đường dài mới biết ngựa hay|Ngựa quen đường cũ|Một con ngựa đau cả tàu bỏ cỏ|Thẳng như ruột ngựa|Phải qua thời gian mới biết ai giỏi, ai tốt.
+3|🐴🤒🐴🚫🌿 // Câu tục ngữ nào đây?|Một con ngựa đau cả tàu bỏ cỏ|Ngựa non háu đá|Trâu buộc ghét trâu ăn|Ngựa quen đường cũ|Một người khổ thì cả nhóm cùng lo.
+3|🔥🥇💪 // Câu tục ngữ nào đây?|Lửa thử vàng, gian nan thử sức|Có công mài sắt có ngày nên kim|Lửa gần rơm lâu ngày cũng bén|Thua keo này bày keo khác|Khó khăn mới biết ai có bản lĩnh.
+3|🐟🧂🤢 // Câu tục ngữ nào đây?|Cá không ăn muối cá ươn|Nhất nước nhì phân|Cá lớn nuốt cá bé|Ăn mặn khát nước|Con cãi cha mẹ trăm đường con hư.
+3|🐱😵🐟 // Câu thành ngữ nào đây?|Mèo mù vớ cá rán|Mèo khen mèo dài đuôi|Mỡ để miệng mèo|Chó ngáp phải ruồi|Kém cỏi mà gặp may bất ngờ.
+3|🐍➡️🐔🏠 // Câu thành ngữ nào đây?|Cõng rắn cắn gà nhà|Vẽ rắn thêm chân|Đánh rắn động cỏ|Gà nhà bôi mặt đá nhau|Đưa kẻ ngoài vào hại người mình.
+3|🌋🧊♨️ // Nước nào đây?|Iceland|Phần Lan|Indonesia|Canada|Đảo quốc có cả núi lửa, sông băng và suối nước nóng.
+3|🗿🌊🏝️ // Địa danh nào đây?|Đảo Phục Sinh|Đảo Bali|Đảo Jeju|Đảo Síp|Đảo thuộc Chile, nổi tiếng với các tượng đá moai.
+3|🐘☕🌲 // Vùng đất nào của Việt Nam?|Đắk Lắk|Lâm Đồng|Cà Mau|Quảng Ninh|Thủ phủ cà phê, có Buôn Đôn nổi tiếng với voi.
+3|💃🐂🥘 // Nước nào đây?|Tây Ban Nha|Mexico|Bồ Đào Nha|Ý|Điệu flamenco, đấu bò tót và cơm paella.
+3|🐳⚓👨 // Cuốn sách nào đây?|Moby Dick|Ông già và biển cả|Đảo giấu vàng|Hai vạn dặm dưới đáy biển|Thuyền trưởng Ahab săn con cá voi trắng.
+3|👴🎣🐟🦈 // Cuốn sách nào đây?|Ông già và biển cả|Moby Dick|Robinson Crusoe|Cánh buồm đỏ thắm|Lão ngư Santiago câu được cá kiếm nhưng bị cá mập ăn mất.
+3|🐷👑🐴🏡 // Cuốn sách nào đây?|Trại súc vật|Mạng nhện của Charlotte|Gió qua rặng liễu|Ba chú heo con|Truyện của George Orwell: lũ heo lên cầm quyền ở nông trại.
+3|👨🐞🛏️ // Cuốn sách nào đây?|Hóa thân|Dế Mèn phiêu lưu ký|Người vô hình|Tội ác và hình phạt|Truyện của Franz Kafka: Gregor thức dậy thấy mình thành côn trùng.
+3|🌻👂🎨 // Họa sĩ nào đây?|Vincent van Gogh|Claude Monet|Pablo Picasso|Salvador Dalí|Ông vẽ Hoa hướng dương và từng tự cắt tai mình.
+3|🍜🥫🎨 // Họa sĩ nào đây?|Andy Warhol|Jackson Pollock|Keith Haring|Banksy|Ông nổi tiếng với loạt tranh lon súp Campbell.
+3|🕰️💧🎨 // Họa sĩ nào đây?|Salvador Dalí|René Magritte|Pablo Picasso|Edvard Munch|Những chiếc đồng hồ tan chảy trong tranh của ông.

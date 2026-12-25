@@ -1,6 +1,6 @@
 // Đối thủ máy: một Game thứ hai chạy ngay trong trang, nối với người chơi qua một phòng giả, không dùng mạng.
 // Máy chơi đúng luật như người: cùng giới hạn giờ, cùng cách chốt. Nó chỉ biết đáp án theo tỉ lệ ở RATE.
-import { LIMIT, losers, right, type Level } from './rules.ts'; import { Mate } from './mate.ts'; import { Game, type Cfg, type Store } from './sync.ts'; import type { PeerLike, RoomLike } from './p2p.ts';
+import { ways, LIMIT, losers, right, type Level } from './rules.ts'; import { Mate } from './mate.ts'; import { Game, type Cfg, type Store } from './sync.ts'; import type { PeerLike, RoomLike } from './p2p.ts';
 
 export const BOT = 'may-doi-thu', LEVEL = ['dễ', 'vừa', 'khó'];
 /** Tỉ lệ máy trả lời đúng: [câu dễ, câu vừa, câu khó] theo từng mức của máy. */
@@ -28,7 +28,7 @@ export class Bot {
     const v = g.view(), m = g.match, k = v && m ? m.id + '/' + v.i + v.stage : '';
     if (v && m && k !== this.k) {
       this.k = k; this.born = now; this.asked = 0; const lv = Math.min(2, Math.max(0, this.level())), it = m.items[v.i];
-      if (v.stage === 'ask') { const ok = right(m, v.i), [a, b] = THINK[lv]; this.pick = this.rnd() < RATE[lv][it.l as Level - 1] ? ok : (ok + 1 + this.any(3)) % 4; this.at = now + a + this.rnd() * (b - a); }
+      if (v.stage === 'ask') { const ok = right(m, v.i), [a, b] = THINK[lv]; this.pick = this.rnd() < RATE[lv][it.l as Level - 1] ? ok : (ok + 1 + this.any(ways(it) - 1)) % ways(it); this.at = now + a + this.rnd() * (b - a); }
       else if (v.stage === 'show') { this.at = now + 900 + this.rnd() * 900; const t = v.turns[v.i]?.[BOT]; if (t && this.rnd() < .3) this.say(t.ok ? YES : NO, 700); else if (t && this.rnd() < .3) this.later(700, () => g.event('e', t.ok ? '😎' : ['😭', '😱'][this.any(2)])); }
       else { const lost = losers(v.rows).includes(BOT); this.say(lost ? LOSE : WIN, 1500); if (lost) this.later(3000, () => { if (g.view()?.stage === 'end' && !g.me.p.sp) g.spin(); }); }
     }

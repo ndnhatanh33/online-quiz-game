@@ -6,7 +6,7 @@ declare const __VER__: string;
 export const VER = typeof __VER__ === 'string' ? __VER__ : 'thu';
 export type Level = 1 | 2 | 3;
 /** a: đáp án đúng, w: ba đáp án sai, e: giải thích */
-export interface Q { id: string; t: string; l: Level; q: string; a: string; w: [string, string, string]; e: string }
+export interface Q { id: string; t: string; l: Level; q: string; a: string; w: [string, string, string]; e: string; /** 1: đoán emoji, dãy emoji ở p. 2: sắp xếp, thứ tự đúng là a rồi tới w */ k?: 1 | 2; p?: string }
 /** by: id người soạn, nếu là câu đố nhau */
 export interface Item extends Q { by?: string }
 export interface Seat { u: string; n: string; z: number }
@@ -19,7 +19,12 @@ export const MONEY: Record<Level, number> = { 1: 100, 2: 200, 3: 300 };
 export const OWN = 200, STREAK_FROM = 3, STREAK = 50, /** thưởng cho người trả lời đúng nhanh nhất */ FAST = 50, TIES = 3, MAX = 8, COUNTS = [10, 15, 20], OWN_MAX = 5;
 export const TOPICS = ['Xã hội', 'Lịch sử', 'Giải trí', 'Hội hoạ', 'Kinh tế', 'Thể thao', 'Thời gian', 'Phim ảnh', 'Ca nhạc', 'Sách & tạp chí',
   // Phòng chơi lưu chủ đề theo số thứ tự: chỉ thêm vào cuối
-  'Showbiz Việt', 'Meme & Gen Z', 'K-pop & phim Hàn', 'Game & anime', 'Ẩm thực', 'Du lịch', 'Công nghệ & AI', 'Đố mẹo & ca dao'];
+  'Showbiz Việt', 'Meme & Gen Z', 'K-pop & phim Hàn', 'Game & anime', 'Ẩm thực', 'Du lịch', 'Công nghệ & AI', 'Đố mẹo & ca dao', 'Đoán emoji', 'Sắp xếp'];
+/** Mọi cách xếp bốn mục; lượt trả lời câu sắp xếp là số thứ tự trong bảng này. */
+export const PERMS: number[][] = [0, 1, 2, 3].flatMap(a => [0, 1, 2, 3].flatMap(b => [0, 1, 2, 3].flatMap(c => new Set([a, b, c]).size === 3 ? [[a, b, c, 6 - a - b - c]] : [])));
+export const permOf = (s: readonly number[]) => PERMS.findIndex(p => p.join() === s.join());
+/** Câu này có bao nhiêu cách trả lời. */
+export const ways = (q: Q) => q.k === 2 ? PERMS.length : 4;
 /** Mỗi câu tối đa LIMIT ms; nhắc tối đa NUDGES lần, cách nhau GAP; sau lần cuối còn LAST ms để chốt. */
 export const LIMIT = 60000, NUDGES = 3, GAP = 10000, LAST = 10000;
 export const LEVELS = ['', 'Dễ', 'Vừa', 'Khó'];
@@ -30,9 +35,10 @@ export const worth = (it: Item) => it.by ? OWN : MONEY[it.l];
 /** Thứ tự 4 đáp án của câu i: 0 là đáp án đúng, 1..3 là sai. */
 export function order(m: Match, i: number) { const o = [0, 1, 2, 3]; for (let k = 3; k > 0; k--) { const j = Math.floor(hash(m.id + '/' + i + '/' + k) * (k + 1)); [o[k], o[j]] = [o[j], o[k]]; } return o; }
 export const options = (m: Match, i: number) => order(m, i).map(k => k ? m.items[i].w[k - 1] : m.items[i].a);
-export const right = (m: Match, i: number) => order(m, i).indexOf(0);
+/** Đáp án đúng: vị trí của nó, hoặc với câu sắp xếp là số thứ tự trong PERMS của dãy vị trí đúng. */
+export const right = (m: Match, i: number) => { const o = order(m, i); return m.items[i].k === 2 ? permOf([0, 1, 2, 3].map(k => o.indexOf(k))) : o.indexOf(0); };
 /** Hai vị trí bị 50:50 bỏ đi. */
-export function halved(m: Match, i: number, u: string) { const keep = 1 + Math.floor(hash(m.id + '/50/' + i + '/' + u) * 3); return order(m, i).map((k, p) => k && k !== keep ? p : -1).filter(p => p >= 0); }
+export function halved(m: Match, i: number, u: string) { if (m.items[i].k === 2) return []; const keep = 1 + Math.floor(hash(m.id + '/50/' + i + '/' + u) * 3); return order(m, i).map((k, p) => k && k !== keep ? p : -1).filter(p => p >= 0); }
 
 export interface Row extends Seat { score: number; streak: number; best: number; right: number; rank: number; /** đúng theo chủ đề */ by: Record<string, number> }
 export interface Turn { /** vị trí đã chọn, -1 nếu không trả lời */ pick: number; ok: boolean; got: number; dbl: boolean; /** bị nhắc đủ lần mà không chốt */ late: boolean; /** phần tiền nhận từ người bị nhắc, đã nằm trong got */ gift: number; /** đúng và nhanh nhất, tiền thưởng đã nằm trong got */ fast: boolean }
@@ -69,19 +75,19 @@ export function dare(m: Match, u: string, spin: number) { const n = m.dares.leng
 const words = (s: string) => new Set(s.toLowerCase().replace(/[^\p{L}\d ]/gu, '').split(' ').filter(x => x.length > 1));
 /** Hai câu hỏi gần như một, chỉ khác năm hay tên: không cho ra chung một trận. */
 export function alike(a: string, b: string) { const x = words(a), y = words(b); let n = 0; for (const w of x) if (y.has(w)) n++; return n / (x.size + y.size - n) > .6; }
-export interface Setup { id: string; at: number; ps: Seat[]; count: number; topics: string[]; /** câu có sẵn */ pool: Q[]; /** câu import */ extra: Q[]; /** chỉ dùng câu import */ only: boolean; /** câu tự soạn của từng người */ own: Record<string, Q[]>; dares: string[]; seen: ReadonlySet<string>; rnd?: () => number }
+export interface Setup { id: string; at: number; ps: Seat[]; count: number; topics: string[]; /** câu có sẵn */ pool: Q[]; /** câu import */ extra: Q[]; /** chỉ dùng câu import */ only: boolean; /** câu tự soạn của từng người */ own: Record<string, Q[]>; dares: string[]; seen: ReadonlySet<string>; /** không xen câu emoji và câu sắp xếp khi để chủ đề ngẫu nhiên */ plain?: boolean; rnd?: () => number }
 export function build(o: Setup): Match {
   const rnd = o.rnd ?? Math.random, mix = <T,>(a: T[]) => { const b = [...a]; for (let k = b.length - 1; k > 0; k--) { const j = Math.floor(rnd() * (k + 1)); [b[k], b[j]] = [b[j], b[k]]; } return b; };
-  const pool = mix([...(o.only && o.extra.length ? [] : o.pool.filter(q => !o.topics.length || o.topics.includes(q.t))), ...o.extra]), used = new Set<string>(), times: Record<string, number> = {};
+  const pool = mix([...(o.only && o.extra.length ? [] : o.pool.filter(q => o.topics.length ? o.topics.includes(q.t) : !o.plain || !q.k)), ...o.extra]), used = new Set<string>(), times: Record<string, number> = {};
   // ưu tiên: đúng độ khó, chưa ra lần nào, chủ đề ít xuất hiện nhất
-  const got: string[] = [], find = (l: Level, not: Set<string>) => { let best: Q | null = null, cost = 1e9; for (const q of pool) { if (used.has(q.id) || not.has(q.id)) continue; const c = Math.abs(q.l - l) * 1000 + (o.seen.has(q.id) ? 100 : 0) + (times[q.t] ?? 0); if (c < cost) { cost = c; best = q; } } return best; };
-  const take = (l: Level) => { const not = new Set<string>(); let best = find(l, not); while (best && got.some(x => alike(x, best!.q))) { not.add(best.id); best = find(l, not); } best ??= find(l, new Set()); if (best) { got.push(best.q); used.add(best.id); times[best.t] = (times[best.t] ?? 0) + 1; } return best; };
-  const n3 = Math.floor(o.count / 3), n2 = Math.floor((o.count - n3) / 2), main: Item[] = []; for (const [l, n] of [[1, o.count - n3 - n2], [2, n2], [3, n3]] as [Level, number][]) for (let k = 0; k < n; k++) { const q = take(l); if (q) main.push(q); }
+  const got: string[] = [], find = (l: Level, not: Set<string>, k?: number) => { let best: Q | null = null, cost = 1e9; for (const q of pool) { if (used.has(q.id) || not.has(q.id)) continue; const c = (k === undefined || (q.k ?? 0) === k ? 0 : 1e5) + Math.abs(q.l - l) * 1000 + (o.seen.has(q.id) ? 100 : 0) + (times[q.t] ?? 0); if (c < cost) { cost = c; best = q; } } return best; };
+  const take = (l: Level, k?: number) => { const not = new Set<string>(); let best = find(l, not, k); while (best && !best.k && got.some(x => alike(x, best!.q))) { not.add(best.id); best = find(l, not, k); } best ??= find(l, new Set(), k); if (best) { if (!best.k) got.push(best.q); used.add(best.id); times[best.t] = (times[best.t] ?? 0) + 1; } return best; };
+  const n3 = Math.floor(o.count / 3), n2 = Math.floor((o.count - n3) / 2), main: Item[] = [], wish = mix([...Array(o.count)].map((_, i) => i < Math.round(o.count / 8) ? 1 : i < Math.round(o.count / 4) ? 2 : 0)); /* để ngẫu nhiên thì khoảng 1/4 số câu là dạng mới */ for (const [l, n] of [[1, o.count - n3 - n2], [2, n2], [3, n3]] as [Level, number][]) for (let k = 0; k < n; k++) { const q = take(l, o.topics.length ? undefined : wish.pop()); if (q) main.push(q); }
   main.sort((a, b) => a.l - b.l);
   // câu đố nhau: mỗi người góp số câu bằng nhau, xen đều vào giữa trận
   const each = Math.min(OWN_MAX, Math.floor(10 / o.ps.length), ...o.ps.map(p => o.own[p.u]?.length ?? 0)), own: Item[] = []; const lists = o.ps.map(p => mix(o.own[p.u] ?? []).map(q => ({ ...q, by: p.u }))); for (let k = 0; k < each; k++) for (const l of lists) own.push(l[k]);
   const items: Item[] = [...main]; own.forEach((q, k) => items.splice(Math.min(items.length, Math.round((k + 1) * main.length / (own.length + 1)) + k), 0, q));
-  const base = items.length; for (let k = 0; k < TIES; k++) { const q = take(3); if (q) items.push(q); }
+  const base = items.length; for (let k = 0; k < TIES; k++) { const q = take(3, o.topics.length ? undefined : 0); if (q) items.push(q); }
   return { id: o.id, at: o.at, ps: o.ps, base, items, dares: o.dares };
 }
 export const money = (n: number) => n >= 1000 ? (n / 1000).toLocaleString('vi-VN', { maximumFractionDigits: 2 }) + ' tỷ' : n + ' triệu';

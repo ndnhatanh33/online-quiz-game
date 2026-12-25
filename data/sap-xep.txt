@@ -1,0 +1,98 @@
+# Sắp xếp
+1|Sắp xếp: từ ngắn tới dài|Phút|Giờ|Ngày|Tuần|60 phút là một giờ, 24 giờ là một ngày, 7 ngày là một tuần.
+1|Sắp xếp: khoảng thời gian từ ngắn tới dài|Tháng|Năm|Thập kỷ|Thế kỷ|Thập kỷ là 10 năm, thế kỷ là 100 năm.
+1|Sắp xếp: bốn con giáp đầu tiên|Chuột|Trâu|Hổ|Mèo|Tý, Sửu, Dần, Mão.
+1|Sắp xếp: bốn con giáp cuối cùng|Khỉ|Gà|Chó|Heo|Thân, Dậu, Tuất, Hợi.
+1|Sắp xếp: bốn con giáp ở giữa|Rồng|Rắn|Ngựa|Dê|Thìn, Tỵ, Ngọ, Mùi.
+1|Sắp xếp: bốn mùa trong năm|Xuân|Hạ|Thu|Đông|Một năm có bốn mùa, bắt đầu từ mùa xuân.
+1|Sắp xếp: vòng đời con bướm, từ lúc mới sinh|Trứng|Sâu|Nhộng|Bướm|Sâu lột xác thành nhộng, rồi nở thành bướm.
+1|Sắp xếp: số chân từ ít tới nhiều|Gà|Mèo|Kiến|Nhện|Gà 2 chân, mèo 4 chân, kiến 6 chân, nhện 8 chân.
+1|Sắp xếp: dung lượng từ nhỏ tới lớn|KB|MB|GB|TB|Mỗi bậc lớn hơn bậc trước khoảng một nghìn lần.
+1|Sắp xếp: khối lượng từ nhẹ tới nặng|Gam|Kilôgam|Tạ|Tấn|Một tạ là 100 kg, một tấn là 1.000 kg.
+1|Sắp xếp: độ dài từ ngắn tới dài|Milimét|Xentimét|Mét|Kilômét|1 km bằng 1.000 m.
+1|Sắp xếp: số cạnh từ ít tới nhiều|Tam giác|Hình vuông|Ngũ giác|Lục giác|Lần lượt 3, 4, 5 và 6 cạnh.
+1|Sắp xếp: các ngày trong năm, từ tháng 1|Valentine|Quốc tế Phụ nữ|Quốc tế Thiếu nhi|Nhà giáo Việt Nam|14/2, 8/3, 1/6 và 20/11.
+1|Sắp xếp: các ngày lễ trong năm, từ tháng 1|Giải phóng miền Nam|Quốc khánh|Phụ nữ Việt Nam|Giáng sinh|30/4, 2/9, 20/10 và 25/12.
+1|Sắp xếp: dịp Tết, từ trước tới sau|Cúng ông Táo|Giao thừa|Mùng 1 Tết|Rằm tháng Giêng|Cúng ông Táo vào 23 tháng Chạp, rằm tháng Giêng là ngày 15.
+1|Sắp xếp: các cấp học từ nhỏ tới lớn|Mầm non|Tiểu học|THCS|THPT|Tiểu học 5 năm, THCS 4 năm, THPT 3 năm.
+1|Sắp xếp: làm ra hạt gạo|Gieo mạ|Cấy lúa|Gặt lúa|Xay xát|Xay xát bỏ vỏ trấu và lớp cám thì thành gạo trắng.
+1|Sắp xếp: các nốt nhạc từ thấp tới cao|Đô|Rê|Mi|Fa|Sau đó là Sol, La, Si.
+1|Sắp xếp: giá trị từ nhỏ tới lớn|Nghìn|Triệu|Tỷ|Nghìn tỷ|Mỗi bậc gấp bậc trước 1.000 lần.
+1|Sắp xếp: phân số từ bé tới lớn|1/4|1/3|1/2|2/3|Bằng khoảng 0,25; 0,33; 0,5 và 0,67.
+1|Sắp xếp: vòng loại trực tiếp của giải bóng đá|Vòng 1/8|Tứ kết|Bán kết|Chung kết|Số đội còn lại lần lượt là 16, 8, 4 và 2.
+1|Sắp xếp: số người mỗi đội trên sân, từ ít tới nhiều|Quần vợt đôi|Bóng rổ|Bóng chuyền|Bóng đá|Lần lượt 2, 5, 6 và 11 người.
+1|Sắp xếp: màu cầu vồng, bắt đầu từ đỏ|Đỏ|Cam|Vàng|Lục|Sau đó là lam, chàm, tím.
+1|Sắp xếp: cự ly chạy từ ngắn tới dài|100 m|5 km|Bán marathon|Marathon|Marathon dài 42,195 km, bán marathon khoảng 21,1 km.
+1|Sắp xếp: số La Mã từ nhỏ tới lớn|IV|V|IX|X|Lần lượt là 4, 5, 9 và 10.
+1|Sắp xếp: nhiệt độ từ thấp tới cao|Nước đóng băng|Thân nhiệt người|Nước sôi|Dung nham núi lửa|0 độ, khoảng 37 độ, 100 độ và hàng trăm độ C.
+1|Sắp xếp: số bánh xe từ ít tới nhiều|Xe đạp|Xích lô|Ô tô con|Xe tải 6 bánh|Lần lượt 2, 3, 4 và 6 bánh.
+2|Sắp xếp: kích thước nước từ nhỏ tới lớn|Singapore|Việt Nam|Thái Lan|Indonesia|Việt Nam khoảng 331.000 km², Thái Lan khoảng 513.000 km².
+2|Sắp xếp: diện tích từ nhỏ tới lớn|Lào|Việt Nam|Thái Lan|Myanmar|Lào khoảng 237.000 km², Myanmar khoảng 677.000 km².
+2|Sắp xếp: diện tích các nước, từ nhỏ tới lớn|Hàn Quốc|Nhật Bản|Ấn Độ|Nga|Nga rộng khoảng 17,1 triệu km², lớn nhất thế giới.
+2|Sắp xếp: dân số từ ít tới nhiều|Thái Lan|Việt Nam|Philippines|Indonesia|Indonesia đông dân nhất Đông Nam Á.
+2|Sắp xếp: các thành phố từ Bắc vào Nam|Hà Nội|Huế|Nha Trang|Cần Thơ|Bốn thành phố nằm ở miền Bắc, miền Trung và miền Tây.
+2|Sắp xếp: đi Quốc lộ 1 từ Hà Nội vào Nam, gặp nơi nào trước|Vinh|Huế|Đà Nẵng|Nha Trang|Vinh ở khoảng km 462, Huế km 825, Đà Nẵng km 929.
+2|Sắp xếp: hành tinh từ gần tới xa Mặt Trời|Sao Thủy|Sao Kim|Trái Đất|Sao Hỏa|Đây là bốn hành tinh đá của Hệ Mặt Trời.
+2|Sắp xếp: bốn hành tinh ngoài, từ gần tới xa Mặt Trời|Sao Mộc|Sao Thổ|Sao Thiên Vương|Sao Hải Vương|Đây là bốn hành tinh khổng lồ của Hệ Mặt Trời.
+2|Sắp xếp: núi từ thấp tới cao|Fansipan|Phú Sĩ|Kilimanjaro|Everest|Khoảng 3.147 m, 3.776 m, 5.895 m và 8.849 m.
+2|Sắp xếp: tốc độ nhanh nhất, từ chậm tới nhanh|Usain Bolt|Sư tử|Báo săn|Chim cắt lớn|Chim cắt lao xuống nhanh tới khoảng 389 km/giờ.
+2|Sắp xếp: thời gian mang thai từ ngắn tới dài|Thỏ|Mèo|Ngựa|Voi|Thỏ khoảng 1 tháng, voi gần 2 năm.
+2|Sắp xếp: mạng xã hội theo năm ra mắt|Facebook|YouTube|Instagram|TikTok|Lần lượt 2004, 2005, 2010 và 2016.
+2|Sắp xếp: theo năm ra đời|Apple|Google|Facebook|ChatGPT|Lần lượt 1976, 1998, 2004 và 2022.
+2|Sắp xếp: bản Windows từ cũ tới mới|Windows 95|Windows XP|Windows 7|Windows 11|Lần lượt 1995, 2001, 2009 và 2021.
+2|Sắp xếp: phim Trấn Thành đạo diễn, từ cũ tới mới|Bố già|Nhà bà Nữ|Mai|Bộ tứ báo thủ|Bố già làm cùng Vũ Ngọc Đãng, ra rạp năm 2021. Bộ tứ báo thủ ra năm 2025.
+2|Sắp xếp: phim Việt từ cũ tới mới|Em chưa 18|Hai Phượng|Mai|Mưa đỏ|Lần lượt 2017, 2019, 2024 và 2025.
+2|Sắp xếp: phim chiếu rạp từ cũ tới mới|Tôi thấy hoa vàng trên cỏ xanh|Mắt biếc|Bố già|Thỏ ơi!!|Lần lượt 2015, 2019, 2021 và 2026.
+2|Sắp xếp: quán quân Rap Việt từ mùa 1 tới mùa 4|Dế Choắt|Seachains|Double2T|Robber|Mùa 1 phát sóng năm 2020.
+2|Sắp xếp: đội vô địch World Cup 2002, 2018, 2022, 2026|Brazil|Pháp|Argentina|Tây Ban Nha|Tây Ban Nha vô địch kỳ World Cup đầu tiên có 48 đội.
+2|Sắp xếp: HLV đội tuyển Việt Nam, từ trước tới nay|Calisto|Miura|Park Hang-seo|Kim Sang-sik|Calisto vô địch AFF Cup 2008, Kim Sang-sik vô địch ASEAN Cup 2024.
+2|Sắp xếp: phim hoạt hình từ cũ tới mới|Vua sư tử|Đi tìm Nemo|WALL-E|KPop Demon Hunters|Lần lượt 1994, 2003, 2008 và 2025.
+2|Sắp xếp: phim của đạo diễn James Cameron, từ cũ tới mới|Kẻ hủy diệt|Aliens|Titanic|Avatar|Lần lượt 1984, 1986, 1997 và 2009.
+2|Sắp xếp: phim Hollywood từ cũ tới mới|Hàm cá mập|Ở nhà một mình|Titanic|Avengers: Endgame|Lần lượt 1975, 1990, 1997 và 2019.
+2|Sắp xếp: nhóm nhạc K-pop theo năm ra mắt|H.O.T.|Girls' Generation|BTS|NewJeans|Lần lượt 1996, 2007, 2013 và 2022.
+2|Sắp xếp: nhạc Hàn từ cũ tới mới|Nobody|Gangnam Style|Dynamite|APT.|Gangnam Style ra năm 2012, Dynamite năm 2020, APT. năm 2024.
+2|Sắp xếp: nhạc Việt từ cũ tới mới|Em của ngày hôm qua|Lạc trôi|Nàng thơ|Bắc Bling|Lần lượt 2013, 2017, 2020 và 2025.
+2|Sắp xếp: bốn truyện Harry Potter đầu tiên|Hòn đá Phù thủy|Phòng chứa Bí mật|Tên tù nhân ngục Azkaban|Chiếc cốc lửa|Bốn cuốn ra lần lượt từ năm 1997 tới 2000.
+2|Sắp xếp: sự kiện lịch sử Việt Nam từ xưa tới nay|Tuyên ngôn Độc lập|Chiến thắng Điện Biên Phủ|Hiệp định Paris|Thống nhất đất nước|Lần lượt 1945, 1954, 1973 và 1975.
+2|Sắp xếp: các triều đại từ trước tới sau|Nhà Đinh|Nhà Lý|Nhà Trần|Nhà Nguyễn|Nhà Đinh lên ngôi năm 968, triều Nguyễn kết thúc năm 1945.
+2|Sắp xếp: Tấm hóa thân từ trước tới sau|Chim vàng anh|Cây xoan đào|Khung cửi|Quả thị|Tấm bước ra từ quả thị rồi gặp lại nhà vua.
+2|Sắp xếp: độ cay của ớt, từ nhẹ tới cay|Ớt chuông|Ớt jalapeño|Ớt hiểm Thái|Carolina Reaper|Ớt chuông không cay, Carolina Reaper trên 1,5 triệu đơn vị Scoville.
+2|Sắp xếp: độ dài nốt nhạc từ ngắn tới dài|Móc đơn|Nốt đen|Nốt trắng|Nốt tròn|Nốt sau dài gấp đôi nốt trước.
+2|Sắp xếp: điểm quân cờ vua, từ thấp tới cao|Tốt|Mã|Xe|Hậu|Thường tính là 1, 3, 5 và 9 điểm.
+2|Sắp xếp: số dây đàn từ ít tới nhiều|Đàn bầu|Đàn nhị|Đàn violin|Đàn guitar|Lần lượt 1, 2, 4 và 6 dây.
+2|Sắp xếp: chuyện thế giới từ xưa tới nay|Tàu Titanic chìm|Gagarin bay vào vũ trụ|Phạm Tuân bay vào vũ trụ|Tường Berlin sụp đổ|Lần lượt 1912, 1961, 1980 và 1989.
+2|Sắp xếp: máy tính và mạng, từ cũ tới mới|Email có dấu @|Mã QR|iPhone đầu tiên|ChatGPT|Lần lượt 1971, 1994, 2007 và 2022.
+2|Sắp xếp: truyện tranh Nhật từ cũ tới mới|Astro Boy|Doraemon|Dragon Ball|Thám tử lừng danh Conan|Lần lượt 1952, 1969, 1984 và 1994.
+3|Sắp xếp: bốn nước nhỏ, từ bé tới lớn|Vatican|Monaco|Singapore|Brunei|Vatican chỉ rộng khoảng 0,44 km².
+3|Sắp xếp: diện tích các nước châu Âu, từ nhỏ tới lớn|Thụy Sĩ|Ý|Đức|Pháp|Pháp khoảng 552.000 km², tính cả nước Pháp ở châu Âu.
+3|Sắp xếp: diện tích các nước lớn, từ nhỏ tới lớn|Argentina|Úc|Brazil|Canada|Lần lượt khoảng 2,8; 7,7; 8,5 và 10 triệu km².
+3|Sắp xếp: bề ngang hành tinh từ nhỏ tới lớn|Sao Thủy|Sao Hỏa|Sao Kim|Trái Đất|Sao Thủy rộng khoảng 4.900 km, Trái Đất khoảng 12.800 km.
+3|Sắp xếp: hành tinh khổng lồ từ nhỏ tới lớn|Sao Hải Vương|Sao Thiên Vương|Sao Thổ|Sao Mộc|Sao Mộc rộng gấp khoảng 11 lần Trái Đất.
+3|Sắp xếp: tòa nhà từ thấp tới cao|Landmark 81|Shanghai Tower|Merdeka 118|Burj Khalifa|Lần lượt khoảng 461, 632, 679 và 828 m.
+3|Sắp xếp: di sản thế giới ở Việt Nam theo năm công nhận|Cố đô Huế|Vịnh Hạ Long|Thánh địa Mỹ Sơn|Hoàng thành Thăng Long|Lần lượt 1993, 1994, 1999 và 2010.
+3|Sắp xếp: di sản phi vật thể theo năm UNESCO vinh danh lần đầu|Nhã nhạc cung đình Huế|Cồng chiêng Tây Nguyên|Dân ca quan họ|Đờn ca tài tử|Lần lượt 2003, 2005, 2009 và 2013.
+3|Sắp xếp: quốc hiệu theo lần đầu được dùng|Đại Cồ Việt|Đại Việt|Đại Ngu|Việt Nam|Lần lượt 968, 1054, 1400 và 1804.
+3|Sắp xếp: người lãnh đạo khởi nghĩa, từ xưa tới nay|Bà Triệu|Lý Bí|Lê Lợi|Nguyễn Huệ|Bà Triệu năm 248, Lý Bí thế kỷ 6, Lê Lợi thế kỷ 15, Nguyễn Huệ thế kỷ 18.
+3|Sắp xếp: chiến thắng từ xưa tới nay|Ngô Quyền ở Bạch Đằng|Đánh quân Nguyên lần cuối|Khởi nghĩa Lam Sơn|Ngọc Hồi - Đống Đa|Lần lượt 938, 1288, 1427 và 1789.
+3|Sắp xếp: Việt Nam thời Đổi mới, từ trước tới sau|Bắt đầu Đổi mới|Vào ASEAN|Vào WTO|Dân số đạt 100 triệu|Lần lượt 1986, 1995, 2007 và 2023.
+3|Sắp xếp: sự kiện thế giới từ xưa tới nay|Đại Hiến chương Magna Carta|Constantinople thất thủ|Columbus tới châu Mỹ|Cách mạng Pháp|Lần lượt 1215, 1453, 1492 và 1789.
+3|Sắp xếp: thế kỷ 20 từ đầu tới cuối|Thế chiến thứ nhất bắt đầu|Đại khủng hoảng kinh tế|Thế chiến thứ hai kết thúc|Tường Berlin sụp đổ|Lần lượt 1914, 1929, 1945 và 1989.
+3|Sắp xếp: công trình theo năm mở cửa|Tháp Eiffel|Disneyland đầu tiên|Đường hầm Channel|Burj Khalifa|Lần lượt 1889, 1955, 1994 và 2010.
+3|Sắp xếp: công trình ở Việt Nam từ cũ tới mới|Văn Miếu|Thành nhà Hồ|Cầu Mỹ Thuận|Cầu Vàng|Lần lượt 1070, 1397, 2000 và 2018.
+3|Sắp xếp: chuyện AI và máy tính, từ cũ tới mới|Phép thử Turing|Deep Blue thắng Kasparov|AlphaGo thắng Lee Sedol|ChatGPT ra mắt|Lần lượt 1950, 1997, 2016 và 2022.
+3|Sắp xếp: thứ trên mạng từ cũ tới mới|Mặt cười :-)|World Wide Web|Hashtag|TikTok|Lần lượt 1982, 1989, 2007 và 2016.
+3|Sắp xếp: trò chơi điện tử từ cũ tới mới|Pong|Pac-Man|Super Mario Bros.|Game Boy|Lần lượt 1972, 1980, 1985 và 1989.
+3|Sắp xếp: phim của Steven Spielberg, từ cũ tới mới|Hàm cá mập|E.T.|Công viên kỷ Jura|Giải cứu binh nhì Ryan|Lần lượt 1975, 1982, 1993 và 1998.
+3|Sắp xếp: phim kinh điển từ cũ tới mới|Bố già|Rocky|Trở lại tương lai|Ma trận|Lần lượt 1972, 1976, 1985 và 1999.
+3|Sắp xếp: phim Disney từ cũ tới mới|Bạch Tuyết và bảy chú lùn|Lọ Lem|Người đẹp và quái vật|Mulan|Lần lượt 1937, 1950, 1991 và 1998.
+3|Sắp xếp: phim Pixar từ cũ tới mới|Toy Story|Công ty quái vật|Chú chuột đầu bếp|Vút bay|Lần lượt 1995, 2001, 2007 và 2009.
+3|Sắp xếp: nhóm nữ K-pop theo năm ra mắt|Wonder Girls|TWICE|ITZY|IVE|Lần lượt 2007, 2015, 2019 và 2021.
+3|Sắp xếp: phim Hàn từ cũ tới mới|Bản tình ca mùa đông|Nàng Dae Jang Geum|Yêu tinh|Khi cuộc đời cho bạn quả quýt|Lần lượt 2002, 2003, 2016 và 2025.
+3|Sắp xếp: nhạc quốc tế từ cũ tới mới|Imagine|Album Thriller|Shape of You|APT.|Lần lượt 1971, 1982, 2017 và 2024.
+3|Sắp xếp: sách từ xưa tới nay|Đôn Ki-hô-tê|Frankenstein|Dế Mèn phiêu lưu ký|Rừng Na Uy|Lần lượt 1605, 1818, 1941 và 1987.
+3|Sắp xếp: tranh từ xưa tới nay|Mona Lisa|Thiếu nữ đeo hoa tai ngọc trai|Đêm đầy sao|Guernica|Khoảng 1503, khoảng 1665, 1889 và 1937.
+3|Sắp xếp: phát minh từ cũ tới mới|Máy in của Gutenberg|Điện thoại của Bell|Máy bay của anh em Wright|Tivi điện tử|Khoảng 1440, rồi 1876, 1903 và 1927.
+3|Sắp xếp: Olympic theo năm tổ chức|Athens lần đầu|Moskva|Sydney|Rio de Janeiro|Lần lượt 1896, 1980, 2000 và 2016.
+3|Sắp xếp: số proton từ ít tới nhiều|Hydro|Heli|Carbon|Oxy|Lần lượt 1, 2, 6 và 8.
+3|Sắp xếp: Đường Tăng gặp ai trước|Tôn Ngộ Không|Bạch Long Mã|Trư Bát Giới|Sa Tăng|Trong Tây Du Ký, Sa Tăng là người nhập đoàn sau cùng.
+3|Sắp xếp: quân hàm từ thấp tới cao|Binh nhất|Hạ sĩ|Thiếu úy|Đại tá|Binh sĩ, hạ sĩ quan rồi tới cấp úy và cấp tá.

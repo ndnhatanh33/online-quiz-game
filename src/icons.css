@@ -2,6 +2,7 @@
 @font-face{font-family:Phosphor-Fill;src:url(@phosphor-icons/web/fill/Phosphor-Fill.woff2) format('woff2');font-display:block}
 .ph{font-family:Phosphor-Fill!important;font-style:normal;font-weight:400;line-height:1}
 .ph-chat-circle-dots:before{content:"\e16c"}
+.ph-list-numbers:before{content:"\e2f6"}
 .ph-smiley:before{content:"\e436"}
 .ph-link:before{content:"\e2e2"}
 .ph-qr-code:before{content:"\e3e6"}

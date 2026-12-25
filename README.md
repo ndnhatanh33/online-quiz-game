@@ -2,7 +2,7 @@
 
 Nhiều trò chơi chung qua một đường link, chạy trên trình duyệt điện thoại hoặc máy tính. Người chơi không cần tài khoản.
 
-- **Trở thành Tỷ phú**: đố vui cho 2 đến 8 người, có sẵn hơn 1.000 câu hỏi thuộc 18 chủ đề.
+- **Trở thành Tỷ phú**: đố vui cho 2 đến 8 người, có sẵn hơn 1.200 câu hỏi thuộc 20 chủ đề, có câu chọn đáp án, câu đoán emoji và câu sắp xếp.
 - **Escape room**: 2 người cùng phe giải đố để thoát. Có 6 phòng: *Thoát tàu*, *Vụ án biệt thự*, *Bệnh viện bỏ hoang* (có hù dọa), *Kim tự tháp*, *Lâu đài phù thủy*, *Đêm ở bảo tàng*.
 
 Chọn trò ở màn hình đầu. Đã vào phòng thì chủ phòng bấm **Đổi trò**.
@@ -16,6 +16,11 @@ Trong game có mục **Luật chơi** ở màn hình đầu và trong menu.
 3. Chủ phòng để **Ngẫu nhiên** cho game tự phối các chủ đề, hoặc tự chọn chủ đề. Chọn số câu (10, 15 hoặc 20) rồi bấm **Cất cánh**. Khách vào sau khi trận bắt đầu thì chỉ xem.
 4. Chọn đáp án rồi **nhấn giữ** nút ở giữa để chốt. Đủ người chốt mới lật đáp án. Mỗi câu tối đa **1 phút**, hết giờ mà chưa chốt thì 0 điểm câu đó.
 5. Tất cả bấm **Tiếp** để sang câu sau.
+
+Để **Ngẫu nhiên** thì khoảng 1/4 số câu là **câu lạ**, chủ phòng tắt được bằng nút **Câu lạ**:
+
+- **Đoán emoji**: nhìn dãy emoji rồi chọn 1 trong 4 đáp án.
+- **Sắp xếp**: chạm lần lượt 4 mục theo đúng thứ tự, chạm lại một mục để xếp lại từ đó. Đúng cả 4 mới có điểm, không dùng được 50:50.
 
 | Trường hợp | Tiền |
 |---|---|
@@ -92,7 +97,7 @@ Nhạc do game tự tạo bằng Web Audio, giai điệu soạn riêng nên khô
 độ khó|câu hỏi|đáp án đúng|đáp án sai|đáp án sai|đáp án sai|giải thích
 ```
 
-Độ khó: 1 là dễ, 2 là vừa, 3 là khó. Game tự trộn thứ tự đáp án. Nếu có dòng sai định dạng hoặc trùng câu, bước deploy sẽ dừng và báo lỗi, bản đang chạy giữ nguyên.
+Độ khó: 1 là dễ, 2 là vừa, 3 là khó. Game tự trộn thứ tự đáp án. Câu emoji ghi phần câu hỏi là `🦁👑 // Phim nào đây?`. Câu sắp xếp bắt đầu bằng `Sắp xếp: ` và ghi bốn mục theo đúng thứ tự. Mỗi câu cần một dòng nguồn cùng vị trí trong `docs/nguon/`. Nếu có dòng sai định dạng hoặc trùng câu, bước deploy sẽ dừng và báo lỗi, bản đang chạy giữ nguyên.
 
 ## Đưa lên GitHub Pages
 

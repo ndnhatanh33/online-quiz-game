@@ -1,10 +1,10 @@
 // Gộp trạng thái của mọi người trong phòng. Mỗi máy chỉ sửa và phát trạng thái CỦA MÌNH; gói nào rơi thì gói sau bù.
 // Dữ liệu từ máy khác là dữ liệu không tin được: chỉ nhận đúng kiểu, cắt đúng độ dài.
-import { VER, GAP, LAST, LIMIT, NUDGES, build, hash, newPlay, view, MAX, OWN_MAX, COUNTS, TOPICS, type Item, type Match, type Play, type Q, type Seat, type View } from './rules.ts';
+import { ways, VER, GAP, LAST, LIMIT, NUDGES, build, hash, newPlay, view, MAX, OWN_MAX, COUNTS, TOPICS, type Item, type Match, type Play, type Q, type Seat, type View } from './rules.ts';
 import { roomOf } from './rooms/data.ts'; import { HOLD, TIPS, answerOf, bag, can, fresh, eview, lone, TWIN, newE, nextStep, okE, okRun, sideOf, step, type EPlay, type EView, type Run } from './escape.ts';
 import type { RoomLike } from './p2p.ts';
 
-export interface Cfg { /** chỉ số chủ đề */ t: number[]; c: number; /** 1 là chơi escape room */ g?: number; /** mã phòng, không có là Thoát tàu */ r?: string; /** mức của escape room, 0 đến 2 */ d?: number }
+export interface Cfg { /** chỉ số chủ đề */ t: number[]; c: number; /** 1 là chơi escape room */ g?: number; /** 1 là không xen câu emoji và sắp xếp */ m?: number; /** mã phòng, không có là Thoát tàu */ r?: string; /** mức của escape room, 0 đến 2 */ d?: number }
 export type Ev = [id: number, kind: 'e' | 'n', val: string];
 export interface State { /** mã bản game của máy này */ b?: string; u: string; n: string; z: number; /** bản số mấy, chỉ tăng */ t: number; /** giờ vào phòng */ jo: number; /** người tạo phòng */ h: boolean; /** trận đã đóng gần nhất */ x: number; cfg: Cfg; /** số câu import */ xn: number; own: Q[]; dr: string[]; /** trận đang biết */ mat: number; mid: string; p: Play; /** phần của mình trong Thoát tàu */ e: EPlay; ch: [number, string][]; ev: Ev[]; /** đang bật mic */ vo?: boolean; /** những câu có sẵn đã gặp, mỗi ký tự 6 câu; chỉ gửi khi ở phòng chờ */ sn?: string }
 const B64 = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_';
@@ -20,7 +20,7 @@ export const text = (v: unknown, n: number) => typeof v === 'string' ? v.replace
 const num = (v: unknown, a = 0, b = 9e15) => typeof v === 'number' && Number.isFinite(v) ? Math.min(b, Math.max(a, v)) : a, int = (v: unknown, a: number, b: number) => Math.floor(num(v, a, b)), idOf = (v: unknown) => typeof v === 'string' && /^[\w-]{1,24}$/.test(v) ? v : '';
 export function okQ(v: unknown): Q | null {
   const o = obj(v); if (!o) return null; const q = text(o.q, 240), a = text(o.a, 90), w = arr(o.w).slice(0, 3).map(x => text(x, 90)); if (!q || !a || w.length < 3 || w.some(x => !x) || new Set([a, ...w].map(x => x.toLowerCase())).size < 4) return null;
-  return { id: idOf(o.id) || qid(q), t: text(o.t, 24) || 'Khác', l: int(o.l, 1, 3) as Q['l'], q, a, w: w as Q['w'], e: text(o.e, 300) };
+  return { id: idOf(o.id) || qid(q), t: text(o.t, 24) || 'Khác', l: int(o.l, 1, 3) as Q['l'], q, a, w: w as Q['w'], e: text(o.e, 300), ...(o.k === 2 ? { k: 2 as const } : o.k === 1 && text(o.p, 40) ? { k: 1 as const, p: text(o.p, 40) } : {}) };
 }
 export const qid = (q: string) => Math.floor(hash(q) * 4294967296).toString(36) + Math.floor(hash(q + '#') * 46656).toString(36);
 const okSeat = (p: any): Seat | null => { const u = idOf(p?.u); return u ? { u, n: text(p?.n, 14) || 'Người chơi', z: int(p?.z, 0, ZOO - 1) } : null; };
@@ -29,11 +29,11 @@ export function okMatch(v: unknown): Match | null {
   for (const x of arr(o.items).slice(0, 40)) { const q = okQ(x); if (!q) return null; const by = idOf(x.by); items.push(by ? { ...q, by } : q); }
   const base = int(o.base, 0, items.length); if (ps.length < 2 || new Set(ps.map(p => p.u)).size < ps.length || !base) return null; return { id: o.id, at: num(o.at), ps, base, items, dares: arr(o.dares).slice(0, 40).map(d => text(d, 90)).filter(Boolean) };
 }
-function okPlay(v: unknown): Play {
-  const o = obj(v), p = newPlay(); if (!o) return p; for (const [k, x] of Object.entries(obj(o.a) ?? {}).slice(0, 40)) { const i = Number(k); if (Number.isInteger(i) && i >= 0 && i < 40 && Number.isInteger(x) && x >= 0 && x < 4) p.a[i] = x; }
+export function okPlay(v: unknown): Play {
+  const o = obj(v), p = newPlay(); if (!o) return p; for (const [k, x] of Object.entries(obj(o.a) ?? {}).slice(0, 40)) { const i = Number(k); if (Number.isInteger(i) && i >= 0 && i < 40 && Number.isInteger(x) && x >= 0 && x < 24) p.a[i] = x; }
   p.r = int(o.r, 0, 40); p.sk = arr(o.sk).slice(0, 400).filter(s => Array.isArray(s) && Number.isInteger(s[0]) && idOf(s[1]) && (s[2] === 0 || s[2] === 1 || s[2] === 2)).map(s => [s[0], s[1], s[2]]); p.n = [int(arr(o.n)[0], -1, 40), int(arr(o.n)[1], 0, NUDGES)]; p.f = int(o.f, -1, 40); p.d = int(o.d, -1, 40); p.sp = int(o.sp, 0, 2); for (const [k, x] of Object.entries(obj(o.ms) ?? {}).slice(0, 40)) { const i = Number(k); if (Number.isInteger(i) && i >= 0 && i < 40 && Number.isFinite(x)) p.ms[i] = int(x, 0, 10 * LIMIT); } return p;
 }
-export const okCfg = (v: unknown): Cfg => { const o = obj(v); return { t: [...new Set(arr(o?.t).filter(i => Number.isInteger(i) && i >= 0 && i < TOPICS.length))], c: COUNTS.includes(o?.c) ? o!.c : COUNTS[0], ...(o?.g === 1 ? { g: 1 } : {}), ...([0, 1, 2].includes(o?.d) ? { d: o!.d } : {}), ...(typeof o?.r === 'string' && roomOf(o.r) ? { r: o.r } : {}) }; };
+export const okCfg = (v: unknown): Cfg => { const o = obj(v); return { t: [...new Set(arr(o?.t).filter(i => Number.isInteger(i) && i >= 0 && i < TOPICS.length))], c: COUNTS.includes(o?.c) ? o!.c : COUNTS[0], ...(o?.g === 1 ? { g: 1 } : {}), ...(o?.m === 1 ? { m: 1 } : {}), ...([0, 1, 2].includes(o?.d) ? { d: o!.d } : {}), ...(typeof o?.r === 'string' && roomOf(o.r) ? { r: o.r } : {}) }; };
 export function okState(v: unknown): State | null {
   const o = obj(v), u = idOf(o?.u); if (!o || !u) return null;
   return { b: idOf(o.b), u, n: text(o.n, 14) || 'Người chơi', z: int(o.z, 0, ZOO - 1), t: num(o.t), jo: num(o.jo), h: o.h === true, x: num(o.x), cfg: okCfg(o.cfg), xn: int(o.xn, 0, 500), own: arr(o.own).slice(0, OWN_MAX).map(okQ).filter(q => !!q), dr: arr(o.dr).slice(0, 12).map(d => text(d, 90)).filter(Boolean), mat: num(o.mat), mid: idOf(o.mid), p: okPlay(o.p), e: okE(o.e), vo: o.vo === true, sn: typeof o.sn === 'string' && /^[\w-]{1,600}$/.test(o.sn) ? o.sn : '',
@@ -79,7 +79,7 @@ export class Game {
   /* ----- Việc người chơi làm ----- */
   start(pool: Q[], extra: Q[], only: boolean, seen: ReadonlySet<string>, fallback: string[]) {
     const ps = this.here().slice(0, MAX); if (!this.mine || ps.length < 2 || this.match || this.run || this.odd().length) return false; const cfg = this.cfg(), dares = [...new Set(ps.flatMap(p => p.dr))];
-    const m = build({ id: 'm' + this.now.toString(36) + Math.random().toString(36).slice(2, 7), at: Math.max(this.now, this.closed + 1), ps: ps.map(({ u, n, z }) => ({ u, n, z })), count: cfg.c, topics: cfg.t.map(i => TOPICS[i]), pool, extra, only, own: Object.fromEntries(ps.map(p => [p.u, p.own])), dares: dares.length ? dares : fallback, seen: new Set([...seen, ...ps.flatMap(p => p.u === this.me.u ? [] : unpack(pool, p.sn ?? ''))]) });
+    const m = build({ id: 'm' + this.now.toString(36) + Math.random().toString(36).slice(2, 7), at: Math.max(this.now, this.closed + 1), ps: ps.map(({ u, n, z }) => ({ u, n, z })), count: cfg.c, topics: cfg.t.map(i => TOPICS[i]), plain: cfg.m === 1, pool, extra, only, own: Object.fromEntries(ps.map(p => [p.u, p.own])), dares: dares.length ? dares : fallback, seen: new Set([...seen, ...ps.flatMap(p => p.u === this.me.u ? [] : unpack(pool, p.sn ?? ''))]) });
     if (!m.base) return false; this.adopt(m); this.tick(); return true;
   }
   private adopt(m: Match) { this.run = null; this.match = m; if (this.me.mid !== m.id) { this.me.mid = m.id; this.me.p = newPlay(); } this.me.sn = ''; this.me.mat = m.at; this.touch(); }
@@ -124,7 +124,7 @@ export class Game {
     const b = this.both(); if (!b) this.hold = 0; else if (!this.hold) this.hold = now; else if (now - this.hold >= HOLD[b]) { const e = this.me.e; this.hold = 0; if (this.alone && b === 'pow' && !e.kp) e.kp = e.h; else e.f[b] = 1; e.h = ''; this.touch(); }
   }
   close() { if (this.run) { this.me.x = this.run.at; this.run = null; this.touch(); this.tick(); } if (this.match) { this.me.x = this.match.at; this.match = null; this.touch(); this.tick(); } }
-  answer(pick: number, dbl: boolean) { const v = this.view(), p = this.me.p; if (v?.stage !== 'ask' || !v.wait.includes(this.me.u) || pick < 0 || pick > 3) return false; p.a[v.i] = pick; p.ms[v.i] = this.clk.at ? Math.max(0, this.now - this.clk.at) : LIMIT; if (dbl && p.d < 0 && !v.tie) p.d = v.i; this.touch(); this.tick(); return true; }
+  answer(pick: number, dbl: boolean) { const v = this.view(), p = this.me.p; if (v?.stage !== 'ask' || !v.wait.includes(this.me.u) || !Number.isInteger(pick) || pick < 0 || pick >= ways(this.match!.items[v.i])) return false; p.a[v.i] = pick; p.ms[v.i] = this.clk.at ? Math.max(0, this.now - this.clk.at) : LIMIT; if (dbl && p.d < 0 && !v.tie) p.d = v.i; this.touch(); this.tick(); return true; }
   half() { const v = this.view(); if (v?.stage !== 'ask' || v.tie || !v.wait.includes(this.me.u) || this.me.p.f >= 0) return; this.me.p.f = v.i; this.touch(); this.tick(); }
   /* Đồng hồ: mỗi máy tự đếm từ lúc câu hiện ra trên máy mình, không so giờ giữa các máy. Ai chưa chốt thì chính máy người đó tự tuyên hết giờ. */
   /** Câu này đã nhắc mấy lần. */

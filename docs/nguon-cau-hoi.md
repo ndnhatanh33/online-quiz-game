@@ -258,6 +258,153 @@ File này do `npm run questions` viết ra, đừng sửa tay. Sửa ở `docs/n
 | 61 | Trong phòng có 6 người, ai cũng bắt tay nhau đúng một lần. Có bao nhiêu cái bắt tay? | 15 | Tự tính hoặc đếm được |  |
 | 62 | Đố chữ: từ nào bỏ chữ đầu thành câu hỏi, bỏ chữ cuối thành câu trả lời? | Tai | [vnexpress.net](<https://vnexpress.net/tu-tieng-viet-nao-bo-dau-thanh-hoi-mat-duoi-tra-loi-5158320-p2.html>) |  |
 
+## Đoán emoji
+
+| # | Câu hỏi | Đáp án | Nguồn | Ghi chú |
+|---|---|---|---|---|
+| 1 | 🦁👑 Phim hoạt hình nào đây? | Vua sư tử | Emoji tự ghép từ đáp án |  |
+| 2 | ❄️👸⛄ Phim hoạt hình nào đây? | Nữ hoàng băng giá | Emoji tự ghép từ đáp án |  |
+| 3 | 🐠🔍👨 Phim hoạt hình nào đây? | Đi tìm Nemo | Emoji tự ghép từ đáp án |  |
+| 4 | 🐼🥋🍜 Phim hoạt hình nào đây? | Kung Fu Panda | Emoji tự ghép từ đáp án |  |
+| 5 | 🚢🧊💔 Phim nào đây? | Titanic | Emoji tự ghép từ đáp án |  |
+| 6 | 🕷️👦🏙️ Siêu anh hùng nào đây? | Người Nhện | Emoji tự ghép từ đáp án |  |
+| 7 | 🧹⚡👓 Bộ truyện nào đây? | Harry Potter | Emoji tự ghép từ đáp án |  |
+| 8 | 😀😢😡😱🧠 Phim hoạt hình nào đây? | Những mảnh ghép cảm xúc | Emoji tự ghép từ đáp án |  |
+| 9 | 👸🍎💤 Truyện cổ tích nào đây? | Bạch Tuyết | Emoji tự ghép từ đáp án |  |
+| 10 | 🎃👠🕛 Truyện cổ tích nào đây? | Cô bé Lọ Lem | Emoji tự ghép từ đáp án |  |
+| 11 | 👦🏠🎄🤕 Phim nào đây? | Ở nhà một mình | Emoji tự ghép từ đáp án |  |
+| 12 | 🍌💛👓 Nhân vật nào đây? | Minions | Emoji tự ghép từ đáp án |  |
+| 13 | 🦈👶🎵 Bài hát thiếu nhi nào đây? | Baby Shark | Emoji tự ghép từ đáp án |  |
+| 14 | 🐸👶🎵 Bài hát thiếu nhi nào đây? | Chú ếch con | Emoji tự ghép từ đáp án |  |
+| 15 | 🦋💛🎵 Bài hát thiếu nhi nào đây? | Kìa con bướm vàng | Emoji tự ghép từ đáp án |  |
+| 16 | 1️⃣🦆🎵 Bài hát thiếu nhi nào đây? | Một con vịt | Emoji tự ghép từ đáp án |  |
+| 17 | 🐘👶🎵 Bài hát thiếu nhi nào đây? | Chú voi con ở Bản Đôn | Emoji tự ghép từ đáp án |  |
+| 18 | 🎄🔔🛷 Bài hát nào đây? | Jingle Bells | Emoji tự ghép từ đáp án |  |
+| 19 | 🚶🏠❤️ Bài hát nào của Đen Vâu và JustaTee? | Đi về nhà | Emoji tự ghép từ đáp án |  |
+| 20 | 💵🏠👩 Bài hát nào của Đen Vâu? | Mang tiền về cho mẹ | Emoji tự ghép từ đáp án |  |
+| 21 | 👴🐔👵🦆 Câu thành ngữ nào đây? | Ông nói gà, bà nói vịt | Emoji tự ghép từ đáp án |  |
+| 22 | 🐜🐜🍚🏠 Câu tục ngữ nào đây? | Kiến tha lâu cũng đầy tổ | Emoji tự ghép từ đáp án |  |
+| 23 | 🐸⬇️🕳️ Câu thành ngữ nào đây? | Ếch ngồi đáy giếng | Emoji tự ghép từ đáp án |  |
+| 24 | 👀🐘🤷 Câu thành ngữ nào đây? | Thầy bói xem voi | Emoji tự ghép từ đáp án |  |
+| 25 | 🍎💭🌳 Câu tục ngữ nào đây? | Ăn quả nhớ kẻ trồng cây | Emoji tự ghép từ đáp án |  |
+| 26 | 🌧️➡️☀️ Câu nói nào đây? | Sau cơn mưa trời lại sáng | Emoji tự ghép từ đáp án |  |
+| 27 | 🐋😋🐟 Câu tục ngữ nào đây? | Cá lớn nuốt cá bé | Emoji tự ghép từ đáp án |  |
+| 28 | 🐂🍜 Món ăn nào đây? | Phở bò | Emoji tự ghép từ đáp án |  |
+| 29 | 🦀🍅🍜 Món ăn nào đây? | Bún riêu cua | Emoji tự ghép từ đáp án |  |
+| 30 | ☕🥛🧊 Đồ uống nào đây? | Cà phê sữa đá | Emoji tự ghép từ đáp án |  |
+| 31 | ☕🥚 Đồ uống nào đây? | Cà phê trứng | Emoji tự ghép từ đáp án |  |
+| 32 | 🗼🥐🍷 Nước nào đây? | Pháp | Emoji tự ghép từ đáp án |  |
+| 33 | 🗻🌸🍣 Nước nào đây? | Nhật Bản | Emoji tự ghép từ đáp án |  |
+| 34 | 🦘🐨🏄 Nước nào đây? | Úc | Emoji tự ghép từ đáp án |  |
+| 35 | 🍁🏒🥞 Nước nào đây? | Canada | Emoji tự ghép từ đáp án |  |
+| 36 | 🍕🍝🛵 Nước nào đây? | Ý | Emoji tự ghép từ đáp án |  |
+| 37 | 🥟🐼🧧 Nước nào đây? | Trung Quốc | Emoji tự ghép từ đáp án |  |
+| 38 | 🐢🐇🏁 Truyện ngụ ngôn nào đây? | Rùa và Thỏ | Emoji tự ghép từ đáp án |  |
+| 39 | 👧🔴🐺👵 Truyện cổ tích nào đây? | Cô bé quàng khăn đỏ | Emoji tự ghép từ đáp án |  |
+| 40 | 🐷🐷🐷🏠🐺 Truyện cổ tích nào đây? | Ba chú heo con | Emoji tự ghép từ đáp án |  |
+| 41 | ⛰️🆚🌊 Truyện dân gian nào đây? | Sơn Tinh, Thủy Tinh | Emoji tự ghép từ đáp án |  |
+| 42 | 🐟👠👑 Truyện dân gian nào đây? | Tấm Cám | Emoji tự ghép từ đáp án |  |
+| 43 | 👃🤥🧚 Nhân vật nào đây? | Pinocchio | Emoji tự ghép từ đáp án |  |
+| 44 | 🐱🤖🔔 Nhân vật nào đây? | Doraemon | Emoji tự ghép từ đáp án |  |
+| 45 | 🍄👨🐢 Trò chơi nào đây? | Super Mario | Emoji tự ghép từ đáp án |  |
+| 46 | 🐦😡🐷 Trò chơi nào đây? | Angry Birds | Emoji tự ghép từ đáp án |  |
+| 47 | 🦖🏞️🚙 Phim nào đây? | Công viên kỷ Jura | Emoji tự ghép từ đáp án |  |
+| 48 | 👻🚫🔫 Phim nào đây? | Biệt đội săn ma | Emoji tự ghép từ đáp án |  |
+| 49 | 🏠🎈👴👦 Phim hoạt hình nào đây? | Vút bay | Emoji tự ghép từ đáp án |  |
+| 50 | 🐀🍲🗼 Phim hoạt hình nào đây? | Chú chuột đầu bếp | Emoji tự ghép từ đáp án |  |
+| 51 | 🤖🌱🌍 Phim hoạt hình nào đây? | WALL-E | Emoji tự ghép từ đáp án |  |
+| 52 | 🧞🐒🕌 Phim hoạt hình nào đây? | Aladdin | Emoji tự ghép từ đáp án |  |
+| 53 | 👧🌹👹 Phim nào đây? | Người đẹp và quái vật | Emoji tự ghép từ đáp án |  |
+| 54 | 🌼🌿👦👦 Phim Việt nào đây? | Tôi thấy hoa vàng trên cỏ xanh | Emoji tự ghép từ đáp án |  |
+| 55 | 👁️💙👧 Phim Việt nào đây? | Mắt biếc | Emoji tự ghép từ đáp án |  |
+| 56 | 🔴🌧️⚔️ Phim Việt nào đây? | Mưa đỏ | Emoji tự ghép từ đáp án |  |
+| 57 | 🌳🌾🐊👦 Phim Việt nào đây? | Đất rừng phương Nam | Emoji tự ghép từ đáp án |  |
+| 58 | 🃏🤡🕺 Phim nào đây? | Joker | Emoji tự ghép từ đáp án |  |
+| 59 | 🦍🏙️✈️ Phim nào đây? | King Kong | Emoji tự ghép từ đáp án |  |
+| 60 | 💍🌋🧙 Phim nào đây? | Chúa tể những chiếc nhẫn | Emoji tự ghép từ đáp án |  |
+| 61 | 🚗🤖🚚 Phim nào đây? | Transformers | Emoji tự ghép từ đáp án |  |
+| 62 | 🐰👮🦊 Phim hoạt hình nào đây? | Zootopia | Emoji tự ghép từ đáp án |  |
+| 63 | 💗👱👠 Phim nào đây? | Barbie | Emoji tự ghép từ đáp án |  |
+| 64 | 🧊🐘🐿️ Phim hoạt hình nào đây? | Kỷ băng hà | Emoji tự ghép từ đáp án |  |
+| 65 | 🐉👦🗡️ Phim hoạt hình nào đây? | Bí kíp luyện rồng | Emoji tự ghép từ đáp án |  |
+| 66 | 🦑🎮💰 Phim Hàn nào đây? | Trò chơi con mực | Emoji tự ghép từ đáp án |  |
+| 67 | 🚄🧟🇰🇷 Phim nào đây? | Chuyến tàu sinh tử | Emoji tự ghép từ đáp án |  |
+| 68 | 🏃💨😨 Bài hát nào của Sơn Tùng M-TP? | Chạy ngay đi | Emoji tự ghép từ đáp án |  |
+| 69 | 📍👦🎵 Bài hát nào của Sơn Tùng M-TP? | Nơi này có anh | Emoji tự ghép từ đáp án |  |
+| 70 | 🌧️🚶🎵 Bài hát nào của Sơn Tùng M-TP? | Cơn mưa ngang qua | Emoji tự ghép từ đáp án |  |
+| 71 | 🌸🥇🎵 Bài hát nào của Quân A.P? | Bông hoa đẹp nhất | Emoji tự ghép từ đáp án |  |
+| 72 | 🐶👎🐱 Câu thành ngữ nào đây? | Chó chê mèo lắm lông | Emoji tự ghép từ đáp án |  |
+| 73 | 🦊👑🐯 Câu thành ngữ nào đây? | Cáo mượn oai hùm | Emoji tự ghép từ đáp án |  |
+| 74 | 🐛😢🍲 Câu tục ngữ nào đây? | Con sâu làm rầu nồi canh | Emoji tự ghép từ đáp án |  |
+| 75 | 🎸👂🐃 Câu thành ngữ nào đây? | Đàn gảy tai trâu | Emoji tự ghép từ đáp án |  |
+| 76 | 🐭🍚😋 Câu thành ngữ nào đây? | Chuột sa chĩnh gạo | Emoji tự ghép từ đáp án |  |
+| 77 | 🐘➡️🐭 Câu thành ngữ nào đây? | Đầu voi đuôi chuột | Emoji tự ghép từ đáp án |  |
+| 78 | 🐘➡️🧚 Câu thành ngữ nào đây? | Được voi đòi tiên | Emoji tự ghép từ đáp án |  |
+| 79 | 🌱🐦🏡 Câu tục ngữ nào đây? | Đất lành chim đậu | Emoji tự ghép từ đáp án |  |
+| 80 | 🐝👕😬 Câu thành ngữ nào đây? | Nuôi ong tay áo | Emoji tự ghép từ đáp án |  |
+| 81 | 🖌️🐍👣 Câu thành ngữ nào đây? | Vẽ rắn thêm chân | Emoji tự ghép từ đáp án |  |
+| 82 | 🐐🔄🐕 Câu thành ngữ nào đây? | Treo đầu dê, bán thịt chó | Emoji tự ghép từ đáp án |  |
+| 83 | 🐟🍍🍅🍲 Món ăn nào đây? | Canh chua cá | Emoji tự ghép từ đáp án |  |
+| 84 | 🐷🥚🥥 Món ăn ngày Tết nào đây? | Thịt kho trứng | Emoji tự ghép từ đáp án |  |
+| 85 | ⚽☕💃 Nước nào đây? | Brazil | Emoji tự ghép từ đáp án |  |
+| 86 | 🧀⌚🏔️ Nước nào đây? | Thụy Sĩ | Emoji tự ghép từ đáp án |  |
+| 87 | 🌷🚲🧀 Nước nào đây? | Hà Lan | Emoji tự ghép từ đáp án |  |
+| 88 | 🐉🌉🔥 Thành phố nào đây? | Đà Nẵng | Emoji tự ghép từ đáp án |  |
+| 89 | 🐉⬇️🌊⛰️ Địa danh nào đây? | Vịnh Hạ Long | Emoji tự ghép từ đáp án |  |
+| 90 | 🍉🏝️👨 Truyện dân gian nào đây? | Mai An Tiêm | Emoji tự ghép từ đáp án |  |
+| 91 | 🤴🐸💋 Truyện cổ tích nào đây? | Hoàng tử Ếch | Emoji tự ghép từ đáp án |  |
+| 92 | 🌹🦊⭐👦 Cuốn sách nào đây? | Hoàng tử bé | Emoji tự ghép từ đáp án |  |
+| 93 | 🕵️🎻🔍 Nhân vật nào đây? | Sherlock Holmes | Emoji tự ghép từ đáp án |  |
+| 94 | 👦🍜🦊🌀 Bộ truyện tranh nào đây? | Naruto | Emoji tự ghép từ đáp án |  |
+| 95 | 👒⚓🍖 Bộ truyện tranh nào đây? | One Piece | Emoji tự ghép từ đáp án |  |
+| 96 | 🧟🌻🏡 Trò chơi nào đây? | Plants vs. Zombies | Emoji tự ghép từ đáp án |  |
+| 97 | ⛏️🌳🐷 Trò chơi nào đây? | Minecraft | Emoji tự ghép từ đáp án |  |
+| 98 | 🏃🚇👮 Trò chơi nào đây? | Subway Surfers | Emoji tự ghép từ đáp án |  |
+| 99 | 🍫🏭🎩 Phim nào đây? | Charlie và nhà máy sô-cô-la | Emoji tự ghép từ đáp án |  |
+| 100 | 🕰️🚗⚡ Phim nào đây? | Trở lại tương lai | Emoji tự ghép từ đáp án |  |
+| 101 | 🔴💊🔵 Phim nào đây? | Ma trận | Emoji tự ghép từ đáp án |  |
+| 102 | 🌽🚀🕳️⏳ Phim nào đây? | Hố đen tử thần | Emoji tự ghép từ đáp án |  |
+| 103 | 🐯🚣🌊 Phim nào đây? | Cuộc đời của Pi | Emoji tự ghép từ đáp án |  |
+| 104 | 👠👿👜 Phim nào đây? | Yêu nữ thích hàng hiệu | Emoji tự ghép từ đáp án |  |
+| 105 | 👧🐷🐷♨️ Phim hoạt hình nào đây? | Vùng đất linh hồn | Emoji tự ghép từ đáp án |  |
+| 106 | 🤡🎈🌧️ Phim nào đây? | Gã hề ma quái | Emoji tự ghép từ đáp án |  |
+| 107 | 🌹🐴🔫 Phim nào đây? | Bố già | Emoji tự ghép từ đáp án |  |
+| 108 | 🏝️🏐👨 Phim nào đây? | Một mình trên hoang đảo | Emoji tự ghép từ đáp án |  |
+| 109 | 🏃🍤🍫 Phim nào đây? | Forrest Gump | Emoji tự ghép từ đáp án |  |
+| 110 | 🤫🐑🐑 Phim nào đây? | Sự im lặng của bầy cừu | Emoji tự ghép từ đáp án |  |
+| 111 | 👽🚲🌕 Phim nào đây? | E.T. Sinh vật ngoài hành tinh | Emoji tự ghép từ đáp án |  |
+| 112 | 💀🎸🌼 Phim hoạt hình nào đây? | Coco | Emoji tự ghép từ đáp án |  |
+| 113 | ⚛️💣🎩 Phim nào đây? | Oppenheimer | Emoji tự ghép từ đáp án |  |
+| 114 | 🧠💤🌀 Phim nào đây? | Kẻ đánh cắp giấc mơ | Emoji tự ghép từ đáp án |  |
+| 115 | 🚪👧👾 Phim hoạt hình nào đây? | Công ty quái vật | Emoji tự ghép từ đáp án |  |
+| 116 | 🧛🍎🌲 Phim nào đây? | Chạng vạng | Emoji tự ghép từ đáp án |  |
+| 117 | 🏹🔥👧 Phim nào đây? | Đấu trường sinh tử | Emoji tự ghép từ đáp án |  |
+| 118 | 🥊🥩🏃 Phim nào đây? | Rocky | Emoji tự ghép từ đáp án |  |
+| 119 | 🐰🗣️🎙️ Phim Việt nào đây? | Thỏ ơi!! | Emoji tự ghép từ đáp án |  |
+| 120 | 🧨💥🕺 Bài hát nào của BTS? | Dynamite | Emoji tự ghép từ đáp án |  |
+| 121 | 🧈😎🎵 Bài hát nào của BTS? | Butter | Emoji tự ghép từ đáp án |  |
+| 122 | 💃👑🎵 Bài hát nào của ABBA? | Dancing Queen | Emoji tự ghép từ đáp án |  |
+| 123 | 🐯👁️🥊 Bài hát nào đây? | Eye of the Tiger | Emoji tự ghép từ đáp án |  |
+| 124 | 💛🌊🚢 Bài hát nào của The Beatles? | Yellow Submarine | Emoji tự ghép từ đáp án |  |
+| 125 | 🏨🌴🎸 Bài hát nào đây? | Hotel California | Emoji tự ghép từ đáp án |  |
+| 126 | 🛣️🐴👍 Câu tục ngữ nào đây? | Đường dài mới biết ngựa hay | Emoji tự ghép từ đáp án |  |
+| 127 | 🐴🤒🐴🚫🌿 Câu tục ngữ nào đây? | Một con ngựa đau cả tàu bỏ cỏ | Emoji tự ghép từ đáp án |  |
+| 128 | 🔥🥇💪 Câu tục ngữ nào đây? | Lửa thử vàng, gian nan thử sức | Emoji tự ghép từ đáp án |  |
+| 129 | 🐟🧂🤢 Câu tục ngữ nào đây? | Cá không ăn muối cá ươn | Emoji tự ghép từ đáp án |  |
+| 130 | 🐱😵🐟 Câu thành ngữ nào đây? | Mèo mù vớ cá rán | Emoji tự ghép từ đáp án |  |
+| 131 | 🐍➡️🐔🏠 Câu thành ngữ nào đây? | Cõng rắn cắn gà nhà | Emoji tự ghép từ đáp án |  |
+| 132 | 🌋🧊♨️ Nước nào đây? | Iceland | Emoji tự ghép từ đáp án |  |
+| 133 | 🗿🌊🏝️ Địa danh nào đây? | Đảo Phục Sinh | Emoji tự ghép từ đáp án |  |
+| 134 | 🐘☕🌲 Vùng đất nào của Việt Nam? | Đắk Lắk | Emoji tự ghép từ đáp án |  |
+| 135 | 💃🐂🥘 Nước nào đây? | Tây Ban Nha | Emoji tự ghép từ đáp án |  |
+| 136 | 🐳⚓👨 Cuốn sách nào đây? | Moby Dick | Emoji tự ghép từ đáp án |  |
+| 137 | 👴🎣🐟🦈 Cuốn sách nào đây? | Ông già và biển cả | Emoji tự ghép từ đáp án |  |
+| 138 | 🐷👑🐴🏡 Cuốn sách nào đây? | Trại súc vật | Emoji tự ghép từ đáp án |  |
+| 139 | 👨🐞🛏️ Cuốn sách nào đây? | Hóa thân | Emoji tự ghép từ đáp án |  |
+| 140 | 🌻👂🎨 Họa sĩ nào đây? | Vincent van Gogh | Emoji tự ghép từ đáp án |  |
+| 141 | 🍜🥫🎨 Họa sĩ nào đây? | Andy Warhol | Emoji tự ghép từ đáp án |  |
+| 142 | 🕰️💧🎨 Họa sĩ nào đây? | Salvador Dalí | Emoji tự ghép từ đáp án |  |
+
 ## Du lịch
 
 | # | Câu hỏi | Đáp án | Nguồn | Ghi chú |
@@ -857,6 +1004,108 @@ File này do `npm run questions` viết ra, đừng sửa tay. Sửa ở `docs/n
 | 48 | Tiểu thuyết Rừng Na Uy (1987) là của nhà văn Nhật nào? | Haruki Murakami | [en.wikipedia.org](<https://en.wikipedia.org/wiki/Norwegian_Wood_(novel)>) |  |
 | 49 | Ai là tác giả bài thơ Tây Tiến? | Quang Dũng | [tienphong.vn](<https://tienphong.vn/Van-Hoa/109582/Am-huong-60-nam-cua-bai-tho-Tay-Tien.html>) |  |
 | 50 | Tiểu thuyết Frankenstein (1818) là của ai? | Mary Shelley | [en.wikipedia.org](<https://en.wikipedia.org/wiki/Frankenstein>) |  |
+
+## Sắp xếp
+
+| # | Câu hỏi | Đáp án | Nguồn | Ghi chú |
+|---|---|---|---|---|
+| 1 | Sắp xếp: từ ngắn tới dài | Phút → Giờ → Ngày → Tuần | Tự tính hoặc đếm được |  |
+| 2 | Sắp xếp: khoảng thời gian từ ngắn tới dài | Tháng → Năm → Thập kỷ → Thế kỷ | Tự tính hoặc đếm được |  |
+| 3 | Sắp xếp: bốn con giáp đầu tiên | Chuột → Trâu → Hổ → Mèo | Kiến thức phổ thông |  |
+| 4 | Sắp xếp: bốn con giáp cuối cùng | Khỉ → Gà → Chó → Heo | Kiến thức phổ thông |  |
+| 5 | Sắp xếp: bốn con giáp ở giữa | Rồng → Rắn → Ngựa → Dê | Kiến thức phổ thông |  |
+| 6 | Sắp xếp: bốn mùa trong năm | Xuân → Hạ → Thu → Đông | Kiến thức phổ thông |  |
+| 7 | Sắp xếp: vòng đời con bướm, từ lúc mới sinh | Trứng → Sâu → Nhộng → Bướm | Kiến thức phổ thông |  |
+| 8 | Sắp xếp: số chân từ ít tới nhiều | Gà → Mèo → Kiến → Nhện | Kiến thức phổ thông |  |
+| 9 | Sắp xếp: dung lượng từ nhỏ tới lớn | KB → MB → GB → TB | Kiến thức phổ thông |  |
+| 10 | Sắp xếp: khối lượng từ nhẹ tới nặng | Gam → Kilôgam → Tạ → Tấn | Tự tính hoặc đếm được |  |
+| 11 | Sắp xếp: độ dài từ ngắn tới dài | Milimét → Xentimét → Mét → Kilômét | Tự tính hoặc đếm được |  |
+| 12 | Sắp xếp: số cạnh từ ít tới nhiều | Tam giác → Hình vuông → Ngũ giác → Lục giác | Tự tính hoặc đếm được |  |
+| 13 | Sắp xếp: các ngày trong năm, từ tháng 1 | Valentine → Quốc tế Phụ nữ → Quốc tế Thiếu nhi → Nhà giáo Việt Nam | Kiến thức phổ thông |  |
+| 14 | Sắp xếp: các ngày lễ trong năm, từ tháng 1 | Giải phóng miền Nam → Quốc khánh → Phụ nữ Việt Nam → Giáng sinh | Kiến thức phổ thông |  |
+| 15 | Sắp xếp: dịp Tết, từ trước tới sau | Cúng ông Táo → Giao thừa → Mùng 1 Tết → Rằm tháng Giêng | Kiến thức phổ thông |  |
+| 16 | Sắp xếp: các cấp học từ nhỏ tới lớn | Mầm non → Tiểu học → THCS → THPT | Kiến thức phổ thông |  |
+| 17 | Sắp xếp: làm ra hạt gạo | Gieo mạ → Cấy lúa → Gặt lúa → Xay xát | Kiến thức phổ thông |  |
+| 18 | Sắp xếp: các nốt nhạc từ thấp tới cao | Đô → Rê → Mi → Fa | Kiến thức phổ thông |  |
+| 19 | Sắp xếp: giá trị từ nhỏ tới lớn | Nghìn → Triệu → Tỷ → Nghìn tỷ | Tự tính hoặc đếm được |  |
+| 20 | Sắp xếp: phân số từ bé tới lớn | 1/4 → 1/3 → 1/2 → 2/3 | Tự tính hoặc đếm được |  |
+| 21 | Sắp xếp: vòng loại trực tiếp của giải bóng đá | Vòng 1/8 → Tứ kết → Bán kết → Chung kết | Kiến thức phổ thông |  |
+| 22 | Sắp xếp: số người mỗi đội trên sân, từ ít tới nhiều | Quần vợt đôi → Bóng rổ → Bóng chuyền → Bóng đá | Kiến thức phổ thông |  |
+| 23 | Sắp xếp: màu cầu vồng, bắt đầu từ đỏ | Đỏ → Cam → Vàng → Lục | Kiến thức phổ thông |  |
+| 24 | Sắp xếp: cự ly chạy từ ngắn tới dài | 100 m → 5 km → Bán marathon → Marathon | Mốc năm đã có nguồn ở câu khác trong bộ |  |
+| 25 | Sắp xếp: số La Mã từ nhỏ tới lớn | IV → V → IX → X | Tự tính hoặc đếm được |  |
+| 26 | Sắp xếp: nhiệt độ từ thấp tới cao | Nước đóng băng → Thân nhiệt người → Nước sôi → Dung nham núi lửa | Kiến thức phổ thông |  |
+| 27 | Sắp xếp: số bánh xe từ ít tới nhiều | Xe đạp → Xích lô → Ô tô con → Xe tải 6 bánh | Kiến thức phổ thông |  |
+| 28 | Sắp xếp: kích thước nước từ nhỏ tới lớn | Singapore → Việt Nam → Thái Lan → Indonesia | [github.com](<https://github.com/mledoze/countries>) |  |
+| 29 | Sắp xếp: diện tích từ nhỏ tới lớn | Lào → Việt Nam → Thái Lan → Myanmar | [github.com](<https://github.com/mledoze/countries>) |  |
+| 30 | Sắp xếp: diện tích các nước, từ nhỏ tới lớn | Hàn Quốc → Nhật Bản → Ấn Độ → Nga | [github.com](<https://github.com/mledoze/countries>) |  |
+| 31 | Sắp xếp: dân số từ ít tới nhiều | Thái Lan → Việt Nam → Philippines → Indonesia | [worldpopulationreview.com](<https://worldpopulationreview.com/continents/southeast-asia>) |  |
+| 32 | Sắp xếp: các thành phố từ Bắc vào Nam | Hà Nội → Huế → Nha Trang → Cần Thơ | Kiến thức phổ thông |  |
+| 33 | Sắp xếp: đi Quốc lộ 1 từ Hà Nội vào Nam, gặp nơi nào trước | Vinh → Huế → Đà Nẵng → Nha Trang | [en.wikipedia.org](<https://en.wikipedia.org/wiki/National_Route_1_(Vietnam)>) |  |
+| 34 | Sắp xếp: hành tinh từ gần tới xa Mặt Trời | Sao Thủy → Sao Kim → Trái Đất → Sao Hỏa | [nssdc.gsfc.nasa.gov](<https://nssdc.gsfc.nasa.gov/planetary/factsheet/index.html>) |  |
+| 35 | Sắp xếp: bốn hành tinh ngoài, từ gần tới xa Mặt Trời | Sao Mộc → Sao Thổ → Sao Thiên Vương → Sao Hải Vương | [nssdc.gsfc.nasa.gov](<https://nssdc.gsfc.nasa.gov/planetary/factsheet/index.html>) |  |
+| 36 | Sắp xếp: núi từ thấp tới cao | Fansipan → Phú Sĩ → Kilimanjaro → Everest | [en.wikipedia.org](<https://en.wikipedia.org/wiki/List_of_highest_mountains_on_Earth>) |  |
+| 37 | Sắp xếp: tốc độ nhanh nhất, từ chậm tới nhanh | Usain Bolt → Sư tử → Báo săn → Chim cắt lớn | [en.wikipedia.org](<https://en.wikipedia.org/wiki/Fastest_animals>) |  |
+| 38 | Sắp xếp: thời gian mang thai từ ngắn tới dài | Thỏ → Mèo → Ngựa → Voi | [msdvetmanual.com](<https://www.msdvetmanual.com/multimedia/table/approximate-gestation-periods>) |  |
+| 39 | Sắp xếp: mạng xã hội theo năm ra mắt | Facebook → YouTube → Instagram → TikTok | [en.wikipedia.org](<https://en.wikipedia.org/wiki/Timeline_of_social_media>) |  |
+| 40 | Sắp xếp: theo năm ra đời | Apple → Google → Facebook → ChatGPT | Mốc năm đã có nguồn ở câu khác trong bộ |  |
+| 41 | Sắp xếp: bản Windows từ cũ tới mới | Windows 95 → Windows XP → Windows 7 → Windows 11 | [en.wikipedia.org](<https://en.wikipedia.org/wiki/Microsoft_Windows_version_history>) |  |
+| 42 | Sắp xếp: phim Trấn Thành đạo diễn, từ cũ tới mới | Bố già → Nhà bà Nữ → Mai → Bộ tứ báo thủ | [tienphong.vn](<https://tienphong.vn/tran-thanh-tro-lai-mua-phim-tet-post1866110.tpo>) |  |
+| 43 | Sắp xếp: phim Việt từ cũ tới mới | Em chưa 18 → Hai Phượng → Mai → Mưa đỏ | Mốc năm đã có nguồn ở câu khác trong bộ |  |
+| 44 | Sắp xếp: phim chiếu rạp từ cũ tới mới | Tôi thấy hoa vàng trên cỏ xanh → Mắt biếc → Bố già → Thỏ ơi!! | Mốc năm đã có nguồn ở câu khác trong bộ |  |
+| 45 | Sắp xếp: quán quân Rap Việt từ mùa 1 tới mùa 4 | Dế Choắt → Seachains → Double2T → Robber | Mốc năm đã có nguồn ở câu khác trong bộ |  |
+| 46 | Sắp xếp: đội vô địch World Cup 2002, 2018, 2022, 2026 | Brazil → Pháp → Argentina → Tây Ban Nha | Mốc năm đã có nguồn ở câu khác trong bộ |  |
+| 47 | Sắp xếp: HLV đội tuyển Việt Nam, từ trước tới nay | Calisto → Miura → Park Hang-seo → Kim Sang-sik | [baoquocte.vn](<https://baoquocte.vn/diem-danh-nhung-ung-cu-vien-sang-gia-thay-the-hlv-philippe-troussier-tai-tuyen-viet-nam-265635.html>) |  |
+| 48 | Sắp xếp: phim hoạt hình từ cũ tới mới | Vua sư tử → Đi tìm Nemo → WALL-E → KPop Demon Hunters | Mốc năm đã có nguồn ở câu khác trong bộ |  |
+| 49 | Sắp xếp: phim của đạo diễn James Cameron, từ cũ tới mới | Kẻ hủy diệt → Aliens → Titanic → Avatar | [github.com](<https://github.com/vega/vega-datasets/blob/main/data/movies.json>) |  |
+| 50 | Sắp xếp: phim Hollywood từ cũ tới mới | Hàm cá mập → Ở nhà một mình → Titanic → Avengers: Endgame | [github.com](<https://github.com/vega/vega-datasets/blob/main/data/movies.json>) |  |
+| 51 | Sắp xếp: nhóm nhạc K-pop theo năm ra mắt | H.O.T. → Girls' Generation → BTS → NewJeans | Mốc năm đã có nguồn ở câu khác trong bộ |  |
+| 52 | Sắp xếp: nhạc Hàn từ cũ tới mới | Nobody → Gangnam Style → Dynamite → APT. | Mốc năm đã có nguồn ở câu khác trong bộ |  |
+| 53 | Sắp xếp: nhạc Việt từ cũ tới mới | Em của ngày hôm qua → Lạc trôi → Nàng thơ → Bắc Bling | Mốc năm đã có nguồn ở câu khác trong bộ |  |
+| 54 | Sắp xếp: bốn truyện Harry Potter đầu tiên | Hòn đá Phù thủy → Phòng chứa Bí mật → Tên tù nhân ngục Azkaban → Chiếc cốc lửa | [harrypotter.fandom.com](<https://harrypotter.fandom.com/wiki/Harry_Potter_(novel_series)>) |  |
+| 55 | Sắp xếp: sự kiện lịch sử Việt Nam từ xưa tới nay | Tuyên ngôn Độc lập → Chiến thắng Điện Biên Phủ → Hiệp định Paris → Thống nhất đất nước | Mốc năm đã có nguồn ở câu khác trong bộ |  |
+| 56 | Sắp xếp: các triều đại từ trước tới sau | Nhà Đinh → Nhà Lý → Nhà Trần → Nhà Nguyễn | Mốc năm đã có nguồn ở câu khác trong bộ |  |
+| 57 | Sắp xếp: Tấm hóa thân từ trước tới sau | Chim vàng anh → Cây xoan đào → Khung cửi → Quả thị | Kiến thức phổ thông |  |
+| 58 | Sắp xếp: độ cay của ớt, từ nhẹ tới cay | Ớt chuông → Ớt jalapeño → Ớt hiểm Thái → Carolina Reaper | [en.wikipedia.org](<https://en.wikipedia.org/wiki/Scoville_scale>) |  |
+| 59 | Sắp xếp: độ dài nốt nhạc từ ngắn tới dài | Móc đơn → Nốt đen → Nốt trắng → Nốt tròn | Kiến thức phổ thông |  |
+| 60 | Sắp xếp: điểm quân cờ vua, từ thấp tới cao | Tốt → Mã → Xe → Hậu | Kiến thức phổ thông |  |
+| 61 | Sắp xếp: số dây đàn từ ít tới nhiều | Đàn bầu → Đàn nhị → Đàn violin → Đàn guitar | Kiến thức phổ thông |  |
+| 62 | Sắp xếp: chuyện thế giới từ xưa tới nay | Tàu Titanic chìm → Gagarin bay vào vũ trụ → Phạm Tuân bay vào vũ trụ → Tường Berlin sụp đổ | Mốc năm đã có nguồn ở câu khác trong bộ |  |
+| 63 | Sắp xếp: máy tính và mạng, từ cũ tới mới | Email có dấu @ → Mã QR → iPhone đầu tiên → ChatGPT | Mốc năm đã có nguồn ở câu khác trong bộ |  |
+| 64 | Sắp xếp: truyện tranh Nhật từ cũ tới mới | Astro Boy → Doraemon → Dragon Ball → Thám tử lừng danh Conan | [en.wikipedia.org](<https://en.wikipedia.org/wiki/List_of_best-selling_manga>) |  |
+| 65 | Sắp xếp: bốn nước nhỏ, từ bé tới lớn | Vatican → Monaco → Singapore → Brunei | [github.com](<https://github.com/mledoze/countries>) |  |
+| 66 | Sắp xếp: diện tích các nước châu Âu, từ nhỏ tới lớn | Thụy Sĩ → Ý → Đức → Pháp | [github.com](<https://github.com/mledoze/countries>) |  |
+| 67 | Sắp xếp: diện tích các nước lớn, từ nhỏ tới lớn | Argentina → Úc → Brazil → Canada | [github.com](<https://github.com/mledoze/countries>) |  |
+| 68 | Sắp xếp: bề ngang hành tinh từ nhỏ tới lớn | Sao Thủy → Sao Hỏa → Sao Kim → Trái Đất | [nssdc.gsfc.nasa.gov](<https://nssdc.gsfc.nasa.gov/planetary/factsheet/index.html>) |  |
+| 69 | Sắp xếp: hành tinh khổng lồ từ nhỏ tới lớn | Sao Hải Vương → Sao Thiên Vương → Sao Thổ → Sao Mộc | [nssdc.gsfc.nasa.gov](<https://nssdc.gsfc.nasa.gov/planetary/factsheet/index.html>) |  |
+| 70 | Sắp xếp: tòa nhà từ thấp tới cao | Landmark 81 → Shanghai Tower → Merdeka 118 → Burj Khalifa | [en.wikipedia.org](<https://en.wikipedia.org/wiki/List_of_tallest_buildings>) |  |
+| 71 | Sắp xếp: di sản thế giới ở Việt Nam theo năm công nhận | Cố đô Huế → Vịnh Hạ Long → Thánh địa Mỹ Sơn → Hoàng thành Thăng Long | [en.wikipedia.org](<https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Vietnam>) |  |
+| 72 | Sắp xếp: di sản phi vật thể theo năm UNESCO vinh danh lần đầu | Nhã nhạc cung đình Huế → Cồng chiêng Tây Nguyên → Dân ca quan họ → Đờn ca tài tử | Mốc năm đã có nguồn ở câu khác trong bộ |  |
+| 73 | Sắp xếp: quốc hiệu theo lần đầu được dùng | Đại Cồ Việt → Đại Việt → Đại Ngu → Việt Nam | [znews.vn](<https://znews.vn/viet-nam-va-nhung-quoc-hieu-trong-lich-su-post776447.html>) |  |
+| 74 | Sắp xếp: người lãnh đạo khởi nghĩa, từ xưa tới nay | Bà Triệu → Lý Bí → Lê Lợi → Nguyễn Huệ | Mốc năm đã có nguồn ở câu khác trong bộ |  |
+| 75 | Sắp xếp: chiến thắng từ xưa tới nay | Ngô Quyền ở Bạch Đằng → Đánh quân Nguyên lần cuối → Khởi nghĩa Lam Sơn → Ngọc Hồi - Đống Đa | Mốc năm đã có nguồn ở câu khác trong bộ |  |
+| 76 | Sắp xếp: Việt Nam thời Đổi mới, từ trước tới sau | Bắt đầu Đổi mới → Vào ASEAN → Vào WTO → Dân số đạt 100 triệu | Mốc năm đã có nguồn ở câu khác trong bộ |  |
+| 77 | Sắp xếp: sự kiện thế giới từ xưa tới nay | Đại Hiến chương Magna Carta → Constantinople thất thủ → Columbus tới châu Mỹ → Cách mạng Pháp | Mốc năm đã có nguồn ở câu khác trong bộ |  |
+| 78 | Sắp xếp: thế kỷ 20 từ đầu tới cuối | Thế chiến thứ nhất bắt đầu → Đại khủng hoảng kinh tế → Thế chiến thứ hai kết thúc → Tường Berlin sụp đổ | Mốc năm đã có nguồn ở câu khác trong bộ |  |
+| 79 | Sắp xếp: công trình theo năm mở cửa | Tháp Eiffel → Disneyland đầu tiên → Đường hầm Channel → Burj Khalifa | Mốc năm đã có nguồn ở câu khác trong bộ |  |
+| 80 | Sắp xếp: công trình ở Việt Nam từ cũ tới mới | Văn Miếu → Thành nhà Hồ → Cầu Mỹ Thuận → Cầu Vàng | Mốc năm đã có nguồn ở câu khác trong bộ |  |
+| 81 | Sắp xếp: chuyện AI và máy tính, từ cũ tới mới | Phép thử Turing → Deep Blue thắng Kasparov → AlphaGo thắng Lee Sedol → ChatGPT ra mắt | Mốc năm đã có nguồn ở câu khác trong bộ |  |
+| 82 | Sắp xếp: thứ trên mạng từ cũ tới mới | Mặt cười :-) → World Wide Web → Hashtag → TikTok | Mốc năm đã có nguồn ở câu khác trong bộ |  |
+| 83 | Sắp xếp: trò chơi điện tử từ cũ tới mới | Pong → Pac-Man → Super Mario Bros. → Game Boy | [en.wikipedia.org](<https://en.wikipedia.org/wiki/1980s_in_video_games>) |  |
+| 84 | Sắp xếp: phim của Steven Spielberg, từ cũ tới mới | Hàm cá mập → E.T. → Công viên kỷ Jura → Giải cứu binh nhì Ryan | [github.com](<https://github.com/vega/vega-datasets/blob/main/data/movies.json>) |  |
+| 85 | Sắp xếp: phim kinh điển từ cũ tới mới | Bố già → Rocky → Trở lại tương lai → Ma trận | [github.com](<https://github.com/vega/vega-datasets/blob/main/data/movies.json>) |  |
+| 86 | Sắp xếp: phim Disney từ cũ tới mới | Bạch Tuyết và bảy chú lùn → Lọ Lem → Người đẹp và quái vật → Mulan | [github.com](<https://github.com/vega/vega-datasets/blob/main/data/movies.json>) |  |
+| 87 | Sắp xếp: phim Pixar từ cũ tới mới | Toy Story → Công ty quái vật → Chú chuột đầu bếp → Vút bay | [github.com](<https://github.com/vega/vega-datasets/blob/main/data/movies.json>) |  |
+| 88 | Sắp xếp: nhóm nữ K-pop theo năm ra mắt | Wonder Girls → TWICE → ITZY → IVE | [en.wikipedia.org](<https://en.wikipedia.org/wiki/List_of_South_Korean_girl_groups>) |  |
+| 89 | Sắp xếp: phim Hàn từ cũ tới mới | Bản tình ca mùa đông → Nàng Dae Jang Geum → Yêu tinh → Khi cuộc đời cho bạn quả quýt | Mốc năm đã có nguồn ở câu khác trong bộ |  |
+| 90 | Sắp xếp: nhạc quốc tế từ cũ tới mới | Imagine → Album Thriller → Shape of You → APT. | Mốc năm đã có nguồn ở câu khác trong bộ |  |
+| 91 | Sắp xếp: sách từ xưa tới nay | Đôn Ki-hô-tê → Frankenstein → Dế Mèn phiêu lưu ký → Rừng Na Uy | Mốc năm đã có nguồn ở câu khác trong bộ |  |
+| 92 | Sắp xếp: tranh từ xưa tới nay | Mona Lisa → Thiếu nữ đeo hoa tai ngọc trai → Đêm đầy sao → Guernica | [cnn.com](<https://www.cnn.com/style/article/most-famous-paintings>) |  |
+| 93 | Sắp xếp: phát minh từ cũ tới mới | Máy in của Gutenberg → Điện thoại của Bell → Máy bay của anh em Wright → Tivi điện tử | [teacher.depaul.edu](<https://teacher.depaul.edu/Content/Invention%20Timeline.pdf>) |  |
+| 94 | Sắp xếp: Olympic theo năm tổ chức | Athens lần đầu → Moskva → Sydney → Rio de Janeiro | Mốc năm đã có nguồn ở câu khác trong bộ |  |
+| 95 | Sắp xếp: số proton từ ít tới nhiều | Hydro → Heli → Carbon → Oxy | Kiến thức phổ thông |  |
+| 96 | Sắp xếp: Đường Tăng gặp ai trước | Tôn Ngộ Không → Bạch Long Mã → Trư Bát Giới → Sa Tăng | Kiến thức phổ thông |  |
+| 97 | Sắp xếp: quân hàm từ thấp tới cao | Binh nhất → Hạ sĩ → Thiếu úy → Đại tá | Kiến thức phổ thông |  |
 
 ## Showbiz Việt
 
