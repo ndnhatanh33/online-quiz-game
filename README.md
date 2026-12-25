@@ -37,6 +37,8 @@ Vào phòng rồi chủ phòng chọn **Thoát tàu**. Đúng 2 người, chơi 
 
 Nhập sai trừ 30 giây. Có 3 gợi ý, mỗi lần trừ 1 phút. Một người mất mạng thì đồng hồ tạm dừng. Luật và câu đố nằm ở `src/escape.ts`, hình ở `src/escape-art.ts`, giao diện ở `src/escape-ui.ts`.
 
+Mỗi máy tự chọn hình **2D** hoặc **3D** ở phòng chờ, hoặc trong Menu lúc đang chơi; hai người chọn khác nhau vẫn chơi chung được. Bản 3D (`src/escape-3d.ts`, dùng Three.js, giấy phép MIT) chỉ đổi cách nhìn và đi lại, câu đố giữ nguyên. Điện thoại: kéo bên trái để đi, bên phải để xoay. Máy tính: W A S D, kéo chuột, E. Máy không có WebGL tự chuyển về 2D.
+
 ## Đấu với máy
 
 Bấm **Đấu với máy** ở màn hình đầu. Không cần bạn chơi cùng và không cần mạng sau khi trang đã mở. Ở phòng chờ, bấm nút **Máy** để đổi mức:

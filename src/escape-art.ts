@@ -8,7 +8,7 @@ const box = (x: N, y: N, w: N, h: N, c: string, r = 8) => R(x + 3, y + 6, w, h, 
 const plate = (x: N, y: N, w: N, s: string, c = '#071a38') => R(x, y, w, 20, c, 5) + T(x + w / 2, y + 14.5, s, '#fff', 12), bolts = (x: N, y: N, w: N, h: N) => [[x + 7, y + 7], [x + w - 7, y + 7], [x + 7, y + h - 7], [x + w - 7, y + h - 7]].map(([a, b]) => C(a, b, 2.6, '#0006')).join('');
 const stars = (x: N, y: N, w: N, h: N, n = 16) => many(n, i => C(x + 6 + (i * 73 + 17) % (w - 12), y + 6 + (i * 47 + 29) % (h - 12), i % 4 ? 1.2 : 2.2, i % 5 ? '#fff' : GOLD));
 
-const TONE = [['#1a5fa0', '#154f88', '#0e3866', '#0a2a50', SKY], ['#2b3f63', '#24365a', '#1a2848', '#111d38', '#ff9d3c'], ['#6b4a7c', '#5d3f6e', '#452c55', '#33203f', GOLD], ['#23508a', '#1c4378', '#12305a', '#0b2144', SKY]];
+export const TONE = [['#1a5fa0', '#154f88', '#0e3866', '#0a2a50', SKY], ['#2b3f63', '#24365a', '#1a2848', '#111d38', '#ff9d3c'], ['#6b4a7c', '#5d3f6e', '#452c55', '#33203f', GOLD], ['#23508a', '#1c4378', '#12305a', '#0b2144', SKY]];
 /** Nền phòng: vách, gân, dải đèn trần, sàn. Vẽ dư lên xuống để lấp màn hình cao. */
 export function wall(st: N, k: N, off: boolean) {
   const [a, b, c, d, e] = TONE[st], lamp = off ? '#3b4a68' : e;

@@ -2,7 +2,7 @@
 import { mkdirSync } from 'node:fs'; import { createRequire } from 'node:module';
 import * as ship from './ship.mjs';
 const { chromium } = createRequire(import.meta.url)('playwright'), { BASE = 'https://ndnhatanh33.github.io/online-quiz-game/', SHOTS = 'dist-test/solo' } = process.env, only = process.argv.slice(2); mkdirSync(SHOTS, { recursive: true });
-const br = await chromium.launch({ args: ['--mute-audio'] }), errs = [], ok = (c, m) => { if (!c) throw new Error(m); }, sleep = ms => new Promise(r => setTimeout(r, ms)), text = (p, s) => p.locator(s).innerText();
+const br = await chromium.launch({ args: ['--mute-audio', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'] }), errs = [], ok = (c, m) => { if (!c) throw new Error(m); }, sleep = ms => new Promise(r => setTimeout(r, ms)), text = (p, s) => p.locator(s).innerText();
 async function page(name, url, { w = 390, h = 780, rtc = true } = {}) { const c = await br.newContext({ viewport: { width: w, height: h }, hasTouch: true, isMobile: true, reducedMotion: 'reduce' }); if (!rtc) await c.addInitScript(() => { delete window.RTCPeerConnection; }); const p = await c.newPage(); p.setDefaultTimeout(20000); p.on('pageerror', e => errs.push(name + ': ' + e.message)); await p.goto(url); await p.fill('#name', name); return p; }
 const shot = async (p, n) => { await p.waitForTimeout(350); await p.screenshot({ path: `${SHOTS}/${n}.png` }); }, money = p => p.locator('.tag b').allInnerTexts();
 async function timeout(tag, rtc) {
@@ -21,7 +21,7 @@ async function solo() {
 }
 async function escape(tag, rtc) {
   const a = await page('Anh', BASE, { rtc }); await a.click('#join'); await a.waitForSelector('.qr svg'); const link = a.url(); await a.click('#sx'); const b = await page('Hân', link, { w: 360, h: 640, rtc }); await b.click('#join'); const ps = [a, b]; for (const p of ps) await p.waitForFunction(() => document.querySelectorAll('#crew .m').length === 2, null, { timeout: 60000 }); await sleep(2500);
-  try { const s = await ship.start(ps); await ship.play(s, { shot: (p, n) => /^(1-trai|1-phai|2-toi|4-thoat)/.test(n) ? shot(p, tag + '-' + n) : null, wrong: true }); console.log(`     thoát tàu ${tag}: ${(await text(b, '#eover .tbl b >> nth=0'))}`); } catch (e) { for (const [i, p] of ps.entries()) await p.screenshot({ path: `${SHOTS}/loi-${tag}-${i}.png` }); throw new Error(e.message.split('\n')[0] + ' ' + e.stack.match(/ship\.mjs:\d+:\d+/g)); }
+  try { const s = await ship.start(ps, [rtc, false]); await ship.play(s, { shot: (p, n) => /^(1-trai|1-phai|2-toi|4-thoat)/.test(n) ? shot(p, tag + '-' + n) : null, wrong: true }); console.log(`     thoát tàu ${tag}: ${(await text(b, '#eover .tbl b >> nth=0'))}`); } catch (e) { for (const [i, p] of ps.entries()) await p.screenshot({ path: `${SHOTS}/loi-${tag}-${i}.png` }); throw new Error(e.message.split('\n')[0] + ' ' + e.stack.match(/ship\.mjs:\d+:\d+/g)); }
 }
 const T = { 'thoat-tau-webrtc': () => escape('webrtc', true), 'thoat-tau-mqtt': () => escape('mqtt', false), 'dau-may': solo, 'het-gio-webrtc': () => timeout('webrtc', true), 'het-gio-mqtt': () => timeout('mqtt', false) };
 const res = await Promise.all(Object.entries(T).filter(([k]) => !only.length || only.includes(k)).map(async ([k, f]) => { const t = Date.now(); try { await f(); return `ĐẠT  ${k} ${((Date.now() - t) / 1000).toFixed(1)}s`; } catch (e) { return `HỎNG ${k} | ${e.message.split('\n')[0]}`; } }));

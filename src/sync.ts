@@ -91,6 +91,8 @@ export class Game {
   /** Lái tàu một ô. Đụng thiên thạch thì về lại chỗ đầu và trừ giờ. */
   fly(dir: number): 'ok' | 'bad' | 'no' { const v = this.ev(); if (!v || !this.aboard || !can(v, 'nav', this.side())) return 'no'; const n = step(v.pos, dir); if (n < 0) return 'no'; const hit = v.w.rock.includes(n); this.me.e.pos = hit ? -1 : n; if (hit) this.me.e.bad++; if (n === v.w.goal) this.flag('nav'); else { this.touch(); this.tick(); } return hit ? 'bad' : 'ok'; }
   grip(h: string) { if (this.me.e.h === h) return; this.me.e.h = h; this.hold = 0; this.touch(); this.tick(); }
+  /** Chỗ đứng trong bản 3D. */
+  stand(xy: EPlay['xy']) { if (this.me.e.xy?.join() !== xy?.join()) { this.me.e.xy = xy; this.touch(); } }
   look(n: number) { if (this.me.e.v !== n) { this.me.e.v = n; this.touch(); } }
   /** Lấy gợi ý mới, trừ giờ. */
   tip() { const v = this.ev(), s = v && nextStep(v); if (!v || !s || v.lost || v.won || !this.aboard || v.tips.length >= TIPS) return false; this.me.e.tip.push(s.id); this.touch(); this.tick(); return true; }

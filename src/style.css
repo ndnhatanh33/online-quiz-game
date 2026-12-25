@@ -139,3 +139,11 @@ form{display:flex;gap:8px}form input{flex:1;border:2px solid #9bcdf2;background:
 @media(min-width:900px){.shot{flex:1 1 0;border-right:3px solid var(--night)}.erail{scroll-snap-type:none}}
 @media(max-height:720px){#room{gap:7px;padding-block:9px 11px}#room .games button,#room .nums button,#room .tools button{min-height:40px}#room .rail button{height:58px}#room .ic{width:42px;height:42px;min-height:42px}#room .go{min-height:48px}}
 @media(max-height:610px){#lobby{grid-template-rows:auto minmax(118px,1fr) auto}#room .crew p{font-size:13px;line-height:1.25}#room .rail2 .m span{width:34px;height:34px;padding:3px}#room .rail button{height:52px}}
+
+/* ---------- Thoát tàu bản 3D ---------- */
+#dim button{font-size:14px;min-height:40px}#e3{position:absolute;inset:0;overflow:hidden;background:#030b1d}#e3[hidden],#e3 [hidden],.erail[hidden]{display:none!important}#e3 canvas{width:100%;height:100%;display:block;touch-action:none;cursor:grab;outline:none;user-select:none;-webkit-user-select:none}#e3 canvas:active{cursor:grabbing}
+.stick{position:absolute;left:-52px;top:-52px;width:104px;height:104px;border-radius:50%;background:#ffffff24;border:2px solid #ffffff66;pointer-events:none}.stick i{position:absolute;left:28px;top:28px;width:44px;height:44px;border-radius:50%;background:#ffffffc0}
+.tag3{position:absolute;left:0;top:0;pointer-events:none;font-size:13px;font-weight:700;line-height:1.2;background:#04235ac0;border-radius:10px;padding:3px 9px;transform:translate(-50%,-100%);white-space:nowrap}
+.use{position:absolute;right:12px;bottom:46px;background:var(--gold);color:var(--night);font-weight:700;font-size:16px;border-radius:26px;min-height:54px;padding:6px 20px;box-shadow:0 4px 0 #c98700;max-width:62%;z-index:2}.use:active{transform:translateY(3px);box-shadow:0 1px 0 #c98700}
+.tip3{position:absolute;left:12px;right:12px;top:8px;margin:auto;width:fit-content;max-width:min(92%,460px);background:#04235ad0;border-radius:14px;padding:7px 14px;font-size:14px;line-height:1.35;text-align:center;pointer-events:none}
+.list3 button{position:absolute;left:8px;top:8px;width:1px;height:1px;min-height:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.list3 button:focus-visible{width:auto;height:44px;clip-path:none;background:var(--gold);color:var(--night);font-weight:700;border-radius:22px;padding:0 16px;z-index:3}
