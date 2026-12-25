@@ -3,10 +3,19 @@ on:
   workflow_dispatch:
   push:
     branches: ['claude/**']
-    paths: [.github/workflows/online.yml, 'tests/online*.mjs']
+    paths: [.github/workflows/online.yml, 'tests/online*.mjs', tests/brokers.mjs]
 permissions:
   contents: read
 jobs:
+  brokers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - run: node tests/brokers.mjs
   play:
     strategy:
       fail-fast: false
