@@ -4,6 +4,8 @@ Game đố vui chạy trên trình duyệt cho 2 đến 8 người, chơi trên 
 
 ## Cách chơi
 
+Trong game có mục **Luật chơi** ở màn hình đầu và trong menu.
+
 1. Mở trang, nhập tên và chọn con giáp.
 2. Bấm nút mã QR để mời: quét mã hoặc gửi link phòng.
 3. Chủ phòng để **Ngẫu nhiên** cho game tự phối các chủ đề, hoặc tự chọn chủ đề. Chọn số câu (10, 15 hoặc 20) rồi bấm **Cất cánh**. Khách vào sau khi trận bắt đầu thì chỉ xem.
