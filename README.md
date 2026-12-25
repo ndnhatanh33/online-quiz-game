@@ -7,7 +7,7 @@ Game đố vui chạy trên trình duyệt cho 2 đến 8 người, chơi trên 
 1. Mở trang, nhập tên và chọn con giáp.
 2. Bấm nút mã QR để mời: quét mã hoặc gửi link phòng.
 3. Chủ phòng để **Ngẫu nhiên** cho game tự phối các chủ đề, hoặc tự chọn chủ đề. Chọn số câu (10, 15 hoặc 20) rồi bấm **Cất cánh**. Khách vào sau khi trận bắt đầu thì chỉ xem.
-4. Chọn đáp án rồi **nhấn giữ** nút ở giữa để chốt. Không giới hạn thời gian. Đủ người chốt mới lật đáp án.
+4. Chọn đáp án rồi **nhấn giữ** nút ở giữa để chốt. Đủ người chốt mới lật đáp án. Mỗi câu tối đa **1 phút**, hết giờ mà chưa chốt thì 0 điểm câu đó.
 5. Tất cả bấm **Tiếp** để sang câu sau.
 
 | Trường hợp | Tiền |
@@ -17,6 +17,7 @@ Game đố vui chạy trên trình duyệt cho 2 đến 8 người, chơi trên 
 | Đúng câu do người khác đố | 200 triệu |
 | Hoà điểm cao nhất | Tối đa 3 câu phụ, vẫn hoà thì đồng hạng nhất |
 
+- **Nhắc**: chốt xong thì nhắc được người chưa chốt, tối đa 3 lần, cách nhau 10 giây. Bị nhắc lần 3 mà 10 giây sau vẫn chưa chốt thì mất điểm câu đó. Phòng 2 người: người nhắc trả lời đúng thì nhận thêm phần tiền của người kia.
 - **50:50** và **x2**: mỗi loại dùng 1 lần mỗi trận, bấm trước khi chốt.
 - **Đố nhau**: mỗi người soạn tối đa 5 câu. Người soạn không trả lời câu của mình.
 - **Thử thách**: người thua quay ngẫu nhiên, được đổi 1 lần.

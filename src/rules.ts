@@ -8,15 +8,17 @@ export interface Q { id: string; t: string; l: Level; q: string; a: string; w: [
 export interface Item extends Q { by?: string }
 export interface Seat { u: string; n: string; z: number }
 export interface Match { id: string; /** giờ bắt đầu, trận mới hơn thắng */ at: number; ps: Seat[]; /** số câu chính, phần sau là câu phụ */ base: number; items: Item[]; dares: string[] }
-/** Phần chơi của một người trong một trận. a: câu -> vị trí đã chọn; r: đã sẵn sàng qua bao nhiêu câu; sk: [câu, người, 0 khi trả lời | 1 khi chờ sẵn sàng] */
-export interface Play { a: Record<number, number>; r: number; sk: [number, string, 0 | 1][]; /** câu dùng 50:50 */ f: number; /** câu dùng nhân đôi */ d: number; /** số lần đã quay thử thách */ sp: number }
-export const newPlay = (): Play => ({ a: {}, r: 0, sk: [], f: -1, d: -1, sp: 0 });
+/** Phần chơi của một người trong một trận. a: câu -> vị trí đã chọn; r: đã sẵn sàng qua bao nhiêu câu; sk: [câu, người, 0 hết giờ hoặc bị bỏ qua | 1 bỏ qua lúc chờ sẵn sàng | 2 bị nhắc đủ lần mà không chốt]; n: [câu, số lần đã nhắc] */
+export interface Play { a: Record<number, number>; r: number; sk: [number, string, 0 | 1 | 2][]; n: [number, number]; /** câu dùng 50:50 */ f: number; /** câu dùng nhân đôi */ d: number; /** số lần đã quay thử thách */ sp: number }
+export const newPlay = (): Play => ({ a: {}, r: 0, sk: [], n: [-1, 0], f: -1, d: -1, sp: 0 });
 
 export const MONEY: Record<Level, number> = { 1: 100, 2: 200, 3: 300 };
 export const OWN = 200, STREAK_FROM = 3, STREAK = 50, TIES = 3, MAX = 8, COUNTS = [10, 15, 20], OWN_MAX = 5;
 export const TOPICS = ['Xã hội', 'Lịch sử', 'Giải trí', 'Hội hoạ', 'Kinh tế', 'Thể thao', 'Thời gian', 'Phim ảnh', 'Ca nhạc', 'Sách & tạp chí',
   // Phòng chơi lưu chủ đề theo số thứ tự: chỉ thêm vào cuối
   'Showbiz Việt', 'Meme & Gen Z', 'K-pop & phim Hàn', 'Game & anime', 'Ẩm thực', 'Du lịch', 'Công nghệ & AI', 'Đố mẹo & ca dao'];
+/** Mỗi câu tối đa LIMIT ms; nhắc tối đa NUDGES lần, cách nhau GAP; sau lần cuối còn LAST ms để chốt. */
+export const LIMIT = 60000, NUDGES = 3, GAP = 10000, LAST = 10000;
 export const LEVELS = ['', 'Dễ', 'Vừa', 'Khó'];
 
 /** Số giả ngẫu nhiên 0..1 từ một chuỗi, giống nhau trên mọi máy. */
@@ -30,7 +32,7 @@ export const right = (m: Match, i: number) => order(m, i).indexOf(0);
 export function halved(m: Match, i: number, u: string) { const keep = 1 + Math.floor(hash(m.id + '/50/' + i + '/' + u) * 3); return order(m, i).map((k, p) => k && k !== keep ? p : -1).filter(p => p >= 0); }
 
 export interface Row extends Seat { score: number; streak: number; best: number; right: number; rank: number; /** đúng theo chủ đề */ by: Record<string, number> }
-export interface Turn { /** vị trí đã chọn, -1 nếu không trả lời */ pick: number; ok: boolean; got: number; dbl: boolean }
+export interface Turn { /** vị trí đã chọn, -1 nếu không trả lời */ pick: number; ok: boolean; got: number; dbl: boolean; /** bị nhắc đủ lần mà không chốt */ late: boolean; /** phần tiền nhận từ người bị nhắc, đã nằm trong got */ gift: number }
 export interface View { i: number; stage: 'ask' | 'show' | 'end'; tie: boolean; rows: Row[]; /** ai phải trả lời câu này */ need: string[]; /** đang chờ ai */ wait: string[]; /** kết quả từng câu đã lật */ turns: Record<string, Turn>[] }
 
 export function view(m: Match, plays: ReadonlyMap<string, Play>): View {
@@ -40,15 +42,17 @@ export function view(m: Match, plays: ReadonlyMap<string, Play>): View {
   for (let i = 0; i < m.items.length; i++) {
     const it = m.items[i], tie = i >= m.base; let need = all.filter(u => u !== it.by), next = all;
     if (tie) { const top = Math.max(...rows.map(r => r.score)); need = next = rows.filter(r => r.score === top).map(r => r.u); if (need.length < 2) return done({ i, stage: 'end', tie, need: [], wait: [] }); }
-    const out = (u: string) => sk.has(i + '/' + u + '/0'), pick = (u: string) => plays.get(u)?.a[i];
+    const cut = (u: string) => sk.has(i + '/' + u + '/0'), late = (u: string) => !cut(u) && sk.has(i + '/' + u + '/2'), out = (u: string) => cut(u) || late(u), pick = (u: string) => plays.get(u)?.a[i];
     const wait = need.filter(u => !out(u) && pick(u) === undefined); if (wait.length) return done({ i, stage: 'ask', tie, need, wait });
     const ok = right(m, i), turn: Record<string, Turn> = {};
     for (const r of rows) {
       if (!need.includes(r.u)) continue; const p = out(r.u) ? -1 : pick(r.u)!, good = p === ok, dbl = !tie && plays.get(r.u)?.d === i; let got = 0;
-      if (good) { r.right++; r.by[it.t] = (r.by[it.t] ?? 0) + 1; if (!tie) r.best = Math.max(r.best, ++r.streak); got = worth(it) * (dbl ? 2 : 1) + (!tie && r.streak >= STREAK_FROM ? STREAK : 0); } else r.streak = 0;
-      r.score += got; turn[r.u] = { pick: p, ok: good, got, dbl };
+      // phòng 2 người: người kia bị nhắc đủ lần mà không chốt thì tiền câu đó về mình, miễn là mình đúng
+      const gift = good && rows.length === 2 && need.some(u => u !== r.u && late(u)) ? worth(it) : 0;
+      if (good) { r.right++; r.by[it.t] = (r.by[it.t] ?? 0) + 1; if (!tie) r.best = Math.max(r.best, ++r.streak); got = worth(it) * (dbl ? 2 : 1) + (!tie && r.streak >= STREAK_FROM ? STREAK : 0); } else r.streak = 0; got += gift;
+      r.score += got; turn[r.u] = { pick: p, ok: good, got, dbl, late: late(r.u), gift };
     }
-    turns.push(turn); const slow = next.filter(u => !out(u) && !sk.has(i + '/' + u + '/1') && (plays.get(u)?.r ?? 0) <= i); if (slow.length) return done({ i, stage: 'show', tie, need, wait: slow });
+    turns.push(turn); const slow = next.filter(u => !sk.has(i + '/' + u + '/1') && (plays.get(u)?.r ?? 0) <= i); if (slow.length) return done({ i, stage: 'show', tie, need, wait: slow });
   }
   return done({ i: m.items.length, stage: 'end', tie: false, need: [], wait: [] });
 }

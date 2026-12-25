@@ -18,7 +18,7 @@ test('người soạn không trả lời câu của mình, không đứt chuỗi
   const m = mk([q(1), q(2), { ...q(3), by: 'a' }, q(4)]), v = V(m, P(m, '++.+', { r: 4 }), P(m, '--+-', { r: 4 })); assert.deepEqual(v.turns[2].a, undefined); assert.equal(v.rows[0].score, 350); assert.equal(v.rows[1].score, 200);
 });
 test('bỏ qua người vắng thắng cả khi họ kịp chốt, và không phải chờ họ sẵn sàng', () => {
-  const m = mk([q(1), q(2)]); let v = V(m, P(m, '+', { r: 1, sk: [[0, 'b', 0]] }), P(m, '+')); assert.deepEqual([v.i, v.stage, v.rows[1].score], [1, 'ask', 0]);
+  const m = mk([q(1), q(2)]); let v = V(m, P(m, '+', { r: 1, sk: [[0, 'b', 0], [0, 'b', 1]] }), P(m, '+')); assert.deepEqual([v.i, v.stage, v.rows[1].score], [1, 'ask', 0]);
   v = V(m, P(m, '+', { r: 1, sk: [[0, 'b', 1]] }), P(m, '+')); assert.deepEqual([v.i, v.rows[1].score], [1, 100]);
 });
 test('hoà thì chơi câu phụ, phân thắng bại là dừng', () => {
@@ -40,4 +40,10 @@ test('dựng trận: đủ số câu, khó dần, ưu tiên câu mới, câu đ�
 test('ngẫu nhiên: trận 10 câu phối 10 chủ đề khác nhau, trận sau khác trận trước', () => {
   const pool = TOPICS.flatMap((t, k) => [...Array(45)].map((_, i) => q(k * 100 + i, (i % 3 + 1) as 1, t))), go = () => build({ id: 'x', at: 1, ps, count: 10, topics: [], pool, extra: [], only: false, own: {}, dares: [], seen: new Set() }), key = (m: Match) => m.items.map(i => i.id).join();
   const ms = [...Array(20)].map(go); for (const m of ms) assert.equal(new Set(m.items.slice(0, m.base).map(i => i.t)).size, 10); assert.equal(new Set(ms.map(key)).size, 20); assert.equal(new Set(ms.flatMap(m => m.items.map(i => i.t))).size, TOPICS.length);
+});
+test('bị nhắc đủ lần mà không chốt: tiền về người kia nếu người kia đúng', () => {
+  const m = mk([q(1), q(2)]), at = (s: string, sk: [number, string, 0 | 1 | 2][]) => V(m, P(m, s, { sk }), P(m, '')).turns[0];
+  assert.deepEqual([at('+', [[0, 'b', 2]]).a.got, at('+', [[0, 'b', 2]]).b.late], [200, true]); assert.equal(at('-', [[0, 'b', 2]]).a.got, 0); assert.equal(at('+', [[0, 'b', 0]]).a.got, 100); assert.equal(at('+', [[0, 'b', 2], [0, 'b', 0]]).a.got, 100, 'mất mạng thì không cộng thêm');
+  assert.equal(V(m, P(m, '+', { d: 0, sk: [[0, 'b', 2]] }), P(m, '')).turns[0].a.got, 300, 'x2 chỉ nhân phần của mình');
+  const p3 = [...ps, { u: 'c', n: 'C', z: 2 }], t = mk([q(1)], 1, p3), v = view(t, new Map([['a', P(t, '+', { sk: [[0, 'c', 2]] })], ['b', P(t, '+')], ['c', P(t, '')]])); assert.equal(v.turns[0].a.got, 100, 'từ 3 người không chuyển tiền');
 });

@@ -1,6 +1,6 @@
 // Gộp trạng thái của mọi người trong phòng. Mỗi máy chỉ sửa và phát trạng thái CỦA MÌNH; gói nào rơi thì gói sau bù.
 // Dữ liệu từ máy khác là dữ liệu không tin được: chỉ nhận đúng kiểu, cắt đúng độ dài.
-import { build, hash, newPlay, view, MAX, OWN_MAX, COUNTS, TOPICS, type Item, type Match, type Play, type Q, type Seat, type View } from './rules.ts';
+import { GAP, LAST, LIMIT, NUDGES, build, hash, newPlay, view, MAX, OWN_MAX, COUNTS, TOPICS, type Item, type Match, type Play, type Q, type Seat, type View } from './rules.ts';
 import type { RoomLike } from './p2p.ts';
 
 export interface Cfg { /** chỉ số chủ đề */ t: number[]; c: number }
@@ -8,7 +8,7 @@ export type Ev = [id: number, kind: 'e' | 'n', val: string];
 export interface State { u: string; n: string; z: number; /** bản số mấy, chỉ tăng */ t: number; /** giờ vào phòng */ jo: number; /** người tạo phòng */ h: boolean; /** trận đã đóng gần nhất */ x: number; cfg: Cfg; /** số câu import */ xn: number; own: Q[]; dr: string[]; /** trận đang biết */ mat: number; mid: string; p: Play; ch: [number, string][]; ev: Ev[] }
 export interface Line { u: string; n: string; id: number; s: string }
 export interface Store { get(k: string): unknown; set(k: string, v: unknown): void }
-export const ZOO = 12, AWAY = 30000, EMO = ['😂', '😱', '🔥', '👏', '😭', '❤️', '😎', '👋'];
+export const ZOO = 12, AWAY = 30000, /** máy khác chỉ tuyên hết giờ thay sau chừng này, để người đó tự tuyên trước */ GRACE = 4000, EMO = ['😂', '😱', '🔥', '👏', '😭', '❤️', '😎', '👋'];
 
 /* ---------- Kiểm tra dữ liệu ---------- */
 type Any = Record<string, any>; const obj = (v: unknown): Any | null => v && typeof v === 'object' && !Array.isArray(v) ? v as Any : null, arr = (v: unknown): any[] => Array.isArray(v) ? v : [];
@@ -26,7 +26,7 @@ export function okMatch(v: unknown): Match | null {
 }
 function okPlay(v: unknown): Play {
   const o = obj(v), p = newPlay(); if (!o) return p; for (const [k, x] of Object.entries(obj(o.a) ?? {}).slice(0, 40)) { const i = Number(k); if (Number.isInteger(i) && i >= 0 && i < 40 && Number.isInteger(x) && x >= 0 && x < 4) p.a[i] = x; }
-  p.r = int(o.r, 0, 40); p.sk = arr(o.sk).slice(0, 60).filter(s => Array.isArray(s) && Number.isInteger(s[0]) && idOf(s[1]) && (s[2] === 0 || s[2] === 1)).map(s => [s[0], s[1], s[2]]); p.f = int(o.f, -1, 40); p.d = int(o.d, -1, 40); p.sp = int(o.sp, 0, 2); return p;
+  p.r = int(o.r, 0, 40); p.sk = arr(o.sk).slice(0, 400).filter(s => Array.isArray(s) && Number.isInteger(s[0]) && idOf(s[1]) && (s[2] === 0 || s[2] === 1 || s[2] === 2)).map(s => [s[0], s[1], s[2]]); p.n = [int(arr(o.n)[0], -1, 40), int(arr(o.n)[1], 0, NUDGES)]; p.f = int(o.f, -1, 40); p.d = int(o.d, -1, 40); p.sp = int(o.sp, 0, 2); return p;
 }
 export const okCfg = (v: unknown): Cfg => { const o = obj(v); return { t: [...new Set(arr(o?.t).filter(i => Number.isInteger(i) && i >= 0 && i < TOPICS.length))], c: COUNTS.includes(o?.c) ? o!.c : COUNTS[0] }; };
 export function okState(v: unknown): State | null {
@@ -39,12 +39,12 @@ export function okState(v: unknown): State | null {
 export class Game {
   me: State; match: Match | null = null; log: Line[] = []; readonly others = new Map<string, { s: State; /** lần cuối thấy */ at: number; ev: number; /** đang có mặt */ on: boolean }>();
   onEvent = (_u: string, _e: Ev) => {}; onLine = (_l: Line) => {}; onNote = (_s: string) => {};
-  private room: RoomLike; private store: Store; private clock: () => number; private born: number; private sent = ''; private saved = ''; private v: View | null = null; private vk = '';
+  private room: RoomLike; private store: Store; private clock: () => number; private born: number; private sent = ''; private saved = ''; private clk = { k: '', at: 0, n: 0, last: 0, full: 0 }; private v: View | null = null; private vk = '';
   constructor(room: RoomLike, store: Store, who: { u: string; n: string; z: number; h: boolean; cfg: Cfg; own: Q[]; dr: string[] }, clock: () => number = Date.now) {
     this.room = room; this.store = store; this.clock = clock; this.born = clock(); const old = obj(store.get('game')), was = okState(old?.me);
     this.me = was?.u === who.u ? { ...was, n: who.n, z: who.z, h: was.h || who.h } : { u: who.u, n: who.n, z: who.z, t: 0, jo: this.born, h: who.h, x: 0, cfg: who.cfg, xn: 0, own: [], dr: [], mat: 0, mid: '', p: newPlay(), ch: [], ev: [] };
     this.me.own = who.own; this.me.dr = who.dr;
-    if (was?.u === who.u) { for (const x of arr(old!.others)) { const s = okState(x); if (s && s.u !== who.u) this.others.set(s.u, { s, at: this.born, ev: Math.max(0, ...s.ev.map(e => e[0])), on: false }); } this.match = okMatch(old!.match); this.log = arr(old!.log).map(l => ({ u: idOf(l?.u), n: text(l?.n, 14), id: num(l?.id), s: text(l?.s, 140) })).filter(l => l.u && l.s); if (this.match && this.match.at <= this.closed) this.match = null; }
+    if (was?.u === who.u) { for (const x of arr(old!.others)) { const s = okState(x); if (s && s.u !== who.u) this.others.set(s.u, { s, at: this.born, ev: Math.max(0, ...s.ev.map(e => e[0])), on: false }); } this.match = okMatch(old!.match); this.log = arr(old!.log).map(l => ({ u: idOf(l?.u), n: text(l?.n, 14), id: num(l?.id), s: text(l?.s, 140) })).filter(l => l.u && l.s); if (this.match && this.match.at <= this.closed) this.match = null; const c = obj(old!.clk); if (c) this.clk = { k: String(c.k), at: num(c.at), n: num(c.n), last: num(c.last), full: num(c.full) }; }
     this.touch();
   }
   get now() { return this.clock(); }
@@ -74,9 +74,26 @@ export class Game {
   close() { if (this.match) { this.me.x = this.match.at; this.match = null; this.touch(); this.tick(); } }
   answer(pick: number, dbl: boolean) { const v = this.view(), p = this.me.p; if (v?.stage !== 'ask' || !v.wait.includes(this.me.u) || pick < 0 || pick > 3) return false; p.a[v.i] = pick; if (dbl && p.d < 0 && !v.tie) p.d = v.i; this.touch(); this.tick(); return true; }
   half() { const v = this.view(); if (v?.stage !== 'ask' || v.tie || !v.wait.includes(this.me.u) || this.me.p.f >= 0) return; this.me.p.f = v.i; this.touch(); this.tick(); }
+  /* Đồng hồ: mỗi máy tự đếm từ lúc câu hiện ra trên máy mình, không so giờ giữa các máy. Ai chưa chốt thì chính máy người đó tự tuyên hết giờ. */
+  /** Câu này đã nhắc mấy lần. */
+  nudges() { const i = this.view()?.i; let n = 0; for (const p of this.plays().values()) if (p.n[0] === i) n += p.n[1]; return Math.min(NUDGES, n); }
+  private due() { return Math.min(this.clk.at + LIMIT, this.clk.full ? this.clk.full + LAST : Infinity); }
+  /** Còn bao nhiêu ms để chốt câu này. */
+  left() { return this.view()?.stage === 'ask' && this.clk.at ? Math.max(0, this.due() - this.now) : 0; }
+  /** Còn bao nhiêu ms mới được nhắc tiếp. */
+  cool() { return this.clk.last ? Math.max(0, this.clk.last + GAP - this.now) : 0; }
+  canNudge() { const v = this.view(); return !!v && this.playing && v.stage === 'ask' && !v.wait.includes(this.me.u) && v.wait.some(u => this.online(u)) && this.nudges() < NUDGES && !this.cool(); }
+  nudge() { const v = this.view(); if (!v || !this.canNudge()) return false; const p = this.me.p; p.n = [v.i, (p.n[0] === v.i ? p.n[1] : 0) + 1]; this.event('n', ''); return true; }
+  private time() {
+    const v = this.view(), c = this.clk, now = this.now; if (v?.stage !== 'ask') return; const k = this.match!.id + '/' + v.i; if (c.k !== k) Object.assign(c, { k, at: now, n: 0, last: 0, full: 0 });
+    const n = this.nudges(); if (n > c.n) { c.n = n; c.last = now; if (n >= NUDGES) c.full = now; } if (!this.playing) return;
+    const due = this.due(), nudged = !!c.full && due - c.full >= LAST - 1500; let hit = false;
+    for (const u of v.wait) { const me = u === this.me.u; if (now < due + (me ? 0 : GRACE)) continue; const late = nudged && (me || this.online(u)); if (!me && nudged && !late && now < c.at + LIMIT + GRACE) continue; this.me.p.sk.push([v.i, u, late ? 2 : 0]); if (!this.online(u)) this.me.p.sk.push([v.i, u, 1]); hit = true; }
+    if (hit) this.touch();
+  }
   ready() { const v = this.view(); if (v?.stage !== 'show') return; this.me.p.r = v.i + 1; this.touch(); this.tick(); }
   canSkip(u: string) { return this.playing && !!this.view()?.wait.includes(u) && this.away(u) > AWAY; }
-  skip(u: string) { const v = this.view(); if (!v || !this.canSkip(u)) return; this.me.p.sk.push([v.i, u, v.stage === 'ask' ? 0 : 1]); this.touch(); this.tick(); }
+  skip(u: string) { const v = this.view(); if (!v || !this.canSkip(u)) return; if (v.stage === 'ask') this.me.p.sk.push([v.i, u, 0]); this.me.p.sk.push([v.i, u, 1]); this.touch(); this.tick(); }
   spin() { if (this.view()?.stage === 'end' && this.me.p.sp < 2) { this.me.p.sp++; this.touch(); this.tick(); } }
   private nid(a: [number, ...unknown[]][]) { return Math.max(this.now, (a.at(-1)?.[0] ?? 0) + 1); }
   chat(s: string) { s = text(s, 140); if (!s) return; const id = this.nid(this.me.ch); this.me.ch = [...this.me.ch, [id, s] as [number, string]].slice(-12); this.line({ u: this.me.u, n: this.me.n, id, s }); this.touch(); this.tick(); }
@@ -95,10 +112,11 @@ export class Game {
     }
     for (const [u, o] of this.others) { const on = seen.has(u); if (on) o.at = now; if (on !== o.on) { o.on = on; this.vk = ''; this.onNote(on ? o.s.n + ' đã vào lại' : o.s.n + ' mất kết nối'); } }
     if (best) this.adopt(best); if (this.match && this.match.at <= this.closed) { this.match = null; this.vk = ''; }
+    this.time();
     // trùng con giáp: người vào sau đổi sang con còn trống
     if (!this.match) { const h = this.here(), i = h.indexOf(this.me); if (h.some((s, k) => k < i && s.z === this.me.z)) { for (let k = 1; k < ZOO; k++) { const z = (this.me.z + k) % ZOO; if (!h.some(s => s !== this.me && s.z === z)) { this.me.z = z; this.touch(); this.onNote('Con giáp đó có người chọn rồi, mình đổi giúp bạn'); break; } } } }
     const key = this.me.t + '/' + lack + '/' + (this.match?.id ?? ''); if (key !== this.sent) { this.sent = key; this.room.presence({ s: this.match ? { ...this.me, own: [], dr: [] } : { ...this.me }, m: lack ? this.match : null }); }
-    const sk = this.me.t + '/' + (this.match?.id ?? '') + '/' + this.log.length + '/' + (this.log.at(-1)?.id ?? 0) + [...this.others.values()].map(o => o.s.t).join(); if (sk !== this.saved) { this.saved = sk; this.store.set('game', { me: this.me, others: [...this.others.values()].map(o => o.s), match: this.match, log: this.log }); }
+    const sk = this.me.t + '/' + (this.match?.id ?? '') + '/' + this.log.length + '/' + (this.log.at(-1)?.id ?? 0) + '/' + this.clk.k + this.clk.n + [...this.others.values()].map(o => o.s.t).join(); if (sk !== this.saved) { this.saved = sk; this.store.set('game', { me: this.me, others: [...this.others.values()].map(o => o.s), match: this.match, log: this.log, clk: this.clk }); }
   }
   private lines(s: State) { for (const [id, t] of s.ch) if (!this.log.some(l => l.u === s.u && l.id === id)) this.line({ u: s.u, n: s.n, id, s: t }); }
 }
