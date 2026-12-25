@@ -1,0 +1,3 @@
+// Nét vẽ SVG cơ bản dùng chung cho mọi căn phòng.
+type N = number;
+export const R = (x: N, y: N, w: N, h: N, f: string, r = 0, a = '') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}" ${a}/>`, C = (x: N, y: N, r: N, f: string, a = '') => `<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" ${a}/>`, P = (d: string, f: string, a = '') => `<path d="${d}" fill="${f}" ${a}/>`, L = (d: string, c: string, w = 3, a = '') => `<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${a}/>`, T = (x: N, y: N, s: string | N, c = '#fff', z = 13, a = '') => `<text x="${x}" y="${y}" fill="${c}" font-size="${z}" font-weight="700" text-anchor="middle" ${a}>${s}</text>`;

@@ -1,7 +1,7 @@
 // Hình các căn phòng của Thoát tàu, vẽ bằng SVG. Mỗi góc nhìn rộng 360, cao 460; sàn bắt đầu ở y = 372.
-import { face } from './zoo.ts'; import { DIRS, FUSES, LOADS, SHAPES, type EView } from './escape.ts';
-type N = number; export const R = (x: N, y: N, w: N, h: N, f: string, r = 0, a = '') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}" ${a}/>`, C = (x: N, y: N, r: N, f: string, a = '') => `<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" ${a}/>`, P = (d: string, f: string, a = '') => `<path d="${d}" fill="${f}" ${a}/>`, L = (d: string, c: string, w = 3, a = '') => `<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${a}/>`, T = (x: N, y: N, s: string | N, c = '#fff', z = 13, a = '') => `<text x="${x}" y="${y}" fill="${c}" font-size="${z}" font-weight="700" text-anchor="middle" ${a}>${s}</text>`;
-export const F = (i: N, x: N, y: N, s: N) => face(i).replace('<svg', `<svg x="${x}" y="${y}" width="${s}" height="${s}"`);
+import { F } from './zoo.ts'; import { DIRS, FUSES, LOADS, SHAPES, type EView } from './escape.ts';
+import { C, L, P, R, T } from './draw.ts'; export { C, L, P, R, T }; type N = number;
+export { F };
 const many = (n: N, f: (i: N) => string) => [...Array(n)].map((_, i) => f(i)).join(''), INK = '#071a38', GOLD = '#ffcb3d', SKY = '#49c5f5', MINT = '#22c79a', CORAL = '#ff6a55';
 /** Khối hộp có viền sáng ở trên và bóng ở dưới. */
 const box = (x: N, y: N, w: N, h: N, c: string, r = 8) => R(x + 3, y + 6, w, h, '#0003', r) + R(x, y, w, h, c, r) + R(x, y, w, Math.min(h, 7), '#fff3', Math.min(r, 4)) + R(x, y + h - 6, w, 6, '#0003', Math.min(r, 3));
@@ -14,8 +14,10 @@ export function wall(st: N, k: N, off: boolean) {
   const [a, b, c, d, e] = TONE[st], lamp = off ? '#3b4a68' : e;
   return R(-900, -900, 2160, 1274, a) + many(4, i => R(-8 + i * 122, -900, 10, 1274, b)) + R(-900, 0, 2160, 24, c) + R(40, 8, 280, 9, lamp, 5) + (off ? '' : P('M40 17h280l50 160H-10z', e, 'opacity=".10"')) + R(-900, 250, 2160, 5, b) + R(-900, 356, 2160, 18, c) + R(-900, 372, 2160, 900, d) + many(7, i => L(`M${180 + (i - 3) * 46} 374L${180 + (i - 3) * 190} 700`, c, 3)) + L('M-900 412H1260', c, 3) + (st === 1 ? L(k % 2 ? 'M-20 44H380' : 'M-20 44H120V-20', '#8a5a34', 11) + L('M-20 62H380', '#4f6590', 7) : st === 3 ? '' : L('M-20 40H380', b, 8));
 }
-export interface Obj { o: string; x: N; y: N; w: N; h: N; n: string; art: string }
-export interface Shot { n: string; objs: Obj[]; deco: string }
+/** Khối thật của vật trong bản 3D: x, y, rộng, cao theo toạ độ tranh, độ dày, màu. */
+export type Solid = [x: N, y: N, w: N, h: N, d: N, c: string];
+export interface Obj { o: string; x: N; y: N; w: N; h: N; n: string; art: string; solid?: Solid[]; /** đồ đứng dưới dày bao nhiêu, để nhân vật đứng xa ra */ far?: N }
+export interface Shot { n: string; objs: Obj[]; deco: string; solids?: Solid[] }
 const O = (o: string, n: string, x: N, y: N, w: N, h: N, art: string): Obj => ({ o, n, x, y, w, h, art });
 const porthole = (x: N, y: N, r: N) => C(x, y, r + 8, '#8ea9cc') + C(x, y, r, '#04102a') + many(11, i => { const a = i * 2.4, q = r * (.25 + i % 5 * .14); return C(+(x + Math.cos(a) * q).toFixed(1), +(y + Math.sin(a) * q).toFixed(1), i % 3 ? 1.2 : 2.1, i % 4 ? '#fff' : GOLD); }) + C(x + r * .32, y + r * .36, r * .34, '#c65b3a') + L(`M${x - r * .16} ${y + r * .46}q${r * .5} ${-r * .3} ${r * .96} ${-r * .16}`, '#ffd7a8', 3);
 const door = (x: N, open: boolean, s: string) => R(x - 8, 92, 146, 282, '#0b1d3a', 14) + (open ? R(x, 100, 130, 272, '#04102a', 10) + stars(x, 100, 130, 200, 14) + R(x, 100, 16, 272, '#7f97b9') + R(x + 114, 100, 16, 272, '#7f97b9') : R(x, 100, 64, 272, '#7f97b9', 6) + R(x + 66, 100, 64, 272, '#8ea9cc', 6) + R(x, 190, 130, 14, GOLD) + many(7, i => P(`M${x + i * 20} 204l8-14h9l-8 14z`, INK)) + R(x + 48, 224, 34, 60, '#5b7499', 8)) + plate(x + 15, 66, 100, s);

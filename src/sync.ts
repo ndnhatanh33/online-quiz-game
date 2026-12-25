@@ -1,10 +1,10 @@
 // Gộp trạng thái của mọi người trong phòng. Mỗi máy chỉ sửa và phát trạng thái CỦA MÌNH; gói nào rơi thì gói sau bù.
 // Dữ liệu từ máy khác là dữ liệu không tin được: chỉ nhận đúng kiểu, cắt đúng độ dài.
 import { GAP, LAST, LIMIT, NUDGES, build, hash, newPlay, view, MAX, OWN_MAX, COUNTS, TOPICS, type Item, type Match, type Play, type Q, type Seat, type View } from './rules.ts';
-import { HOLD, TIPS, answerOf, bag, can, eview, lone, TWIN, newE, nextStep, okE, okRun, sideOf, step, type EPlay, type EView, type Run } from './escape.ts';
+import { roomOf } from './rooms/data.ts'; import { HOLD, TIPS, answerOf, bag, can, fresh, eview, lone, TWIN, newE, nextStep, okE, okRun, sideOf, step, type EPlay, type EView, type Run } from './escape.ts';
 import type { RoomLike } from './p2p.ts';
 
-export interface Cfg { /** chỉ số chủ đề */ t: number[]; c: number; /** 1 là chơi Thoát tàu */ g?: number; /** mức của Thoát tàu, 0 đến 2 */ d?: number }
+export interface Cfg { /** chỉ số chủ đề */ t: number[]; c: number; /** 1 là chơi escape room */ g?: number; /** mã phòng, không có là Thoát tàu */ r?: string; /** mức của escape room, 0 đến 2 */ d?: number }
 export type Ev = [id: number, kind: 'e' | 'n', val: string];
 export interface State { u: string; n: string; z: number; /** bản số mấy, chỉ tăng */ t: number; /** giờ vào phòng */ jo: number; /** người tạo phòng */ h: boolean; /** trận đã đóng gần nhất */ x: number; cfg: Cfg; /** số câu import */ xn: number; own: Q[]; dr: string[]; /** trận đang biết */ mat: number; mid: string; p: Play; /** phần của mình trong Thoát tàu */ e: EPlay; ch: [number, string][]; ev: Ev[]; /** đang bật mic */ vo?: boolean }
 export interface Line { u: string; n: string; id: number; s: string }
@@ -30,7 +30,7 @@ function okPlay(v: unknown): Play {
   const o = obj(v), p = newPlay(); if (!o) return p; for (const [k, x] of Object.entries(obj(o.a) ?? {}).slice(0, 40)) { const i = Number(k); if (Number.isInteger(i) && i >= 0 && i < 40 && Number.isInteger(x) && x >= 0 && x < 4) p.a[i] = x; }
   p.r = int(o.r, 0, 40); p.sk = arr(o.sk).slice(0, 400).filter(s => Array.isArray(s) && Number.isInteger(s[0]) && idOf(s[1]) && (s[2] === 0 || s[2] === 1 || s[2] === 2)).map(s => [s[0], s[1], s[2]]); p.n = [int(arr(o.n)[0], -1, 40), int(arr(o.n)[1], 0, NUDGES)]; p.f = int(o.f, -1, 40); p.d = int(o.d, -1, 40); p.sp = int(o.sp, 0, 2); for (const [k, x] of Object.entries(obj(o.ms) ?? {}).slice(0, 40)) { const i = Number(k); if (Number.isInteger(i) && i >= 0 && i < 40 && Number.isFinite(x)) p.ms[i] = int(x, 0, 10 * LIMIT); } return p;
 }
-export const okCfg = (v: unknown): Cfg => { const o = obj(v); return { t: [...new Set(arr(o?.t).filter(i => Number.isInteger(i) && i >= 0 && i < TOPICS.length))], c: COUNTS.includes(o?.c) ? o!.c : COUNTS[0], ...(o?.g === 1 ? { g: 1 } : {}), ...([0, 1, 2].includes(o?.d) ? { d: o!.d } : {}) }; };
+export const okCfg = (v: unknown): Cfg => { const o = obj(v); return { t: [...new Set(arr(o?.t).filter(i => Number.isInteger(i) && i >= 0 && i < TOPICS.length))], c: COUNTS.includes(o?.c) ? o!.c : COUNTS[0], ...(o?.g === 1 ? { g: 1 } : {}), ...([0, 1, 2].includes(o?.d) ? { d: o!.d } : {}), ...(typeof o?.r === 'string' && roomOf(o.r) ? { r: o.r } : {}) }; };
 export function okState(v: unknown): State | null {
   const o = obj(v), u = idOf(o?.u); if (!o || !u) return null;
   return { u, n: text(o.n, 14) || 'Người chơi', z: int(o.z, 0, ZOO - 1), t: num(o.t), jo: num(o.jo), h: o.h === true, x: num(o.x), cfg: okCfg(o.cfg), xn: int(o.xn, 0, 500), own: arr(o.own).slice(0, OWN_MAX).map(okQ).filter(q => !!q), dr: arr(o.dr).slice(0, 12).map(d => text(d, 90)).filter(Boolean), mat: num(o.mat), mid: idOf(o.mid), p: okPlay(o.p), e: okE(o.e), vo: o.vo === true,
@@ -78,7 +78,7 @@ export class Game {
   /* ----- Thoát tàu ----- */
   private hold = 0; private last = 0;
   /** one: chơi một mình, điều khiển cả hai nhân vật. */
-  embark(one = false) { const ps = one ? [this.me, { u: TWIN, n: 'Nhân vật 2', z: (this.me.z + 6) % ZOO }] : this.here(); if (!this.mine || ps.length !== 2 || this.match || this.run) return false; this.board({ id: 'e' + this.now.toString(36) + Math.random().toString(36).slice(2, 7), at: Math.max(this.now, this.closed + 1), seed: Math.floor(Math.random() * 4294967296), d: this.cfg().d ?? 1, ps: ps.map(({ u, n, z }) => ({ u, n, z })) }); this.tick(); return true; }
+  embark(one = false, old: string[][] = []) { const ps = one ? [this.me, { u: TWIN, n: 'Nhân vật 2', z: (this.me.z + 6) % ZOO }] : this.here(); if (!this.mine || ps.length !== 2 || this.match || this.run) return false; this.board({ id: 'e' + this.now.toString(36) + Math.random().toString(36).slice(2, 7), at: Math.max(this.now, this.closed + 1), seed: fresh(this.cfg().r ?? 'tau', old), d: this.cfg().d ?? 1, k: this.cfg().r ?? 'tau', ps: ps.map(({ u, n, z }) => ({ u, n, z })) }); this.tick(); return true; }
   private board(r: Run) { this.match = null; this.run = r; this.last = 0; if (this.me.mid !== r.id) { this.me.mid = r.id; this.me.e = newE(); } this.me.mat = r.at; this.touch(); }
   get aboard() { return !!this.run?.ps.some(p => p.u === this.me.u); }
   eplays() { const m = new Map<string, EPlay>(); if (this.run) for (const s of [this.me, ...[...this.others.values()].map(o => o.s)]) if (s.mid === this.run.id) m.set(s.u, s.e); return m; }
@@ -95,11 +95,11 @@ export class Game {
   mate() { const s = this.self()?.u ?? this.me.u; return this.run?.ps.find(p => p.u !== s) ?? null; }
   private flag(k: string) { this.me.e.f[k] = (this.me.e.f[k] ?? 0) + 1; this.touch(); this.tick(); }
   /** Làm một việc. 'ok' là xong, 'bad' là sai mã và bị trừ giờ, 'no' là chưa làm được. */
-  act(id: string, input?: string): 'ok' | 'bad' | 'no' { const v = this.ev(); if (!v || !this.aboard || id in HOLD || id === 'nav' || !can(v, id, this.side())) return 'no'; const want = answerOf(id, v.w); if (want !== undefined && input !== want) { this.me.e.bad++; this.touch(); this.tick(); return 'bad'; } this.flag(id); return 'ok'; }
+  act(id: string, input?: string): 'ok' | 'bad' | 'no' { const v = this.ev(); if (!v || !this.aboard || id in HOLD || id === v.nav?.id || !can(v, id, this.side())) return 'no'; const want = answerOf(id, v); if (want !== undefined && input !== want) { this.me.e.bad++; this.touch(); this.tick(); return 'bad'; } this.flag(id); return 'ok'; }
   /** Gửi đồ qua ống sang khoang bên kia. */
-  send(item: string) { const v = this.ev(); if (!v || v.lost || !this.aboard || v.st !== 0 || !bag(v, this.side()).some(i => i.id === item)) return false; this.flag('to-' + item); return true; }
+  send(item: string) { const v = this.ev(); if (!v || v.lost || !this.aboard || !v.d.stages[v.st]?.tube || !bag(v, this.side()).some(i => i.id === item)) return false; this.flag('to-' + item); return true; }
   /** Lái tàu một ô. Đụng thiên thạch thì về lại chỗ đầu và trừ giờ. */
-  fly(dir: number): 'ok' | 'bad' | 'no' { const v = this.ev(); if (!v || !this.aboard || !can(v, 'nav', this.side())) return 'no'; const n = step(v.pos, dir); if (n < 0) return 'no'; const hit = v.w.rock.includes(n); this.me.e.pos = hit ? -1 : n; if (hit) this.me.e.bad++; if (n === v.w.goal) this.flag('nav'); else { this.touch(); this.tick(); } return hit ? 'bad' : 'ok'; }
+  fly(dir: number): 'ok' | 'bad' | 'no' { const v = this.ev(); if (!v?.nav || !this.aboard || !can(v, v.nav.id, this.side())) return 'no'; const n = step(v.pos, dir), won = n === v.nav.goal; if (n < 0) return 'no'; const hit = v.nav.rock.includes(n); this.me.e.pos = hit || won ? -1 : n; if (hit) this.me.e.bad++; if (won) this.flag(v.nav.id); else { this.touch(); this.tick(); } return hit ? 'bad' : 'ok'; }
   grip(h: string) { if (this.me.e.h === h) return; this.me.e.h = h; this.hold = 0; this.touch(); this.tick(); }
   /** Chỗ đứng trong bản 3D. */
   stand(xy: EPlay['xy']) { if (this.me.e.xy?.join() !== xy?.join()) { this.me.e.xy = xy; this.touch(); } }

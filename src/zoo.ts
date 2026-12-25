@@ -16,3 +16,5 @@ export const Z: [name: string, color: string, art: string][] = [['Chuột','#b9c
 ['Heo','#8ddc4e',p('M14 16q18-2 24 16L20 46zM86 16q-18-2-24 16l18 14z','#f5819d')+e(50,56,42,37,'#ffafc0')+e(50,66,19,14,'#f5819d')+e(43,66,3.4,5,D)+e(57,66,3.4,5,D)+eyes(48,32,68)+ln('M42 85q8 5 16 0')]];
 export const face = (i: number) => `<svg viewBox="0 0 100 100" aria-hidden="true">${Z[i][2]}</svg>`;
 export const balloon = (i: number) => `<svg viewBox="0 0 100 158" aria-hidden="true"><path d="M50 2c30 0 47 21 47 44 0 25-22 38-29 52H32C25 84 3 71 3 46 3 23 20 2 50 2z" fill="${Z[i][1]}"/><path d="M50 2c14 0 20 21 20 44 0 25-7 38-10 52H40C37 84 30 71 30 46 30 23 36 2 50 2z" fill="#fff" opacity=".38"/><path d="M34 98l-2 34M66 98l2 34" stroke="#fff1cf" stroke-width="2.5"/><g transform="translate(25 91) scale(.5)">${Z[i][2]}</g><path d="M27 130h46l-5 22q-18 7-36 0z" fill="#b8742f"/><path d="M25 128h50v7H25z" fill="#8c5320"/></svg>`;
+/** Mặt con vật đặt trong một tranh SVG lớn hơn. */
+export const F = (i: number, x: number, y: number, s: number) => face(i).replace('<svg', `<svg x="${x}" y="${y}" width="${s}" height="${s}"`);

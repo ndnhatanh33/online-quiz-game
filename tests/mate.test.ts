@@ -1,12 +1,12 @@
 import test from 'node:test'; import assert from 'node:assert/strict';
-import { STEPS, START, SPLIT, answerOf, bag, can, okE, step, steps, type EView } from '../src/escape.ts'; import { BOT, Bot, pair } from '../src/bot.ts'; import { CLUES, PATIENCE, clueAt } from '../src/mate.ts'; import { Game } from '../src/sync.ts';
-function table(d = 1, seed = 7) {
-  let t = 1e12, x = seed; const rnd = () => (x = (x * 1103515245 + 12345) % 2147483648) / 2147483648, now = () => t, [p, q] = pair(''), disk: Record<string, string> = {}, mem = (k: string) => ({ get: () => JSON.parse(disk[k] ?? 'null'), set: (_k: string, v: unknown) => { disk[k] = JSON.stringify(v); } }), cfg = { t: [], c: 10, g: 1, d };
+import { STEPS, START, SPLIT, answerOf, bag, can, okE, step, steps, type EView } from '../src/escape.ts'; import { BOT, Bot, pair } from '../src/bot.ts'; import { PATIENCE, clueAt } from '../src/mate.ts'; import { CLUES } from '../src/clues.ts'; import { ROOMS } from '../src/rooms/data.ts'; import { Game } from '../src/sync.ts';
+function table(d = 1, seed = 7, r?: string) {
+  let t = 1e12, x = seed; const rnd = () => (x = (x * 1103515245 + 12345) % 2147483648) / 2147483648, now = () => t, [p, q] = pair(''), disk: Record<string, string> = {}, mem = (k: string) => ({ get: () => JSON.parse(disk[k] ?? 'null'), set: (_k: string, v: unknown) => { disk[k] = JSON.stringify(v); } }), cfg = { t: [], c: 10, g: 1, d, ...(r ? { r } : {}) };
   const mk = () => new Game(p, mem('me'), { u: 'a', n: 'Anh', z: 2, h: true, cfg, own: [], dr: [] }, now), bk = () => new Bot(q, mem('bot'), 8, cfg, t, () => 1, now, rnd); const o = { me: mk(), bot: bk(), rnd, reload() { o.me = mk(); o.bot = bk(); }, run(ms: number) { for (let k = 0; k < ms; k += 100) { t += 100; o.bot.tick(); o.me.tick(); } } }; o.run(500); return o;
 }
-const route = (v: EView) => [0, 1, 2, 3].find(k => { const n = step(v.pos, k); return n >= 0 && !v.w.rock.includes(n) && steps(v.w.rock, n, v.w.goal) === steps(v.w.rock, v.pos, v.w.goal) - 1; })!;
+const route = (v: EView) => [0, 1, 2, 3].find(k => { const n = step(v.pos, k); return n >= 0 && !v.nav!.rock.includes(n) && steps(v.nav!.rock, n, v.nav!.goal) === steps(v.nav!.rock, v.pos, v.nav!.goal) - 1; })!;
 /** Làm một việc mà người chơi ở phía này làm được. */
-function mine(g: Game) { const v = g.ev()!, side = g.side(); if (v.st === 0) for (const i of bag(v, side)) if (STEPS.find(s => s.item === i.id)!.side !== side) return g.send(i.id); for (const s of STEPS) if (can(v, s.id, side)) { if (s.id === 'nav') return g.fly(route(v)) === 'ok'; if (s.id === 'pow' || s.id === 'go') continue; return g.act(s.id, answerOf(s.id, v.w)) === 'ok'; } return false; }
+function mine(g: Game) { const v = g.ev()!, side = g.side(); if (v.d.stages[v.st].tube) for (const i of bag(v, side)) if (v.d.steps.find(s => s.item === i.id)!.side === 1 - side) return g.send(i.id); for (const s of v.d.steps) if (can(v, s.id, side)) { if (s.id === v.nav?.id) return g.fly(route(v)) === 'ok'; if (s.id === 'pow' || s.id === 'go') continue; return g.act(s.id, answerOf(s.id, v)) === 'ok'; } return false; }
 test('cùng máy: người chỉ làm bên mình và kể manh mối thì luôn thoát, máy không nhập sai lần nào', () => {
   const sides = new Set<number>(); for (let k = 0; k < 40; k++) { const t = table(k % 3, k * 97 + 1); assert.ok(t.me.embark()); t.run(300); sides.add(t.me.side()); let n = 0;
     while (!t.me.ev()!.won) { assert.ok(n++ < 500, `kẹt chuyến ${k} màn ${t.me.ev()!.st} ${JSON.stringify(t.me.ev()!.f)}`); assert.ok(!t.me.ev()!.lost, 'hết giờ'); const g = t.me, v = g.ev()!, side = g.side();
@@ -14,6 +14,13 @@ test('cùng máy: người chỉ làm bên mình và kể manh mối thì luôn 
     assert.equal(t.me.ev()!.bad, 0); assert.ok(t.me.log.some(l => l.u === BOT)); assert.ok(t.me.log.every(l => l.s.length < 140)); }
   assert.equal(sides.size, 2);
 });
+for (const room of ROOMS) test(`${room.n} cùng máy: kể manh mối thì thoát, máy không nhập sai`, () => {
+  for (let k = 0; k < 14; k++) { const t = table(k % 3, k * 97 + 1, room.k); assert.ok(t.me.embark()); t.run(300); assert.equal(t.me.run!.k, room.k); let n = 0;
+    while (!t.me.ev()!.won) { const v = t.me.ev()!, g = t.me, side = g.side(); assert.ok(n++ < 700, `kẹt seed ${g.run!.seed} màn ${v.st} ${JSON.stringify(v.f)}`); assert.ok(!v.lost, 'hết giờ');
+      if (can(v, 'pow', side)) g.grip('pow' + k % 2); else if (can(v, 'go', side)) g.grip('go'); else if (!mine(g)) { const c = v.d.clues.find(c => clueAt(c.o, v, side) && !g.log.some(l => l.u === 'a' && l.id >= g.run!.at && l.s === c.say(v.w))); if (c) g.chat(c.say(v.w)); else if (v.nav && v.nav.side !== side && can(v, v.nav.id, v.nav.side) && n % 2) t.bot.mate.order(route(v)); } t.run(1500); }
+    assert.equal(t.me.ev()!.bad, 0); assert.ok(t.me.log.every(l => l.s.length <= 140 && !/undefined|</.test(l.s))); } });
+for (const room of ROOMS) test(`${room.n} một mình: đổi qua lại giữa hai nhân vật thì thoát được`, () => {
+  for (let k = 0; k < 14; k++) { const t = table(1, k + 1, room.k); assert.ok(t.me.embark(true)); t.run(300); let n = 0; while (!t.me.ev()!.won) { const g = t.me, v = g.ev()!; assert.ok(n++ < 400, `kẹt màn ${v.st}`); if (can(v, 'pow', 0)) { for (const h of ['pow0', 'pow1']) { g.grip(h); t.run(2000); } } else if (can(v, 'go', 0)) { g.grip('go'); t.run(3500); } else if (!mine(g)) { assert.ok(v.split); g.swap(); } t.run(200); } assert.equal(t.me.ev()!.bad, 0); } });
 test('màn chia khoang: không kể gì thì máy không tự mở khoá', () => { for (let k = 0; k < 20; k++) { const t = table(2, k * 31 + 5); t.me.embark(); t.run(5 * 60000); const v = t.me.ev()!; assert.deepEqual(v.f, {}); assert.equal(v.bad, 0); } });
 test('màn chung phòng: máy đợi rồi mới giúp, nhắn khoan thì chờ, nhắn giúp thì làm liền', () => {
   const to2 = (d: number) => { const t = table(d, 3); t.me.embark(); t.run(300); const f = t.me.me.e.f; for (const s of STEPS) if (s.st === 0) f[s.id] = 1; t.me.touch(); t.run(300); assert.equal(t.me.ev()!.st, 1); return t; }, n = (t: ReturnType<typeof table>) => Object.keys(t.bot.g.me.e.f).length;
