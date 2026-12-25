@@ -115,7 +115,7 @@ export class Game {
   /** Cả hai có đang cùng giữ cần không. */
   both() { const v = this.ev(), m = this.mate(); if (!v || !m || !this.online(m.u)) return ''; const a = this.me.e.h; if (this.alone) return a === 'go' ? can(v, 'go', 0) ? 'go' : '' : a && a !== this.me.e.kp && can(v, 'pow', 0) ? 'pow' : ''; const b = this.eplays().get(m.u)?.h ?? ''; if (a === 'go' && b === 'go' && can(v, 'go', 0)) return 'go'; return a && b && a !== b && a !== 'go' && b !== 'go' && can(v, 'pow', 0) ? 'pow' : ''; }
   private voyage() {
-    const v = this.ev(), now = this.now, m = this.mate(); if (!v || !m || !this.aboard || v.won || v.lost) { this.last = 0; return; }
+    const v = this.ev(), now = this.now, m = this.mate(); if (!v || !m || !this.aboard || v.won || v.lost) { /* báo số mili giây chót, để hai máy hiện cùng một kết quả */ if (this.last && this.aboard) this.touch(); this.last = 0; return; }
     // đồng hồ chỉ chạy khi cả hai cùng có mặt; máy nào đếm nhiều hơn thì theo máy đó
     if (this.online(m.u)) { if (this.last) { const e = this.me.e, was = Math.floor(e.ms / 1000); e.ms = Math.max(e.ms, this.eplays().get(m.u)?.ms ?? 0) + Math.min(3000, Math.max(0, now - this.last)); if (Math.floor(e.ms / 1000) !== was) this.touch(); } this.last = now; } else this.last = 0;
     const b = this.both(); if (!b) this.hold = 0; else if (!this.hold) this.hold = now; else if (now - this.hold >= HOLD[b]) { const e = this.me.e; this.hold = 0; if (this.alone && b === 'pow' && !e.kp) e.kp = e.h; else e.f[b] = 1; e.h = ''; this.touch(); }
