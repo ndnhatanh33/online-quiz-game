@@ -2,7 +2,9 @@
 // 1. Các máy tìm nhau qua vài máy chủ MQTT công cộng miễn phí. Mọi gói tin đều mã hóa bằng khóa sinh từ mã phòng trong link.
 // 2. Tìm thấy rồi thì nối thẳng với nhau bằng WebRTC. Mạng nào không cho nối thẳng (hay gặp ở 4G) thì trạng thái đi tiếp qua MQTT.
 export interface PeerLike { peer: string; presence: Readonly<Record<string, unknown>> }
-export interface RoomLike { presence(p: Record<string, unknown>): void; peers(): readonly PeerLike[]; connected(): boolean; via(): string }
+/** Tiếng nói, chỉ có khi hai máy nối thẳng. */
+export interface Voice { /** gắn mic của mình, null là tắt */ send(t: MediaStreamTrack | null): void; /** tiếng của một máy, null nếu chưa nối thẳng */ track(peer: string): MediaStreamTrack | null; /** độ lớn 0 đến 1 */ level(peer: string): number }
+export interface RoomLike { voice?: Voice; presence(p: Record<string, unknown>): void; peers(): readonly PeerLike[]; connected(): boolean; via(): string }
 
 const BROKERS: string[] = (import.meta.env?.VITE_BROKERS as string | undefined)?.split(',') ?? ['wss://broker.emqx.io:8084/mqtt', 'wss://broker.hivemq.com:8884/mqtt', 'wss://broker-cn.emqx.io:8084/mqtt'];
 const ICE = [{ urls: ['stun:stun.l.google.com:19302', 'stun:stun.cloudflare.com:3478'] }];
@@ -41,7 +43,7 @@ export async function secret(code: string) { return { topic: [...(await sha('ttp
 
 /* ---------- Phòng ---------- */
 interface Msg { f: string; n: number; p?: Record<string, unknown>; to?: string; sdp?: RTCSessionDescriptionInit; sid?: string; bye?: 1 }
-interface Other { peer: PeerLike; n: number; at: number; via: number; pc: RTCPeerConnection | null; dc: RTCDataChannel | null; sid: string; dcAt: number; try: number; fails: number; sig: string }
+interface Other { peer: PeerLike; n: number; at: number; via: number; pc: RTCPeerConnection | null; dc: RTCDataChannel | null; /** kênh tiếng */ au: RTCRtpTransceiver | null; sid: string; dcAt: number; try: number; fails: number; sig: string }
 const GONE = 12000;
 export async function p2pRoom(s: { topic: string; key: Uint8Array }): Promise<RoomLike> {
   const id = [...crypto.getRandomValues(new Uint8Array(8))].map(v => v.toString(16).padStart(2, '0')).join(''), key = await crypto.subtle.importKey('raw', s.key as BufferSource, 'AES-GCM', false, ['encrypt', 'decrypt']), all = new Map<string, Other>(), dead = new Set<string>(); let mine: Record<string, unknown> = {}, n = 0, dirty = false, lastAll = 0;
@@ -50,21 +52,23 @@ export async function p2pRoom(s: { topic: string; key: Uint8Array }): Promise<Ro
   const live = (o: Other) => o.dc?.readyState === 'open';
   const got = (m: Msg, via: number) => {
     if (typeof m?.f !== 'string' || m.f === id || typeof m.n !== 'number' || dead.has(m.f)) return; let o = all.get(m.f); if (m.bye) { if (o) { shut(o); all.delete(m.f); } dead.add(m.f); return; }
-    if (!o) { if (all.size > 16) return; o = { peer: { peer: m.f, presence: {} }, n: 0, at: 0, via: 0, pc: null, dc: null, sid: '', dcAt: 0, try: 0, fails: 0, sig: '' }; all.set(m.f, o); dirty = true; lastAll = 0; }
+    if (!o) { if (all.size > 16) return; o = { peer: { peer: m.f, presence: {} }, n: 0, at: 0, via: 0, pc: null, dc: null, au: null, sid: '', dcAt: 0, try: 0, fails: 0, sig: '' }; all.set(m.f, o); dirty = true; lastAll = 0; }
     o.at = Date.now(); if (via < 0) o.dcAt = o.at; if (m.p && typeof m.p === 'object' && m.n > o.n) { o.n = m.n; if (via >= 0) o.via = via; o.peer = { peer: m.f, presence: m.p }; } if (m.to === id && m.sdp && m.sid) void signal(o, m);
   };
   const bs = BROKERS.map((u, i) => new Broker(u, 'ttp/' + s.topic, async p => { const m = await open(p); if (m) got(m, i); }, () => { dirty = true; lastAll = 0; }));
   const cast = async (m: Msg, only = -1) => { const p = await seal(m); if (only >= 0 && bs[only].ok) bs[only].send(p); else for (const b of bs) b.send(p); };
 
   /* WebRTC: máy có id nhỏ hơn mời, máy kia trả lời; gom sẵn địa chỉ rồi mới gửi nên chỉ cần 2 tin */
-  const shut = (o: Other) => { const { pc, dc } = o; o.pc = o.dc = null; try { dc?.close(); pc?.close(); } catch { /* đã đóng */ } };
-  const make = (o: Other) => { shut(o); const pc = o.pc = new RTCPeerConnection({ iceServers: ICE }); pc.onconnectionstatechange = () => { if (o.pc === pc && /failed|closed/.test(pc.connectionState)) shut(o); }; return pc; };
+  const shut = (o: Other) => { const { pc, dc } = o; o.pc = o.dc = o.au = null; try { dc?.close(); pc?.close(); } catch { /* đã đóng */ } };
+  const make = (o: Other) => { shut(o); const pc = o.pc = new RTCPeerConnection({ iceServers: ICE, bundlePolicy: 'max-bundle' }); pc.onconnectionstatechange = () => { if (o.pc === pc && /failed|closed/.test(pc.connectionState)) shut(o); }; return pc; };
   const chan = (o: Other, dc: RTCDataChannel) => { const on = () => { o.dc = dc; o.dcAt = Date.now(); o.fails = 0; direct(); }; if (dc.readyState === 'open') on(); else dc.onopen = on; dc.onclose = () => { if (o.dc === dc) shut(o); }; dc.onmessage = e => { if (typeof e.data === 'string' && e.data.length < BIG) try { const m = JSON.parse(e.data); got({ f: o.peer.peer, n: m.n, p: m.p }, -1); } catch { /* rác */ } }; };
   const ready = (pc: RTCPeerConnection) => new Promise<void>(r => { if (pc.iceGatheringState === 'complete') return r(); pc.onicegatheringstatechange = () => { if (pc.iceGatheringState === 'complete') r(); }; setTimeout(r, 1800); });
-  const invite = async (o: Other) => { o.try = Date.now(); o.fails++; try { const pc = make(o), sid = o.sid = Math.random().toString(36).slice(2); chan(o, pc.createDataChannel('s')); await pc.setLocalDescription(await pc.createOffer()); await ready(pc); if (o.pc === pc) await cast({ f: id, n: ++n, to: o.peer.peer, sid, sdp: { type: 'offer', sdp: pc.localDescription!.sdp } }); } catch (e) { console.warn('WebRTC', e); shut(o); } };
+  // kênh tiếng mở sẵn từ đầu, bật mic chỉ là gắn tiếng vào nên không phải nối lại
+  let mic: MediaStreamTrack | null = null; const plug = (o: Other) => { const s = o.au?.sender; if (s && s.track !== mic) s.replaceTrack(mic).catch(e => console.warn('mic', e)); };
+  const invite = async (o: Other) => { o.try = Date.now(); o.fails++; try { const pc = make(o), sid = o.sid = Math.random().toString(36).slice(2); chan(o, pc.createDataChannel('s')); o.au = pc.addTransceiver('audio', { direction: 'sendrecv' }); plug(o); await pc.setLocalDescription(await pc.createOffer()); await ready(pc); if (o.pc === pc) await cast({ f: id, n: ++n, to: o.peer.peer, sid, sdp: { type: 'offer', sdp: pc.localDescription!.sdp } }); } catch (e) { console.warn('WebRTC', e); shut(o); } };
   const RTC = typeof RTCPeerConnection !== 'undefined';
   const signal = async (o: Other, m: Msg) => { const tag = m.sid + m.sdp!.type; if (!RTC || o.sig === tag) return; o.sig = tag; try {   // cùng một tin đến qua nhiều máy chủ: chỉ xử lý bản đầu
-    if (m.sdp!.type === 'offer') { if (id < o.peer.peer || o.sid === m.sid) return; o.sid = m.sid!; const pc = make(o); pc.ondatachannel = e => chan(o, e.channel); await pc.setRemoteDescription(m.sdp!); await pc.setLocalDescription(await pc.createAnswer()); await ready(pc); if (o.pc === pc) await cast({ f: id, n: ++n, to: o.peer.peer, sid: m.sid, sdp: { type: 'answer', sdp: pc.localDescription!.sdp } }); }
+    if (m.sdp!.type === 'offer') { if (id < o.peer.peer || o.sid === m.sid) return; o.sid = m.sid!; const pc = make(o); pc.ondatachannel = e => chan(o, e.channel); await pc.setRemoteDescription(m.sdp!); const au = pc.getTransceivers().find(t => t.receiver.track.kind === 'audio'); if (au && o.pc === pc) { au.direction = 'sendrecv'; o.au = au; plug(o); } await pc.setLocalDescription(await pc.createAnswer()); await ready(pc); if (o.pc === pc) await cast({ f: id, n: ++n, to: o.peer.peer, sid: m.sid, sdp: { type: 'answer', sdp: pc.localDescription!.sdp } }); }
     else if (o.pc?.signalingState === 'have-local-offer' && o.sid === m.sid) await o.pc.setRemoteDescription(m.sdp!);
   } catch (e) { console.warn('WebRTC', e); } };
 
@@ -77,6 +81,7 @@ export async function p2pRoom(s: { topic: string; key: Uint8Array }): Promise<Ro
   const kick = () => { if (document.visibilityState === 'visible') { for (const b of bs) b.kick(); lastAll = 0; } }; document.addEventListener('visibilitychange', kick); addEventListener('online', kick);
   addEventListener('pagehide', e => { if (!e.persisted) void cast({ f: id, n: ++n, bye: 1 }); });
   return {
+    voice: RTC ? { send: t => { mic = t; for (const o of all.values()) { plug(o); if (t && !live(o)) o.fails = 0; } }, track: k => { const o = all.get(k); return o && live(o) && o.au?.currentDirection === 'sendrecv' ? o.au.receiver.track : null; }, level: k => { try { return all.get(k)?.au?.receiver.getSynchronizationSources()[0]?.audioLevel ?? 0; } catch { return 0; } } } : undefined,
     connected: () => bs.some(b => b.ok) || [...all.values()].some(live), peers: () => [...all.values()].map(o => o.peer),
     via: () => [...all.values()].some(live) ? 'nối thẳng' : bs.some(b => b.ok) ? 'qua máy chủ trung gian' : 'chưa có kết nối',
     presence: p => { mine = p; dirty = true; direct(); },

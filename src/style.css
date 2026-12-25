@@ -150,3 +150,7 @@ form{display:flex;gap:8px}form input{flex:1;border:2px solid #9bcdf2;background:
 
 /* ---------- Thoát tàu: chơi một mình ---------- */
 #duo button{font-size:14px;min-height:40px}#eswap{position:absolute;left:12px;bottom:46px;z-index:2;display:flex;align-items:center;gap:8px;min-height:54px;max-width:46%;padding:5px 14px 5px 8px;border-radius:27px;background:#dff0ff;color:var(--night);font-weight:700;font-size:14px;line-height:1.2;text-align:left;box-shadow:0 4px 0 #7fa9d6}#eswap svg{width:36px;height:36px;flex:none}#eswap:active{transform:translateY(3px);box-shadow:0 1px 0 #7fa9d6}
+
+/* ---------- Mic ---------- */
+.vmic.bgm{right:auto;left:12px}.vmic.menu{right:auto;left:8px}.vmic.live{background:var(--mint)!important;color:var(--night)!important;opacity:1}.vmic.wait{background:var(--gold)!important;color:var(--night)!important}.vmic.talk{box-shadow:0 0 0 5px #49c5f5}.vmic[hidden]{display:none!important}
+.vmic.inbag{position:absolute;right:10px;bottom:calc(20px + env(safe-area-inset-bottom));z-index:3;background:#ffffff1f;color:#fff}.hasmic .ebag{padding-right:66px}

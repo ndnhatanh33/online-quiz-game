@@ -6,7 +6,7 @@ import type { RoomLike } from './p2p.ts';
 
 export interface Cfg { /** chỉ số chủ đề */ t: number[]; c: number; /** 1 là chơi Thoát tàu */ g?: number; /** mức của Thoát tàu, 0 đến 2 */ d?: number }
 export type Ev = [id: number, kind: 'e' | 'n', val: string];
-export interface State { u: string; n: string; z: number; /** bản số mấy, chỉ tăng */ t: number; /** giờ vào phòng */ jo: number; /** người tạo phòng */ h: boolean; /** trận đã đóng gần nhất */ x: number; cfg: Cfg; /** số câu import */ xn: number; own: Q[]; dr: string[]; /** trận đang biết */ mat: number; mid: string; p: Play; /** phần của mình trong Thoát tàu */ e: EPlay; ch: [number, string][]; ev: Ev[] }
+export interface State { u: string; n: string; z: number; /** bản số mấy, chỉ tăng */ t: number; /** giờ vào phòng */ jo: number; /** người tạo phòng */ h: boolean; /** trận đã đóng gần nhất */ x: number; cfg: Cfg; /** số câu import */ xn: number; own: Q[]; dr: string[]; /** trận đang biết */ mat: number; mid: string; p: Play; /** phần của mình trong Thoát tàu */ e: EPlay; ch: [number, string][]; ev: Ev[]; /** đang bật mic */ vo?: boolean }
 export interface Line { u: string; n: string; id: number; s: string }
 export interface Store { get(k: string): unknown; set(k: string, v: unknown): void }
 export const ZOO = 12, AWAY = 30000, /** máy khác chỉ tuyên hết giờ thay sau chừng này, để người đó tự tuyên trước */ GRACE = 4000, EMO = ['😂', '😱', '🔥', '👏', '😭', '❤️', '😎', '👋'];
@@ -33,7 +33,7 @@ function okPlay(v: unknown): Play {
 export const okCfg = (v: unknown): Cfg => { const o = obj(v); return { t: [...new Set(arr(o?.t).filter(i => Number.isInteger(i) && i >= 0 && i < TOPICS.length))], c: COUNTS.includes(o?.c) ? o!.c : COUNTS[0], ...(o?.g === 1 ? { g: 1 } : {}), ...([0, 1, 2].includes(o?.d) ? { d: o!.d } : {}) }; };
 export function okState(v: unknown): State | null {
   const o = obj(v), u = idOf(o?.u); if (!o || !u) return null;
-  return { u, n: text(o.n, 14) || 'Người chơi', z: int(o.z, 0, ZOO - 1), t: num(o.t), jo: num(o.jo), h: o.h === true, x: num(o.x), cfg: okCfg(o.cfg), xn: int(o.xn, 0, 500), own: arr(o.own).slice(0, OWN_MAX).map(okQ).filter(q => !!q), dr: arr(o.dr).slice(0, 12).map(d => text(d, 90)).filter(Boolean), mat: num(o.mat), mid: idOf(o.mid), p: okPlay(o.p), e: okE(o.e),
+  return { u, n: text(o.n, 14) || 'Người chơi', z: int(o.z, 0, ZOO - 1), t: num(o.t), jo: num(o.jo), h: o.h === true, x: num(o.x), cfg: okCfg(o.cfg), xn: int(o.xn, 0, 500), own: arr(o.own).slice(0, OWN_MAX).map(okQ).filter(q => !!q), dr: arr(o.dr).slice(0, 12).map(d => text(d, 90)).filter(Boolean), mat: num(o.mat), mid: idOf(o.mid), p: okPlay(o.p), e: okE(o.e), vo: o.vo === true,
     ch: arr(o.ch).slice(-12).filter(c => Array.isArray(c) && Number.isFinite(c[0])).map(c => [c[0], text(c[1], 140)] as [number, string]).filter(c => c[1]), ev: arr(o.ev).slice(-6).filter(e => Array.isArray(e) && Number.isFinite(e[0]) && (e[1] === 'n' || e[1] === 'e' && EMO.includes(e[2]))).map(e => [e[0], e[1], text(e[2], 24)] as Ev) };
 }
 
@@ -49,6 +49,8 @@ export class Game {
     if (was?.u === who.u) { for (const x of arr(old!.others)) { const s = okState(x); if (s && s.u !== who.u) this.others.set(s.u, { s, at: this.born, ev: Math.max(0, ...s.ev.map(e => e[0])), on: false }); } this.match = okMatch(old!.match); this.log = arr(old!.log).map(l => ({ u: idOf(l?.u), n: text(l?.n, 14), id: num(l?.id), s: text(l?.s, 140) })).filter(l => l.u && l.s); this.run = this.match ? null : okRun(old!.run, okSeat); if (this.match && this.match.at <= this.closed) this.match = null; if (this.run && this.run.at <= this.closed) this.run = null; const c = obj(old!.clk); if (c) this.clk = { k: String(c.k), at: num(c.at), n: num(c.n), last: num(c.last), full: num(c.full) }; }
     this.touch();
   }
+  /** Bật hoặc tắt mic: báo cho cả phòng biết để mở loa. */
+  speak(on: boolean) { if (!!this.me.vo !== on) { this.me.vo = on; this.touch(); } }
   get now() { return this.clock(); }
   get closed() { let x = this.me.x; for (const o of this.others.values()) x = Math.max(x, o.s.x); return x; }
   /** Mọi người đang có mặt, kể cả mình, theo thứ tự vào phòng. */
