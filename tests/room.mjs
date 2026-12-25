@@ -7,7 +7,7 @@ const wait = async (p, f, what, ms = 20000) => { for (const t = Date.now(); ;) {
 const objs = (s) => s.v.d.kit.shots(s.v.f, s.v.st, s.side, 0, [false, false]).flatMap(x => x.objs), view = (s, o) => s.v.d.kit.look(o, s.v.f, s.v.st, s.side, { mate: 'x', solo: s.alone, bot: false }), sheet = async (p, o) => { await touch(p, o); await p.waitForSelector('#sheet:not([hidden])'); };
 const intro = async p => { if (await p.locator('#iok').count()) await p.click('#iok'); };
 /** Nhập đáp án đúng vào ổ khoá đang mở. */
-async function enter(p, l, want) { const a = l.join === '' ? [...want] : want.split(',');
+export async function enter(p, l, want) { const a = l.join === '' ? [...want] : want.split(',');
   if (l.kind === 'seq') for (const v of a) await p.click(`.seq [data-v="${v}"]`); else if (l.kind === 'wire') for (let i = 0; i < WIRE; i++) { await p.click(`button[data-l="${i}"]`); await p.click(`button[data-r="${a[i]}"]`); } else if (l.kind === 'sw') { for (const [i, x] of a.entries()) if ((await p.locator(`.sws [data-w="${i}"]`).getAttribute('aria-checked') === 'true') !== (x === '1')) await p.click(`.sws [data-w="${i}"]`); } else for (const [i, x] of a.entries()) { const n = l.wheels[i].o.length, to = l.wheels[i].o.findIndex(o => o[0] === x), up = to <= n / 2; for (let k = 0; k < (up ? to : n - to); k++) await p.click(`.wheels [data-w="${i}"][data-d="${up ? 1 : -1}"]`); } }
 /** Làm một việc người này làm được. Trả về false nếu không có việc nào. */
 async function once(p, s, o) { const { v, side } = s, d = v.d;

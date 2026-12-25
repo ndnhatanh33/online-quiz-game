@@ -3,7 +3,7 @@
 Nhiều trò chơi chung qua một đường link, chạy trên trình duyệt điện thoại hoặc máy tính. Người chơi không cần tài khoản.
 
 - **Trở thành Tỷ phú**: đố vui cho 2 đến 8 người, có sẵn 1.000 câu hỏi thuộc 18 chủ đề.
-- **Escape room**: 2 người cùng phe giải đố để thoát. Hiện có phòng *Thoát tàu*.
+- **Escape room**: 2 người cùng phe giải đố để thoát. Có 6 phòng: *Thoát tàu*, *Vụ án biệt thự*, *Bệnh viện bỏ hoang* (có hù dọa), *Kim tự tháp*, *Lâu đài phù thủy*, *Đêm ở bảo tàng*.
 
 Chọn trò ở màn hình đầu. Đã vào phòng thì chủ phòng bấm **Đổi trò**.
 
@@ -31,9 +31,17 @@ Trong game có mục **Luật chơi** ở màn hình đầu và trong menu.
 - **Thử thách**: người thua quay ngẫu nhiên, được đổi 1 lần.
 - Ai mất kết nối quá 30 giây thì người còn lại có nút **Bỏ qua**. Mở lại link phòng trên cùng máy, cùng trình duyệt thì chơi tiếp với điểm cũ.
 
-## Thoát tàu (escape room 2 người)
+## Sáu phòng escape room
 
-Vào phòng rồi chủ phòng chọn **Thoát tàu**. Đúng 2 người, chơi cùng phe: lục phòng, nhặt đồ, giải 4 màn để thoát khỏi con tàu hỏng. Mật mã và chỗ giấu pin đổi mỗi chuyến, cách giải giữ nguyên.
+Bấm **Đổi trò** rồi chọn phòng. Mỗi phòng có 4 đến 5 màn, chơi 2 người, cùng Máy hoặc một mình, hình 2D hoặc 3D.
+
+- Năm phòng mới ghép từ 16 dạng câu đố trong `src/rooms/kit.ts`. Mỗi chuyến rút lại dạng đố, đáp án, đồ vật và chỗ để. Máy chủ phòng nhớ 4 chuyến gần nhất của từng phòng để chọn chuyến khác. Kho có hạn nên chơi nhiều vẫn gặp lại dạng quen.
+- Nội dung từng phòng ở `src/rooms/data.ts`, hình ở `src/rooms/art.ts`, cách ghép màn ở `src/rooms/build.ts`.
+- **Bệnh viện bỏ hoang** có hình và tiếng giật mình. Vào **Menu** để giảm hù dọa, chỉ ảnh hưởng máy của mình.
+
+## Thoát tàu
+
+Vào phòng rồi chủ phòng chọn **Thoát tàu**. Đúng 2 người, chơi cùng phe: lục phòng, nhặt đồ, giải 4 màn để thoát khỏi con tàu hỏng. Mỗi chuyến đổi mật mã, chỗ giấu pin, luật của từng ổ khoá (ví dụ bấm ngược, công tắc ngược với đèn) và dạng đố của hai lớp két sắt.
 
 | Mức | Thời gian |
 |---|---|

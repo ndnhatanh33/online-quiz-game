@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: ['claude/**']
-    paths: [.github/workflows/online.yml, 'tests/online*.mjs', tests/brokers.mjs, tests/ship.mjs, tests/talk.mjs]
+    paths: [.github/workflows/online.yml, 'tests/online*.mjs', tests/brokers.mjs, tests/ship.mjs, tests/room.mjs, tests/talk.mjs]
 permissions:
   contents: read
 jobs:
@@ -60,19 +60,27 @@ jobs:
           name: chat-${{ matrix.rtc }}
           path: dist-test/chat
   solo:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { g: cu, t: noi-chuyen cung-may-3d mot-minh-2d dau-may het-gio-webrtc het-gio-mqtt }
+          - { g: tau, t: thoat-tau-webrtc thoat-tau-mqtt }
+          - { g: phong-2d, t: phong-biet-thu phong-benh-vien phong-bao-tang phong-benh-vien-mqtt }
+          - { g: phong-3d, t: phong-kim-tu-thap phong-lau-dai }
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
         with:
           node-version: 22
       - run: npm i --no-save --ignore-scripts playwright && npx playwright install --with-deps --only-shell chromium
-      - run: node tests/online-solo.mjs
+      - run: node tests/online-solo.mjs ${{ matrix.t }}
       - if: always()
         uses: actions/upload-artifact@v7
         with:
-          name: solo
+          name: solo-${{ matrix.g }}
           path: dist-test/solo
   compare:
     needs: play

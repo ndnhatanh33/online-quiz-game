@@ -17,7 +17,7 @@ export class Mate {
   private g: Game; private rnd: () => number; private run = ''; private st = -1; private next = 0; private quiet = 0; private done = -1; private warned = ''; private soon = false; private way: number[] = []; private orders: number[] = []; private grab = 0; private flown = 0; private walk = { x: 0, z: 0, to: [0, 0] as [number, number], at: 0, last: 0, sent: 0 };
   constructor(g: Game, rnd: () => number) { this.g = g; this.rnd = rnd; }
   /** Người chơi bảo máy lái một ô. */
-  order(d: number) { if (this.orders.length < 12) this.orders.push(d); }
+  order(d: number) { if (this.orders.length < 40) this.orders.push(d); }
   private lines(mine: boolean) { const at = this.g.run!.at; return this.g.log.filter(l => l.id >= at && (l.u === this.g.me.u) === mine).map(l => l.s); }
   private say(s: string) { this.g.chat(s); }
   /** Nói một câu đúng một lần trong chuyến. */
