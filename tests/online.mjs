@@ -1,6 +1,6 @@
 // Chơi thử trên trang thật với máy chủ MQTT và WebRTC thật. Hai máy khác nhau cùng chạy file này, một máy ROLE=a, một máy ROLE=b, cùng RUN.
 import { createHash } from 'node:crypto'; import { mkdirSync, writeFileSync } from 'node:fs'; import { createRequire } from 'node:module';
-const { chromium } = createRequire(import.meta.url)('playwright'), { ROLE = 'a', RUN = 'thu', BASE = 'https://ndnhatanh33.github.io/online-quiz-game/', BROKERS = 'broker.emqx.io,broker.hivemq.com,test.mosquitto.org' } = process.env, hosts = BROKERS.split(','), wait = +(process.env.MEET ?? 240) * 1000;
+const { chromium } = createRequire(import.meta.url)('playwright'), { ROLE = 'a', RUN = 'thu', BASE = 'https://ndnhatanh33.github.io/online-quiz-game/', BROKERS = 'broker.emqx.io,broker.hivemq.com,broker-cn.emqx.io' } = process.env, hosts = BROKERS.split(','), wait = +(process.env.MEET ?? 240) * 1000;
 const cases = [{ k: 'binh-thuong' }, { k: 'chan-webrtc', rtc: false }, ...hosts.map(h => ({ k: 'chi-' + h, rtc: false, only: h })), { k: 'tai-lai', reload: true }, { k: 'rot-mang-8s', rtc: false, cut: true }];
 const br = await chromium.launch({ args: ['--mute-audio'] }), sleep = ms => new Promise(r => setTimeout(r, ms));
 async function run({ k, rtc = true, only, reload, cut }) {

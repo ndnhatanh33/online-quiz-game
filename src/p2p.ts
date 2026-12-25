@@ -4,7 +4,7 @@
 export interface PeerLike { peer: string; presence: Readonly<Record<string, unknown>> }
 export interface RoomLike { presence(p: Record<string, unknown>): void; peers(): readonly PeerLike[]; connected(): boolean; via(): string }
 
-const BROKERS: string[] = (import.meta.env?.VITE_BROKERS as string | undefined)?.split(',') ?? ['wss://broker.emqx.io:8084/mqtt', 'wss://broker.hivemq.com:8884/mqtt', 'wss://test.mosquitto.org:8081/mqtt'];
+const BROKERS: string[] = (import.meta.env?.VITE_BROKERS as string | undefined)?.split(',') ?? ['wss://broker.emqx.io:8084/mqtt', 'wss://broker.hivemq.com:8884/mqtt', 'wss://broker-cn.emqx.io:8084/mqtt'];
 const ICE = [{ urls: ['stun:stun.l.google.com:19302', 'stun:stun.cloudflare.com:3478'] }];
 /** gói dài hơn mức này thì bỏ */ const BIG = 90000;
 const te = new TextEncoder(), td = new TextDecoder(), join = (...a: Uint8Array[]) => { const o = new Uint8Array(a.reduce((n, b) => n + b.length, 0)); let i = 0; for (const b of a) { o.set(b, i); i += b.length; } return o; };

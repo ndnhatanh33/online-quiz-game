@@ -11,9 +11,9 @@
 1|Thủ đô của Nhật Bản là thành phố nào?|Tokyo|Osaka|Kyoto|Nagoya|Kyoto là kinh đô cũ, nơi Thiên hoàng ở cho tới thế kỷ 19.
 2|Hang Sơn Đoòng nằm trong vườn quốc gia nào?|Phong Nha - Kẻ Bàng|Cúc Phương|Bạch Mã|Cát Tiên|Sơn Đoòng được xem là hang động tự nhiên lớn nhất thế giới.
 2|Đỉnh núi nào cao nhất Việt Nam?|Fansipan|Bà Đen|Langbiang|Ngọc Linh|Fansipan thuộc dãy Hoàng Liên Sơn, còn được gọi là nóc nhà Đông Dương.
-2|Đảo nào lớn nhất Việt Nam?|Phú Quốc|Cát Bà|Côn Sơn|Lý Sơn|Phú Quốc nằm trong vịnh Thái Lan, nổi tiếng với nước mắm và hồ tiêu.
+2|Đảo nào lớn nhất Việt Nam?|Phú Quốc|Cát Bà|Côn Sơn|Lý Sơn|Phú Quốc nằm trong vịnh Thái Lan, đảo chính dài khoảng 50 km.
 2|Trụ sở chính của Liên Hợp Quốc đặt ở thành phố nào?|New York|Geneva|Paris|Washington D.C.|Geneva cũng có một văn phòng lớn của Liên Hợp Quốc nhưng không phải trụ sở chính.
-2|Thủ đô của Úc là thành phố nào?|Canberra|Sydney|Melbourne|Perth|Canberra được chọn như một phương án dung hòa giữa Sydney và Melbourne.
+2|Thủ đô của Úc là thành phố nào?|Canberra|Sydney|Melbourne|Perth|Canberra được chọn làm thủ đô năm 1908, thường được kể là phương án dung hòa giữa Sydney và Melbourne.
 2|Thủ đô của Canada là thành phố nào?|Ottawa|Toronto|Vancouver|Montreal|Toronto là thành phố đông dân nhất, còn thủ đô là Ottawa.
 2|Việt Nam gia nhập ASEAN năm nào?|1995|1986|1991|2007|Việt Nam trở thành thành viên thứ bảy của ASEAN ngày 28/7/1995.
 2|WHO là tên viết tắt của tổ chức nào?|Tổ chức Y tế Thế giới|Tổ chức Thương mại Thế giới|Tổ chức Lao động Quốc tế|Quỹ Nhi đồng|WHO là World Health Organization. Tổ chức Thương mại Thế giới là WTO.

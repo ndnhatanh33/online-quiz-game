@@ -1,6 +1,6 @@
 # Sách & tạp chí
 1|Ai là tác giả Truyện Kiều?|Nguyễn Du|Nguyễn Trãi|Hồ Xuân Hương|Nguyễn Khuyến|Tên gốc của tác phẩm là Đoạn trường tân thanh.
-1|Ai là tác giả Dế Mèn phiêu lưu ký?|Tô Hoài|Nam Cao|Nguyễn Nhật Ánh|Võ Quảng|Tác phẩm ra đời năm 1941.
+1|Ai là tác giả Dế Mèn phiêu lưu ký?|Tô Hoài|Nam Cao|Nguyễn Nhật Ánh|Võ Quảng|Bản in đầu tiên năm 1941 mang tên Con dế mèn.
 1|Ai viết bộ truyện Harry Potter?|J. K. Rowling|J. R. R. Tolkien|C. S. Lewis|Roald Dahl|Tolkien viết Chúa tể những chiếc nhẫn, C. S. Lewis viết Biên niên sử Narnia.
 1|Sherlock Holmes làm nghề gì?|Thám tử|Bác sĩ|Luật sư|Nhà báo|Bác sĩ là nghề của người bạn thân, Watson.
 1|Trong truyện Tấm Cám, Tấm bước ra từ quả gì?|Quả thị|Quả bưởi|Quả na|Quả dưa|"Thị ơi thị rụng bị bà..."

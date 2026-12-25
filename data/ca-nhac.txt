@@ -1,5 +1,5 @@
 # Ca nhạc
-1|Quốc ca Việt Nam là bài hát nào?|Tiến quân ca|Giải phóng miền Nam|Nối vòng tay lớn|Lá cờ|Bài hát được chọn làm quốc ca từ năm 1946 trong Hiến pháp đầu tiên.
+1|Quốc ca Việt Nam là bài hát nào?|Tiến quân ca|Giải phóng miền Nam|Nối vòng tay lớn|Lá cờ|Hiến pháp đầu tiên, năm 1946, ghi rõ quốc ca là bài Tiến quân ca.
 1|Ai sáng tác Quốc ca Việt Nam?|Văn Cao|Trịnh Công Sơn|Phạm Tuyên|Đỗ Nhuận|Văn Cao viết bài này cuối năm 1944 tại Hà Nội.
 1|Đàn guitar thông thường có mấy dây?|6|4|5|8|Guitar bass thường có 4 dây.
 1|Ai được gọi là "Vua nhạc pop"?|Michael Jackson|Elvis Presley|Freddie Mercury|Prince|Elvis Presley được gọi là "Vua nhạc rock and roll".
@@ -15,7 +15,7 @@
 2|Ca khúc Gangnam Style là của ai?|PSY|Rain|G-Dragon|Taeyang|Đây là video đầu tiên trên YouTube đạt 1 tỷ lượt xem.
 2|Giọng ca chính nổi tiếng nhất của ban nhạc Queen là ai?|Freddie Mercury|Brian May|Mick Jagger|David Bowie|Brian May là tay guitar của Queen.
 2|Dân ca quan họ gắn liền với vùng đất nào?|Bắc Ninh|Nghệ An|Huế|Nam Định|Quan họ của vùng Kinh Bắc được UNESCO ghi danh năm 2009.
-2|Nhà soạn nhạc nào vẫn sáng tác sau khi bị điếc?|Beethoven|Mozart|Bach|Chopin|Ông gần như điếc hoàn toàn khi hoàn thành bản giao hưởng số 9.
+2|Nhà soạn nhạc nào vẫn sáng tác sau khi bị điếc?|Beethoven|Mozart|Bach|Chopin|Khi bản giao hưởng số 9 ra mắt năm 1824, thính lực của ông đã rất kém.
 2|Mozart sinh ra ở thành phố nào?|Salzburg|Vienna|Berlin|Prague|Salzburg ngày nay thuộc nước Áo.
 2|Ai sáng tác bài Như có Bác trong ngày đại thắng?|Phạm Tuyên|Hoàng Vân|Huy Du|Xuân Hồng|Bài hát được viết đêm 28/4/1975.
 2|Ca khúc Despacito là của ca sĩ nào?|Luis Fonsi|Enrique Iglesias|Ricky Martin|Shakira|Fonsi hát cùng Daddy Yankee, cả hai đều là người Puerto Rico.

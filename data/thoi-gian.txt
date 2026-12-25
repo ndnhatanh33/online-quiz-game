@@ -15,7 +15,7 @@
 2|Thế kỷ 21 bắt đầu từ năm nào?|2001|2000|1999|2010|Vì không có năm 0, thế kỷ 1 là từ năm 1 đến hết năm 100.
 2|Vòng "lục thập hoa giáp" kéo dài bao nhiêu năm?|60 năm|12 năm|100 năm|10 năm|Kết hợp 10 can với 12 chi, sau 60 năm mới lặp lại.
 2|Trong 12 con giáp, Việt Nam có mèo, còn Trung Quốc có con gì ở vị trí đó?|Thỏ|Cừu|Cáo|Sóc|Chi Mão của Việt Nam là mèo.
-2|Giờ Tý là khoảng thời gian nào?|23 giờ đến 1 giờ|1 giờ đến 3 giờ|11 giờ đến 13 giờ|21 giờ đến 23 giờ|Mỗi canh giờ xưa dài 2 tiếng.
+2|Giờ Tý là khoảng thời gian nào?|23 giờ đến 1 giờ|1 giờ đến 3 giờ|11 giờ đến 13 giờ|21 giờ đến 23 giờ|Ngày xưa chia một ngày thành 12 giờ, mỗi giờ dài 2 tiếng.
 2|Ngày và đêm có được là do đâu?|Trái Đất tự quay|Mặt Trăng che Mặt Trời|Trái Đất quay quanh Mặt Trời|Mặt Trời tự quay|Trái Đất quay quanh Mặt Trời với trục nghiêng thì sinh ra các mùa.
 2|Đồng hồ Big Ben nằm ở thành phố nào?|London|Paris|New York|Dublin|Big Ben thực ra là tên của quả chuông lớn bên trong tháp.
 2|Hai tháng liền nhau nào đều có 31 ngày?|Tháng 7 và 8|Tháng 3 và 4|Tháng 5 và 6|Tháng 10 và 11|Tháng 12 và tháng 1 năm sau cũng vậy.
@@ -27,5 +27,5 @@
 3|September có gốc Latin nghĩa là số mấy?|Bảy|Chín|Tám|Mười|Lịch La Mã cổ bắt đầu từ tháng 3 nên September từng là tháng thứ bảy.
 3|Đường đổi ngày quốc tế chạy qua đại dương nào?|Thái Bình Dương|Đại Tây Dương|Ấn Độ Dương|Nam Đại Dương|Đường này nằm gần kinh tuyến 180 độ.
 3|Ở Bắc bán cầu, ngày nào có ban ngày dài nhất năm?|Hạ chí|Đông chí|Xuân phân|Thu phân|Hạ chí rơi vào khoảng 21/6.
-3|Hành tinh nào có một ngày dài hơn một năm của chính nó?|Sao Kim|Sao Hỏa|Sao Mộc|Sao Thổ|Sao Kim tự quay một vòng hết khoảng 243 ngày Trái Đất, còn quay quanh Mặt Trời hết khoảng 225 ngày.
+3|Hành tinh nào tự quay một vòng còn lâu hơn một năm của chính nó?|Sao Kim|Sao Hỏa|Sao Mộc|Sao Thổ|Sao Kim tự quay một vòng hết khoảng 243 ngày Trái Đất, còn quay quanh Mặt Trời hết khoảng 225 ngày.
 3|Giờ Ngọ là khoảng thời gian nào?|11 giờ đến 13 giờ|9 giờ đến 11 giờ|13 giờ đến 15 giờ|23 giờ đến 1 giờ|Vì vậy 12 giờ trưa còn gọi là chính ngọ.
