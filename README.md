@@ -25,6 +25,18 @@ Trong game có mục **Luật chơi** ở màn hình đầu và trong menu.
 - **Thử thách**: người thua quay ngẫu nhiên, được đổi 1 lần.
 - Ai mất kết nối quá 30 giây thì người còn lại có nút **Bỏ qua**. Mở lại link phòng trên cùng máy, cùng trình duyệt thì chơi tiếp với điểm cũ.
 
+## Thoát tàu (escape room 2 người)
+
+Vào phòng rồi chủ phòng chọn **Thoát tàu**. Đúng 2 người, chơi cùng phe: lục phòng, nhặt đồ, giải 4 màn để thoát khỏi con tàu hỏng. Mật mã và chỗ giấu pin đổi mỗi chuyến, cách giải giữ nguyên.
+
+| Mức | Thời gian |
+|---|---|
+| Dễ | 25 phút |
+| Vừa | 18 phút |
+| Khó | 12 phút |
+
+Nhập sai trừ 30 giây. Có 3 gợi ý, mỗi lần trừ 1 phút. Một người mất mạng thì đồng hồ tạm dừng. Luật và câu đố nằm ở `src/escape.ts`, hình ở `src/escape-art.ts`, giao diện ở `src/escape-ui.ts`.
+
 ## Đấu với máy
 
 Bấm **Đấu với máy** ở màn hình đầu. Không cần bạn chơi cùng và không cần mạng sau khi trang đã mở. Ở phòng chờ, bấm nút **Máy** để đổi mức:

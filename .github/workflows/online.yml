@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: ['claude/**']
-    paths: [.github/workflows/online.yml, 'tests/online*.mjs', tests/brokers.mjs]
+    paths: [.github/workflows/online.yml, 'tests/online*.mjs', tests/brokers.mjs, tests/ship.mjs]
 permissions:
   contents: read
 jobs:

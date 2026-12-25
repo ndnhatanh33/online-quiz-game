@@ -27,12 +27,14 @@ function beat(i: number, at: number) {
   if (n % 2 === 0) { const r = BASS[part][bar]; tone(n % 4 ? r * 1.5 : r, at, .32, 'triangle', .17); }
   if (n % 4 === 0) tone(150, at, .2, 'sine', .26, 62); if (n % 16 === 14 || n % 16 === 15) tone(190, at, .13, 'sine', .18, 95); if (n % 4 === 2) tone(1750, at, .035, 'square', .03); if (n % 4 !== 0) noise(at, .035, .03); if (n % 32 === 0) noise(at, .7, .07);
 }
-export const bgm = { on: true, /** trong trận thì nhỏ lại */ low: false };
+/** Nhạc trên tàu: chậm, trầm, có tiếng tích tắc như đồng hồ đang chạy. */
+function hum(i: number, at: number) { const n = i % 64, root = [73, 73, 87, 65][n >> 4]; if (n % 16 === 0) { tone(root, at, 4.6, 'triangle', .2); tone(root * 1.5, at + .1, 4.2, 'sine', .1); } if (n % 2 === 0) tone(n % 4 ? 1200 : 1500, at, .03, 'square', .014); const m = [0, , , 7, , , 10, , 12, , , 10, , 7, , ][n % 16]; if (m !== undefined && (n >> 4) % 2 === 0 || n % 16 === 8) tone(root * 4 * 2 ** ((m ?? 3) / 12), at, 1.1, 'sine', .07); if (n % 32 === 28) tone(root * 8, at, 1.6, 'sine', .04, root * 6); }
+export const bgm = { on: true, /** trong trận thì nhỏ lại */ low: false, /** đang trên tàu thì chơi bài khác */ ship: false };
 /** Bật, tắt hoặc chỉnh nhỏ nhạc nền theo bgm; gọi lại bao nhiêu lần cũng được. */
 export function music() {
   if (!ctx) return; if (!bus) { bus = ctx.createGain(); bus.gain.value = 0; bus.connect(ctx.destination); } bus.gain.setTargetAtTime(bgm.on ? bgm.low ? .22 : .4 : 0, ctx.currentTime, .25);
   if (!bgm.on) { clearInterval(timer); timer = 0; return; } if (timer) return; step = 0; next = ctx.currentTime + .1;
-  timer = window.setInterval(() => { if (!ctx || !bus || ctx.state !== 'running') return; if (next < ctx.currentTime) next = ctx.currentTime + .05; out = bus; while (next < ctx.currentTime + .5) { beat(step++, next - ctx.currentTime); next += STEP; } out = null; }, 120);
+  timer = window.setInterval(() => { if (!ctx || !bus || ctx.state !== 'running') return; if (next < ctx.currentTime) next = ctx.currentTime + .05; out = bus; while (next < ctx.currentTime + .5) { if (bgm.ship) hum(step++, next - ctx.currentTime); else beat(step++, next - ctx.currentTime); next += bgm.ship ? .32 : STEP; } out = null; }, 120);
 }
 /** Tạo sẵn một vòng nhạc để nghe thử hoặc đo độ to, không phát ra loa. */
 export async function sample(sec: number) { const o = new OfflineAudioContext(1, Math.ceil(sec * 44100), 44100), was = ctx, h = hiss; ctx = o as unknown as AudioContext; hiss = null; const g = o.createGain(); g.gain.value = .4; g.connect(o.destination); out = g; for (let i = 0; i * STEP < sec; i++) beat(i, i * STEP); out = null; ctx = was; hiss = h; return (await o.startRendering()).getChannelData(0); }
