@@ -1,0 +1,31 @@
+# Hội hoạ
+1|Ai vẽ bức Mona Lisa?|Leonardo da Vinci|Michelangelo|Raphael|Pablo Picasso|Bức tranh được vẽ vào đầu thế kỷ 16 trên gỗ dương.
+1|Ai vẽ bức Đêm đầy sao?|Vincent van Gogh|Claude Monet|Paul Cézanne|Paul Gauguin|Van Gogh vẽ năm 1889 khi đang ở nhà thương điên Saint-Rémy.
+1|Pha màu đỏ với màu vàng được màu gì?|Cam|Tím|Xanh lá|Nâu|Đỏ và vàng là hai màu gốc trong pha màu vẽ.
+1|Pha màu xanh dương với màu vàng được màu gì?|Xanh lá|Tím|Cam|Hồng|Tỉ lệ vàng càng nhiều thì xanh lá càng sáng.
+1|Bức Mona Lisa được trưng bày ở bảo tàng nào?|Louvre|Orsay|Prado|Uffizi|Louvre nằm ở Paris, Pháp.
+1|Tranh họa sĩ tự vẽ chính mình gọi là gì?|Chân dung tự họa|Tĩnh vật|Phong cảnh|Biếm họa|Van Gogh và Rembrandt đều để lại rất nhiều chân dung tự họa.
+1|Van Gogh nổi tiếng với loạt tranh về loài hoa nào?|Hoa hướng dương|Hoa hồng|Hoa sen|Hoa tulip|Ông vẽ loạt hoa hướng dương để trang trí phòng đón bạn mình là Gauguin.
+1|Tranh vẽ hoa quả, bình lọ, đồ vật đặt yên gọi là tranh gì?|Tĩnh vật|Phong cảnh|Trừu tượng|Chân dung|Tĩnh vật nghĩa là vật ở trạng thái tĩnh.
+1|Bảng nhỏ họa sĩ dùng để pha màu gọi là gì?|Palette|Canvas|Toan|Giá vẽ|Canvas hay toan là tấm vải để vẽ lên.
+1|Pha màu trắng với màu đen được màu gì?|Xám|Nâu|Bạc|Be|Trắng, đen và xám được gọi là các màu trung tính.
+2|Bức Guernica nói về thảm họa chiến tranh là của ai?|Pablo Picasso|Salvador Dalí|Francisco Goya|Joan Miró|Tranh lên án vụ ném bom thị trấn Guernica năm 1937.
+2|Ai vẽ bức Tiếng thét?|Edvard Munch|Gustav Klimt|Egon Schiele|Henri Matisse|Munch là họa sĩ người Na Uy.
+2|Ai vẽ những chiếc đồng hồ tan chảy trong Sự dai dẳng của ký ức?|Salvador Dalí|René Magritte|Pablo Picasso|Max Ernst|Dalí là họa sĩ siêu thực người Tây Ban Nha.
+2|Ai vẽ bức Thiếu nữ đeo hoa tai ngọc trai?|Johannes Vermeer|Rembrandt|Rubens|Jan van Eyck|Vermeer sống ở Delft, Hà Lan, và chỉ để lại vài chục bức tranh.
+2|Ai vẽ trần nhà nguyện Sistine?|Michelangelo|Raphael|Leonardo da Vinci|Donatello|Ông vẽ trong khoảng bốn năm, từ 1508 đến 1512.
+2|Bức Thiếu nữ bên hoa huệ là của họa sĩ nào?|Tô Ngọc Vân|Trần Văn Cẩn|Bùi Xuân Phái|Nguyễn Gia Trí|Tranh sơn dầu vẽ năm 1943.
+2|Họa sĩ nào nổi tiếng với tranh phố cổ Hà Nội?|Bùi Xuân Phái|Nguyễn Sáng|Dương Bích Liên|Nguyễn Tư Nghiêm|Người yêu tranh gọi riêng dòng tranh này là "Phố Phái".
+2|Vincent van Gogh là người nước nào?|Hà Lan|Pháp|Bỉ|Đức|Ông sinh ra ở Hà Lan nhưng vẽ nhiều tranh nổi tiếng nhất tại Pháp.
+2|Claude Monet gắn với trường phái nào?|Ấn tượng|Lập thể|Siêu thực|Dã thú|Tên trường phái lấy từ bức Ấn tượng, mặt trời mọc của ông.
+2|Tranh dân gian Đông Hồ in trên loại giấy nào?|Giấy dó|Giấy cói|Giấy da|Giấy bìa|Giấy dó được quét một lớp bột vỏ điệp nên óng ánh.
+3|Bức tranh lụa Chơi ô ăn quan là của ai?|Nguyễn Phan Chánh|Lê Phổ|Mai Trung Thứ|Tô Ngọc Vân|Tranh góp phần đưa tranh lụa Việt Nam ra thế giới.
+3|Bức Em Thúy là của họa sĩ nào?|Trần Văn Cẩn|Tô Ngọc Vân|Nguyễn Sáng|Lương Xuân Nhị|Tranh sơn dầu vẽ năm 1943, là bảo vật quốc gia.
+3|Ai cùng Picasso khai sinh trường phái Lập thể?|Georges Braque|Henri Matisse|Wassily Kandinsky|Marc Chagall|Hai ông làm việc rất sát nhau ở Paris trước Thế chiến thứ nhất.
+3|Ai vẽ bức Tuần tra đêm?|Rembrandt|Frans Hals|Vermeer|Caravaggio|Tranh treo tại bảo tàng Rijksmuseum ở Amsterdam.
+3|Ai vẽ bức Nụ hôn dát vàng nổi tiếng?|Gustav Klimt|Egon Schiele|Alphonse Mucha|Edvard Munch|Klimt là họa sĩ người Áo, tranh đang ở Vienna.
+3|Ai vẽ bức Sự ra đời của thần Vệ Nữ?|Sandro Botticelli|Titian|Raphael|Giotto|Tranh treo tại bảo tàng Uffizi ở Florence.
+3|Hiệu trưởng đầu tiên của trường Mỹ thuật Đông Dương là ai?|Victor Tardieu|Évariste Jonchère|Alexandre Yersin|Paul Doumer|Ông cùng họa sĩ Nam Sơn góp công lập trường ở Hà Nội.
+3|Georges Seurat nổi tiếng với kỹ thuật vẽ nào?|Vẽ bằng các chấm màu|Cắt dán giấy|Vảy sơn lên toan|Khắc gỗ|Kỹ thuật này gọi là điểm họa, mắt người tự trộn các chấm màu.
+3|Ai vẽ bức Las Meninas (Các cung nữ)?|Diego Velázquez|Francisco Goya|El Greco|Salvador Dalí|Velázquez vẽ cả chính mình đang đứng trước giá vẽ trong tranh.
+3|Bức khắc gỗ Sóng lừng ngoài khơi Kanagawa là của ai?|Hokusai|Hiroshige|Utamaro|Sharaku|Tranh nằm trong loạt Ba mươi sáu cảnh núi Phú Sĩ.

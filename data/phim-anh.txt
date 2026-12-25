@@ -1,0 +1,31 @@
+# Phim ảnh
+1|Harry Potter học ở trường nào?|Hogwarts|Durmstrang|Beauxbatons|Ilvermorny|Hogwarts có bốn nhà: Gryffindor, Slytherin, Ravenclaw và Hufflepuff.
+1|Nữ hoàng băng giá Elsa là nhân vật trong phim nào?|Frozen|Moana|Tangled|Brave|Elsa có em gái là Anna.
+1|Tên thật của Iron Man là gì?|Tony Stark|Steve Rogers|Bruce Wayne|Peter Parker|Steve Rogers là Captain America, Peter Parker là Spider-Man.
+1|Chú sư tử con trong Vua sư tử tên là gì?|Simba|Mufasa|Scar|Nala|Mufasa là cha, Scar là chú của Simba.
+1|Giải Oscar trao cho lĩnh vực nào?|Điện ảnh|Âm nhạc|Văn học|Thể thao|Giải tương tự cho âm nhạc ở Mỹ là Grammy.
+1|Nemo trong Đi tìm Nemo là loài cá gì?|Cá hề|Cá mập|Cá vàng|Cá ngựa|Cô cá đãng trí Dory là cá đuôi gai xanh.
+1|Po trong Kung Fu Panda là con gì?|Gấu trúc|Gấu nâu|Hổ|Khỉ|Po mê mì, được cha nuôi là một chú ngỗng.
+1|Chàng cao bồi đồ chơi trong Toy Story tên là gì?|Woody|Buzz|Rex|Andy|Buzz là cảnh sát vũ trụ, Andy là cậu chủ.
+1|Vũ khí quen thuộc của Captain America là gì?|Khiên|Búa|Cung tên|Kiếm|Búa là của Thor, cung tên là của Hawkeye.
+1|Người Dơi Batman bảo vệ thành phố nào?|Gotham|Metropolis|Wakanda|Star City|Metropolis là thành phố của Superman.
+2|Ai đạo diễn phim Titanic (1997)?|James Cameron|Steven Spielberg|Christopher Nolan|Ridley Scott|Phim giành 11 giải Oscar.
+2|Ký sinh trùng (Parasite), phim thắng giải Oscar Phim hay nhất, là của nước nào?|Hàn Quốc|Nhật Bản|Trung Quốc|Thái Lan|Đây là phim không nói tiếng Anh đầu tiên thắng giải này.
+2|Ai đạo diễn Vùng đất linh hồn (Spirited Away)?|Hayao Miyazaki|Makoto Shinkai|Isao Takahata|Mamoru Hosoda|Phim của Studio Ghibli, ra mắt năm 2001.
+2|Trong Star Wars, Darth Vader là gì của Luke Skywalker?|Cha|Anh trai|Thầy|Chú|Điều này được tiết lộ trong phần Đế chế phản công.
+2|Ai đạo diễn Công viên kỷ Jura (1993)?|Steven Spielberg|George Lucas|James Cameron|Peter Jackson|Phim dựa trên tiểu thuyết của Michael Crichton.
+2|Black Panther là vua của vương quốc nào?|Wakanda|Asgard|Genosha|Latveria|Wakanda giàu kim loại vibranium.
+2|Người Na'vi trong phim Avatar sống ở đâu?|Pandora|Tatooine|Arrakis|Krypton|Pandora là một mặt trăng, có khoáng chất quý unobtanium.
+2|Trong Marvel, có bao nhiêu Viên đá Vô cực?|6|5|7|4|Không gian, tâm trí, thực tại, sức mạnh, thời gian và linh hồn.
+2|Ai đóng vai chính trong phim Forrest Gump?|Tom Hanks|Tom Cruise|Brad Pitt|Robin Williams|Vai diễn mang về cho ông giải Oscar thứ hai liên tiếp.
+2|Phim Mắt biếc (2019) do ai đạo diễn?|Victor Vũ|Trấn Thành|Charlie Nguyễn|Ngô Thanh Vân|Phim dựa trên truyện của Nguyễn Nhật Ánh.
+3|Ai đạo diễn phim Bố già (The Godfather, 1972)?|Francis Ford Coppola|Martin Scorsese|Stanley Kubrick|Sergio Leone|Phim dựa trên tiểu thuyết của Mario Puzo.
+3|Mùi đu đủ xanh là phim của đạo diễn nào?|Trần Anh Hùng|Đặng Nhật Minh|Tony Bùi|Bùi Thạc Chuyên|Phim được đề cử Oscar Phim nói tiếng nước ngoài hay nhất.
+3|Ai đóng Joker trong Kỵ sĩ bóng đêm (2008)?|Heath Ledger|Joaquin Phoenix|Jack Nicholson|Jared Leto|Ông được trao giải Oscar sau khi qua đời.
+3|Ai đạo diễn phim kinh dị Psycho (1960)?|Alfred Hitchcock|Roman Polanski|Billy Wilder|Orson Welles|Cảnh nhà tắm trong phim là một trong những cảnh nổi tiếng nhất điện ảnh.
+3|Phim hoạt hình dài đầu tiên của Disney là phim nào?|Bạch Tuyết và bảy chú lùn|Pinocchio|Lọ Lem|Dumbo|Phim ra mắt năm 1937.
+3|Giải cao nhất của Liên hoan phim Cannes là gì?|Cành cọ vàng|Sư tử vàng|Gấu vàng|Quả cầu vàng|Sư tử vàng là của Venice, Gấu vàng là của Berlin.
+3|Phim nào đoạt giải Oscar Phim hay nhất đầu tiên trong lịch sử?|Wings|Sunrise|Ben-Hur|The Jazz Singer|Lễ trao giải đầu tiên diễn ra năm 1929.
+3|Ai đạo diễn phim Bảy võ sĩ (Seven Samurai)?|Akira Kurosawa|Yasujiro Ozu|Kenji Mizoguchi|Takeshi Kitano|Phim ra mắt năm 1954, truyền cảm hứng cho The Magnificent Seven.
+3|Ai đạo diễn phim Bao giờ cho đến tháng Mười?|Đặng Nhật Minh|Nguyễn Hồng Sến|Hải Ninh|Trần Văn Thủy|Phim ra đời năm 1984, diễn viên Lê Vân đóng vai chính.
+3|Phim hoạt hình dài đầu tiên làm hoàn toàn bằng máy tính là phim nào?|Toy Story|Shrek|Antz|Vua sư tử|Phim của Pixar, ra mắt năm 1995.

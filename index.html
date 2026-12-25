@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8">
+<title>Trở thành Tỷ phú</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Game đố vui cho 2 đến 8 người: cùng trả lời, cùng lật đáp án, ai lên 1 tỷ trước?">
+<meta name="theme-color" content="#0a4db0"><meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 158'%3E%3Cpath d='M50 2c30 0 47 21 47 44 0 25-22 38-29 52H32C25 84 3 71 3 46 3 23 20 2 50 2z' fill='%23ffcb3d'/%3E%3Cpath d='M27 125h46l-5 27H32z' fill='%23b8742f'/%3E%3C/svg%3E">
+</head><body><div id="app">
+<section class="view" id="lobby"><div class="beams"></div>
+ <header class="logo"><h1>Trở thành <b>Tỷ phú</b></h1></header>
+ <div class="pick" id="pick" role="group" aria-label="Chọn con giáp"></div>
+ <div class="dock" id="home"><form id="enter" class="stack"><label for="name" id="hint"></label><input id="name" maxlength="14" autocomplete="nickname" placeholder="Tên của bạn"><button class="go" id="join"></button></form></div>
+ <div class="dock" id="room" hidden><div class="crew"><div class="rail2" id="crew"></div><button class="ic" id="invite" aria-label="Mời bạn"><i class="ph ph-qr-code"></i></button><button class="ic" id="lchat" aria-label="Mở chat"><i class="ph ph-chat-circle-dots"></i></button><button class="ic" id="lmenu" aria-label="Menu"><i class="ph ph-list"></i></button></div>
+ <div class="rail" id="topics" role="group" aria-label="Chủ đề"></div><div class="nums" id="nums" role="group" aria-label="Số câu"></div>
+ <div class="tools"><button id="town"><i class="ph ph-pencil-line"></i><span></span></button><button id="tdare"><i class="ph ph-fire"></i><span></span></button><button id="txls"><i class="ph ph-file-xls"></i><span></span></button></div>
+ <button class="go" id="start"></button></div>
+</section>
+<section class="view" id="game" hidden>
+ <div class="sky" id="sky"><div class="beams"></div><div class="prog" id="prog"></div><button class="ic menu" id="gmenu" aria-label="Menu"><i class="ph ph-list"></i></button>
+ <svg class="tower" viewBox="0 0 86 260" preserveAspectRatio="none" aria-hidden="true"><path d="M43 0v40" stroke="#ffcb3d" stroke-width="3"/><path d="M27 34h32l5 40H22z" fill="#0a4796"/><path d="M18 74h50l6 92H12z" fill="#083c85"/><path d="M8 166h70l6 94H2z" fill="#063272"/><g id="wins"></g></svg>
+ <div class="mark top" id="m1"><b>1 tỷ</b></div><div class="mark" id="m5"><b>500 triệu</b></div>
+ <div id="bals"></div><svg class="wave" viewBox="0 0 400 54" preserveAspectRatio="none" aria-hidden="true"><path d="M0 26q25-18 50 0t50 0 50 0 50 0 50 0 50 0 50 0 50 0v28H0z" fill="#063a86"/></svg></div>
+ <div class="q" id="q" aria-live="polite"></div>
+ <div class="pad" id="pad"><button class="a"></button><button class="a"></button><button class="a"></button><button class="a"></button><button id="hold"></button></div>
+ <div class="bar"><button id="half" aria-label="50:50, bỏ hai đáp án sai"><i class="ph ph-divide"></i>50:50</button><button id="dbl" aria-label="Nhân đôi tiền câu này" aria-pressed="false"><i class="ph ph-lightning"></i>x2</button><button id="oe" aria-label="Thả emoji"><i class="ph ph-smiley"></i></button><button id="oc" aria-label="Mở chat"><i class="ph ph-chat-circle-dots"></i></button></div>
+</section>
+<section class="view" id="end" hidden><div class="beams"></div><header class="logo"><h1><span id="wt"></span> <b id="wn"></b></h1></header><div class="fin" id="fin"></div>
+ <div class="dock"><div class="facts" id="facts"></div><h2 id="dt"></h2><div id="dares"></div><div class="two"><button class="alt" id="echat"><i class="ph ph-chat-circle-dots"></i> Chat</button><button class="go" id="again"></button></div></div>
+</section></div>
+<div id="shade" hidden></div><div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sh" hidden><header><h2 id="sh"></h2><button class="ic" id="sx" aria-label="Đóng"><i class="ph ph-x"></i></button></header><div id="sb"></div></div>
+<div id="toast" role="status"></div>
+<script type="module" src="/src/main.ts"></script></body></html>

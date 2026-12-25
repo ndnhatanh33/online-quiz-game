@@ -1,0 +1,31 @@
+# Ca nhạc
+1|Quốc ca Việt Nam là bài hát nào?|Tiến quân ca|Giải phóng miền Nam|Nối vòng tay lớn|Lá cờ|Bài hát được chọn làm quốc ca từ năm 1946 trong Hiến pháp đầu tiên.
+1|Ai sáng tác Quốc ca Việt Nam?|Văn Cao|Trịnh Công Sơn|Phạm Tuyên|Đỗ Nhuận|Văn Cao viết bài này cuối năm 1944 tại Hà Nội.
+1|Đàn guitar thông thường có mấy dây?|6|4|5|8|Guitar bass thường có 4 dây.
+1|Ai được gọi là "Vua nhạc pop"?|Michael Jackson|Elvis Presley|Freddie Mercury|Prince|Elvis Presley được gọi là "Vua nhạc rock and roll".
+1|Nhóm nhạc BTS đến từ nước nào?|Hàn Quốc|Nhật Bản|Trung Quốc|Thái Lan|Nhóm có 7 thành viên, ra mắt năm 2013.
+1|Đàn bầu có mấy dây?|1|2|4|16|Vì vậy đàn bầu còn được gọi là độc huyền cầm.
+1|Ca khúc Lạc trôi là của ca sĩ nào?|Sơn Tùng M-TP|Đen Vâu|Soobin|Erik|Ca khúc ra mắt ngày đầu năm 2017.
+1|Đàn violin có mấy dây?|4|6|5|3|Bốn dây được lên theo các nốt Sol, Rê, La, Mi.
+1|Ban nhạc The Beatles đến từ nước nào?|Anh|Mỹ|Úc|Ireland|Bốn thành viên đều quê ở Liverpool.
+1|Nhóm BLACKPINK có mấy thành viên?|4|5|7|9|Gồm Jisoo, Jennie, Rosé và Lisa.
+2|Ai sáng tác ca khúc Diễm xưa?|Trịnh Công Sơn|Phạm Duy|Ngô Thụy Miên|Văn Cao|Diễm là một thiếu nữ có thật sống ở Huế, thường đi ngang nhà nhạc sĩ.
+2|Đàn piano tiêu chuẩn có bao nhiêu phím?|88|76|92|61|Gồm 52 phím trắng và 36 phím đen.
+2|Ban nhạc ABBA đến từ nước nào?|Thụy Điển|Na Uy|Anh|Đan Mạch|ABBA thắng cuộc thi Eurovision năm 1974 với bài Waterloo.
+2|Ca khúc Gangnam Style là của ai?|PSY|Rain|G-Dragon|Taeyang|Đây là video đầu tiên trên YouTube đạt 1 tỷ lượt xem.
+2|Giọng ca chính nổi tiếng nhất của ban nhạc Queen là ai?|Freddie Mercury|Brian May|Mick Jagger|David Bowie|Brian May là tay guitar của Queen.
+2|Dân ca quan họ gắn liền với vùng đất nào?|Bắc Ninh|Nghệ An|Huế|Nam Định|Quan họ của vùng Kinh Bắc được UNESCO ghi danh năm 2009.
+2|Nhà soạn nhạc nào vẫn sáng tác sau khi bị điếc?|Beethoven|Mozart|Bach|Chopin|Ông gần như điếc hoàn toàn khi hoàn thành bản giao hưởng số 9.
+2|Mozart sinh ra ở thành phố nào?|Salzburg|Vienna|Berlin|Prague|Salzburg ngày nay thuộc nước Áo.
+2|Ai sáng tác bài Như có Bác trong ngày đại thắng?|Phạm Tuyên|Hoàng Vân|Huy Du|Xuân Hồng|Bài hát được viết đêm 28/4/1975.
+2|Ca khúc Despacito là của ca sĩ nào?|Luis Fonsi|Enrique Iglesias|Ricky Martin|Shakira|Fonsi hát cùng Daddy Yankee, cả hai đều là người Puerto Rico.
+3|Ai sáng tác bản Dạ cổ hoài lang?|Cao Văn Lầu|Trần Hữu Trang|Viễn Châu|Lưu Hữu Phước|Bản nhạc này là tiền thân của bài vọng cổ.
+3|Bốn mùa là tác phẩm của nhà soạn nhạc nào?|Antonio Vivaldi|J. S. Bach|Joseph Haydn|George Handel|Gồm bốn bản concerto cho violin.
+3|Ai viết nhạc cho vở ballet Hồ thiên nga?|Tchaikovsky|Stravinsky|Rachmaninoff|Prokofiev|Ông còn viết nhạc cho Kẹp hạt dẻ và Người đẹp ngủ trong rừng.
+3|Beethoven hoàn thành bao nhiêu bản giao hưởng?|9|5|12|41|Mozart thường được gán con số 41 bản.
+3|Chopin là người nước nào?|Ba Lan|Áo|Nga|Hungary|Ông sinh gần Warsaw rồi sống phần lớn sự nghiệp ở Paris.
+3|Album Thriller của Michael Jackson phát hành năm nào?|1982|1979|1987|1991|Đây là một trong những album bán chạy nhất mọi thời đại.
+3|Thuật ngữ Allegro trong bản nhạc nghĩa là gì?|Nhanh|Chậm|To dần|Nhỏ dần|To dần là crescendo, nhỏ dần là diminuendo.
+3|Ca khúc Nhạc rừng là của nhạc sĩ nào?|Hoàng Việt|Xuân Hồng|Phan Huỳnh Điểu|Trần Hoàn|Hoàng Việt cũng là tác giả bài Tình ca.
+3|Đàn T'rưng truyền thống được làm chủ yếu từ gì?|Ống tre nứa|Đồng|Gỗ mít|Đá|T'rưng là nhạc cụ của các dân tộc Tây Nguyên. Đàn làm bằng đá là đàn đá.
+3|Ca khúc Imagine là của ai?|John Lennon|Paul McCartney|Bob Dylan|George Harrison|Bài hát ra năm 1971, sau khi The Beatles tan rã.

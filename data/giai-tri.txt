@@ -1,0 +1,31 @@
+# Giải trí
+1|Nhân vật Mario của Nintendo làm nghề gì?|Thợ sửa ống nước|Lính cứu hỏa|Đầu bếp|Phi công|Mario cùng em trai Luigi là hai thợ sửa ống nước.
+1|Pikachu trong Pokémon thuộc hệ gì?|Điện|Lửa|Nước|Cỏ|Pikachu tích điện trong hai má đỏ của mình.
+1|Mỗi bên trong cờ vua có bao nhiêu quân?|16|12|18|20|Gồm 8 tốt và 8 quân: vua, hậu, 2 xe, 2 tượng, 2 mã.
+1|Doraemon là gì?|Mèo máy|Chuột máy|Gấu trúc|Chó robot|Doraemon là mèo máy đến từ thế kỷ 22 và rất sợ chuột.
+1|Khối Rubik tiêu chuẩn có mấy mặt?|6|4|8|9|Khối lập phương có 6 mặt, mỗi mặt một màu khi giải xong.
+1|Trong Tom và Jerry, Jerry là con gì?|Chuột|Mèo|Chó|Vịt|Tom là mèo, còn chú chó hay xuất hiện tên là Spike.
+1|Bộ bài Tây tiêu chuẩn có bao nhiêu lá, không tính Joker?|52|48|54|56|Gồm 4 chất, mỗi chất 13 lá.
+1|Trong oẳn tù tì, cái kéo thắng cái gì?|Bao|Búa|Kéo|Không thắng gì|Kéo cắt bao, bao bọc búa, búa đập kéo.
+1|Chuột Mickey là nhân vật của hãng nào?|Disney|Pixar|DreamWorks|Warner Bros.|Mickey ra mắt khán giả năm 1928 trong phim Steamboat Willie.
+1|Trong cờ vua, quân nào đi theo hình chữ L?|Mã|Xe|Tượng|Hậu|Mã cũng là quân duy nhất nhảy qua được quân khác khi di chuyển thông thường.
+2|Trò chơi xếp hình Tetris ra đời ở nước nào?|Liên Xô|Nhật Bản|Mỹ|Hàn Quốc|Tetris được viết ở Moskva năm 1984.
+2|Tên thật của thám tử Conan trong truyện là gì?|Kudo Shinichi|Mori Kogoro|Hattori Heiji|Kaito Kid|Shinichi bị teo nhỏ sau khi bị ép uống thuốc độc.
+2|Hãng đồ chơi LEGO là của nước nào?|Đan Mạch|Đức|Mỹ|Thụy Điển|Tên LEGO ghép từ "leg godt", tiếng Đan Mạch nghĩa là chơi vui.
+2|Trong One Piece, Luffy mơ ước trở thành gì?|Vua Hải Tặc|Đô đốc hải quân|Kiếm sĩ mạnh nhất|Hokage|Kiếm sĩ mạnh nhất là ước mơ của Zoro.
+2|Naruto đến từ làng nào?|Làng Lá|Làng Cát|Làng Mây|Làng Sương Mù|Naruto ước mơ trở thành Hokage của Làng Lá.
+2|Trong cờ tướng, quân nào không được qua sông?|Tượng|Xe|Mã|Pháo|Tượng chỉ phòng thủ bên phần sân của mình.
+2|Trò chơi Minecraft ban đầu do công ty nào phát triển?|Mojang|Ubisoft|Valve|Nintendo|Microsoft mua lại Mojang của Thụy Điển năm 2014.
+2|Trong Ai là triệu phú của Việt Nam, người chơi phải vượt qua bao nhiêu câu hỏi?|15|10|12|20|Các mốc quan trọng là câu số 5, 10 và 15.
+2|Bàn cờ vua có bao nhiêu ô?|64|81|49|100|Bàn cờ 8 x 8, xen kẽ ô sáng và ô tối.
+2|Công viên Disneyland đầu tiên nằm ở bang nào của Mỹ?|California|Florida|Texas|New York|Walt Disney World ở Florida mở cửa sau, năm 1971.
+3|Ai là người tạo ra trò chơi Tetris?|Alexey Pajitnov|Shigeru Miyamoto|Markus Persson|Hideo Kojima|Miyamoto là cha đẻ của Mario, Persson tạo ra Minecraft.
+3|Khi mới thành lập năm 1889, Nintendo sản xuất gì?|Bài hanafuda|Xe đồ chơi|Radio|Truyện tranh|Hanafuda là loại bài hoa truyền thống của Nhật Bản.
+3|Người phát minh khối Rubik là người nước nào?|Hungary|Nga|Đức|Ba Lan|Ernő Rubik tạo ra khối này năm 1974 khi dạy kiến trúc ở Budapest.
+3|Ai là tác giả truyện One Piece?|Eiichiro Oda|Akira Toriyama|Masashi Kishimoto|Gosho Aoyama|Toriyama vẽ Dragon Ball, Kishimoto vẽ Naruto, Aoyama vẽ Conan.
+3|Theo truyện, Doraemon ra đời ngày nào?|3/9/2112|3/9/2012|7/8/2112|1/1/2100|Số 1293 gắn liền với Doraemon, ví dụ cao 129,3 cm.
+3|Disneyland đầu tiên mở cửa năm nào?|1955|1928|1971|1983|Công viên khai trương ngày 17/7/1955 tại Anaheim.
+3|Trò chơi Pac-Man là của hãng nào?|Namco|Sega|Atari|Capcom|Pac-Man ra mắt tại Nhật Bản năm 1980.
+3|Trong cờ vây, bên nào đi trước?|Quân đen|Quân trắng|Bên lớn tuổi hơn|Bên ít quân hơn|Vì đi trước có lợi nên quân trắng thường được cộng điểm bù gọi là komi.
+3|Bàn cờ vây tiêu chuẩn có bao nhiêu đường kẻ mỗi chiều?|19|15|17|21|Bàn 19 x 19 có 361 giao điểm.
+3|Ai là tác giả truyện bóng rổ Slam Dunk?|Takehiko Inoue|Yoichi Takahashi|Naoko Takeuchi|Rumiko Takahashi|Yoichi Takahashi là tác giả truyện bóng đá Tsubasa.

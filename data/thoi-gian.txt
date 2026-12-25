@@ -1,0 +1,31 @@
+# Thời gian
+1|Một ngày có bao nhiêu giờ?|24|12|36|48|Đó là thời gian trung bình giữa hai lần Mặt Trời lên cao nhất.
+1|Tháng nào có ít ngày nhất trong năm dương lịch?|Tháng 2|Tháng 4|Tháng 6|Tháng 11|Tháng 2 có 28 ngày, năm nhuận có 29 ngày.
+1|Năm nhuận dương lịch có bao nhiêu ngày?|366|365|364|360|Ngày thêm vào là 29/2.
+1|Một thập kỷ là bao nhiêu năm?|10 năm|100 năm|12 năm|50 năm|12 năm là một giáp.
+1|Một thế kỷ là bao nhiêu năm?|100 năm|10 năm|1.000 năm|60 năm|1.000 năm là một thiên niên kỷ.
+1|Con vật nào đứng đầu 12 con giáp?|Chuột|Trâu|Hổ|Heo|Tý là chi đầu tiên, Hợi là chi cuối cùng.
+1|Tết Trung thu rơi vào ngày nào âm lịch?|Rằm tháng 8|Rằm tháng 7|Mùng 5 tháng 5|Rằm tháng Giêng|Rằm tháng 7 là lễ Vu Lan.
+1|Lễ Giáng sinh là ngày nào?|25/12|24/11|31/12|1/1|Đêm 24/12 gọi là đêm vọng Giáng sinh.
+1|Một giờ có bao nhiêu giây?|3.600|60|360|1.440|60 phút x 60 giây.
+1|Ngày rằm là ngày bao nhiêu âm lịch?|15|1|10|30|Ngày mùng 1 còn gọi là ngày sóc, ngày rằm là ngày vọng.
+2|Một ngày có bao nhiêu phút?|1.440|1.240|3.600|2.400|24 giờ x 60 phút.
+2|Việt Nam nằm ở múi giờ nào?|GMT+7|GMT+8|GMT+6|GMT+9|Thái Lan và Lào cùng múi giờ với Việt Nam.
+2|Tết Đoan Ngọ là ngày nào âm lịch?|Mùng 5 tháng 5|Mùng 3 tháng 3|Rằm tháng 7|23 tháng Chạp|23 tháng Chạp là ngày cúng ông Công, ông Táo.
+2|Thế kỷ 21 bắt đầu từ năm nào?|2001|2000|1999|2010|Vì không có năm 0, thế kỷ 1 là từ năm 1 đến hết năm 100.
+2|Vòng "lục thập hoa giáp" kéo dài bao nhiêu năm?|60 năm|12 năm|100 năm|10 năm|Kết hợp 10 can với 12 chi, sau 60 năm mới lặp lại.
+2|Trong 12 con giáp, Việt Nam có mèo, còn Trung Quốc có con gì ở vị trí đó?|Thỏ|Cừu|Cáo|Sóc|Chi Mão của Việt Nam là mèo.
+2|Giờ Tý là khoảng thời gian nào?|23 giờ đến 1 giờ|1 giờ đến 3 giờ|11 giờ đến 13 giờ|21 giờ đến 23 giờ|Mỗi canh giờ xưa dài 2 tiếng.
+2|Ngày và đêm có được là do đâu?|Trái Đất tự quay|Mặt Trăng che Mặt Trời|Trái Đất quay quanh Mặt Trời|Mặt Trời tự quay|Trái Đất quay quanh Mặt Trời với trục nghiêng thì sinh ra các mùa.
+2|Đồng hồ Big Ben nằm ở thành phố nào?|London|Paris|New York|Dublin|Big Ben thực ra là tên của quả chuông lớn bên trong tháp.
+2|Hai tháng liền nhau nào đều có 31 ngày?|Tháng 7 và 8|Tháng 3 và 4|Tháng 5 và 6|Tháng 10 và 11|Tháng 12 và tháng 1 năm sau cũng vậy.
+3|Ánh sáng Mặt Trời mất khoảng bao lâu để tới Trái Đất?|8 phút|8 giây|1 giờ|24 giờ|Chính xác hơn là khoảng 8 phút 20 giây.
+3|Lịch Gregory, tức dương lịch ngày nay, được ban hành năm nào?|1582|1492|1700|1066|Giáo hoàng Gregory XIII ban hành để sửa sai lệch của lịch Julius.
+3|Năm nào dưới đây là năm nhuận dương lịch?|2000|1900|1800|2100|Năm tròn trăm chỉ nhuận khi chia hết cho 400.
+3|Một ngày có bao nhiêu giây?|86.400|36.000|64.800|96.400|24 x 60 x 60 = 86.400.
+3|Tháng July trong tiếng Anh đặt theo tên ai?|Julius Caesar|Thần Jupiter|Vua Julian|Thần Juno|August đặt theo tên hoàng đế Augustus, June thường được cho là theo nữ thần Juno.
+3|September có gốc Latin nghĩa là số mấy?|Bảy|Chín|Tám|Mười|Lịch La Mã cổ bắt đầu từ tháng 3 nên September từng là tháng thứ bảy.
+3|Đường đổi ngày quốc tế chạy qua đại dương nào?|Thái Bình Dương|Đại Tây Dương|Ấn Độ Dương|Nam Đại Dương|Đường này nằm gần kinh tuyến 180 độ.
+3|Ở Bắc bán cầu, ngày nào có ban ngày dài nhất năm?|Hạ chí|Đông chí|Xuân phân|Thu phân|Hạ chí rơi vào khoảng 21/6.
+3|Hành tinh nào có một ngày dài hơn một năm của chính nó?|Sao Kim|Sao Hỏa|Sao Mộc|Sao Thổ|Sao Kim tự quay một vòng hết khoảng 243 ngày Trái Đất, còn quay quanh Mặt Trời hết khoảng 225 ngày.
+3|Giờ Ngọ là khoảng thời gian nào?|11 giờ đến 13 giờ|9 giờ đến 11 giờ|13 giờ đến 15 giờ|23 giờ đến 1 giờ|Vì vậy 12 giờ trưa còn gọi là chính ngọ.

@@ -1,0 +1,31 @@
+# Xã hội
+1|Việt Nam có bao nhiêu dân tộc cùng sinh sống?|54|45|63|34|Gồm dân tộc Kinh và 53 dân tộc thiểu số.
+1|Thủ đô của Việt Nam là thành phố nào?|Hà Nội|TP. Hồ Chí Minh|Huế|Đà Nẵng|Hà Nội là thủ đô của nước Việt Nam độc lập từ năm 1945.
+1|Ngày Nhà giáo Việt Nam là ngày nào?|20/11|20/10|22/12|27/2|20/10 là ngày Phụ nữ Việt Nam, 27/2 là ngày Thầy thuốc Việt Nam.
+1|Ngày Phụ nữ Việt Nam là ngày nào?|20/10|8/3|20/11|1/6|8/3 là ngày Quốc tế Phụ nữ, còn 20/10 là ngày riêng của phụ nữ Việt Nam.
+1|Trang phục truyền thống nào tiêu biểu cho phụ nữ Việt Nam?|Áo dài|Kimono|Hanbok|Sari|Kimono của Nhật Bản, hanbok của Hàn Quốc, sari của Ấn Độ.
+1|Bánh chưng truyền thống có hình gì?|Hình vuông|Hình tròn|Hình tam giác|Hình thoi|Theo sự tích Lang Liêu, bánh chưng vuông tượng trưng cho đất, bánh giầy tròn tượng trưng cho trời.
+1|Nước nào có hình giống chiếc ủng trên bản đồ?|Ý|Hy Lạp|Tây Ban Nha|Bồ Đào Nha|Bán đảo Ý vươn ra Địa Trung Hải, trông như chiếc ủng đang đá đảo Sicily.
+1|Đại dương nào lớn nhất thế giới?|Thái Bình Dương|Đại Tây Dương|Ấn Độ Dương|Bắc Băng Dương|Thái Bình Dương rộng hơn diện tích toàn bộ đất liền trên Trái Đất.
+1|Ngôi sao trên quốc kỳ Việt Nam có mấy cánh?|5|4|6|8|Quốc kỳ là nền đỏ, ở giữa có ngôi sao vàng năm cánh.
+1|Thủ đô của Nhật Bản là thành phố nào?|Tokyo|Osaka|Kyoto|Nagoya|Kyoto là kinh đô cũ, nơi Thiên hoàng ở cho tới thế kỷ 19.
+2|Hang Sơn Đoòng nằm trong vườn quốc gia nào?|Phong Nha - Kẻ Bàng|Cúc Phương|Bạch Mã|Cát Tiên|Sơn Đoòng được xem là hang động tự nhiên lớn nhất thế giới.
+2|Đỉnh núi nào cao nhất Việt Nam?|Fansipan|Bà Đen|Langbiang|Ngọc Linh|Fansipan thuộc dãy Hoàng Liên Sơn, còn được gọi là nóc nhà Đông Dương.
+2|Đảo nào lớn nhất Việt Nam?|Phú Quốc|Cát Bà|Côn Sơn|Lý Sơn|Phú Quốc nằm trong vịnh Thái Lan, nổi tiếng với nước mắm và hồ tiêu.
+2|Trụ sở chính của Liên Hợp Quốc đặt ở thành phố nào?|New York|Geneva|Paris|Washington D.C.|Geneva cũng có một văn phòng lớn của Liên Hợp Quốc nhưng không phải trụ sở chính.
+2|Thủ đô của Úc là thành phố nào?|Canberra|Sydney|Melbourne|Perth|Canberra được chọn như một phương án dung hòa giữa Sydney và Melbourne.
+2|Thủ đô của Canada là thành phố nào?|Ottawa|Toronto|Vancouver|Montreal|Toronto là thành phố đông dân nhất, còn thủ đô là Ottawa.
+2|Việt Nam gia nhập ASEAN năm nào?|1995|1986|1991|2007|Việt Nam trở thành thành viên thứ bảy của ASEAN ngày 28/7/1995.
+2|WHO là tên viết tắt của tổ chức nào?|Tổ chức Y tế Thế giới|Tổ chức Thương mại Thế giới|Tổ chức Lao động Quốc tế|Quỹ Nhi đồng|WHO là World Health Organization. Tổ chức Thương mại Thế giới là WTO.
+2|Kim tự tháp Giza nằm ở nước nào?|Ai Cập|Mexico|Sudan|Peru|Đại kim tự tháp Giza là kỳ quan duy nhất của thế giới cổ đại còn tồn tại.
+2|Lễ hội té nước Songkran là Tết cổ truyền của nước nào?|Thái Lan|Philippines|Indonesia|Malaysia|Songkran diễn ra vào giữa tháng 4 hằng năm.
+3|Nhã nhạc cung đình Huế được UNESCO vinh danh lần đầu năm nào?|2003|1993|2009|2014|Năm 1993 là năm Quần thể di tích Cố đô Huế được công nhận di sản thế giới.
+3|Quốc gia độc lập nào có diện tích nhỏ nhất thế giới?|Vatican|Monaco|San Marino|Nauru|Vatican chỉ rộng khoảng 0,44 km², nằm trọn trong thành phố Rome.
+3|Thủ đô của Mông Cổ là thành phố nào?|Ulaanbaatar|Astana|Bishkek|Tashkent|Astana của Kazakhstan, Bishkek của Kyrgyzstan, Tashkent của Uzbekistan.
+3|Thủ đô của Thổ Nhĩ Kỳ là thành phố nào?|Ankara|Istanbul|Izmir|Antalya|Istanbul lớn và nổi tiếng hơn nhưng thủ đô là Ankara, từ năm 1923.
+3|Quốc gia nào có tới ba thủ đô?|Nam Phi|Ấn Độ|Brazil|Ai Cập|Pretoria là thủ đô hành pháp, Cape Town lập pháp và Bloemfontein tư pháp.
+3|Lễ hội Katê là lễ hội lớn của dân tộc nào?|Chăm|Ê Đê|Khmer|Tày|Katê là lễ hội của người Chăm theo đạo Bà-la-môn, tưởng nhớ các vị thần và tổ tiên.
+3|Lễ hội cúng trăng Ok Om Bok là của dân tộc nào?|Khmer|Chăm|Hoa|Mường|Lễ diễn ra vào rằm tháng 10 âm lịch, thường có đua ghe ngo.
+3|Ngôn ngữ chính thức của Brazil là gì?|Tiếng Bồ Đào Nha|Tiếng Tây Ban Nha|Tiếng Anh|Tiếng Pháp|Brazil từng là thuộc địa của Bồ Đào Nha, khác với phần lớn các nước láng giềng.
+3|Eo biển nào ngăn cách châu Á với Bắc Mỹ?|Bering|Gibraltar|Malacca|Magellan|Eo Bering nằm giữa Nga và Alaska, chỗ hẹp nhất khoảng 85 km.
+3|Hồ nào sâu nhất thế giới?|Hồ Baikal|Hồ Tanganyika|Hồ Victoria|Hồ Superior|Hồ Baikal ở Siberia sâu hơn 1.600 m, chứa khoảng một phần năm lượng nước ngọt bề mặt không đóng băng.

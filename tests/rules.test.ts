@@ -1,0 +1,39 @@
+import test from 'node:test'; import assert from 'node:assert/strict';
+import { build, dare, halved, losers, newPlay, options, right, view, type Match, type Play, type Q } from '../src/rules.ts';
+const q = (i: number, l: 1 | 2 | 3 = 1, t = 'Lịch sử'): Q => ({ id: 'q' + i, t, l, q: 'Câu ' + i, a: 'đúng' + i, w: ['s1', 's2', 's3'], e: '' });
+const ps = [{ u: 'a', n: 'A', z: 0 }, { u: 'b', n: 'B', z: 1 }], mk = (items: any[], base = items.length, p = ps): Match => ({ id: 'm1', at: 1, ps: p, base, items, dares: ['x', 'y', 'z'] });
+const P = (m: Match, a: string, o: Partial<Play> = {}): Play => ({ ...newPlay(), a: Object.fromEntries([...a].map((c, i) => [i, c === '+' ? right(m, i) : (right(m, i) + 1) % 4]).filter((_, i) => a[i] !== '.')), ...o });
+const V = (m: Match, a: Play, b: Play) => view(m, new Map([['a', a], ['b', b]]));
+
+test('chỉ lật khi đủ người chốt, chỉ qua câu khi đủ người sẵn sàng', () => {
+  const m = mk([q(1), q(2)]); let v = V(m, P(m, '+'), P(m, '')); assert.equal(v.stage, 'ask'); assert.deepEqual(v.wait, ['b']); assert.equal(v.rows[0].score, 0);
+  v = V(m, P(m, '+'), P(m, '-')); assert.equal(v.stage, 'show'); assert.equal(v.rows[0].score, 100); assert.equal(v.rows[1].score, 0);
+  v = V(m, P(m, '+', { r: 1 }), P(m, '-')); assert.deepEqual([v.stage, v.wait], ['show', ['b']]); v = V(m, P(m, '+', { r: 1 }), P(m, '-', { r: 1 })); assert.deepEqual([v.stage, v.i], ['ask', 1]);
+});
+test('tiền theo độ khó, chuỗi từ câu đúng thứ 3, nhân đôi chỉ một câu', () => {
+  const m = mk([q(1), q(2, 2), q(3, 3), q(4, 3)]), v = V(m, P(m, '++++', { r: 4, d: 1 }), P(m, '+-++', { r: 4 })); assert.equal(v.stage, 'end');
+  assert.equal(v.rows[0].score, 100 + 400 + 350 + 350); assert.equal(v.rows[1].score, 100 + 300 + 300); assert.equal(v.rows[0].best, 4); assert.deepEqual(v.rows.map(r => r.rank), [1, 2]); assert.deepEqual(losers(v.rows), ['b']);
+});
+test('người soạn không trả lời câu của mình, không đứt chuỗi', () => {
+  const m = mk([q(1), q(2), { ...q(3), by: 'a' }, q(4)]), v = V(m, P(m, '++.+', { r: 4 }), P(m, '--+-', { r: 4 })); assert.deepEqual(v.turns[2].a, undefined); assert.equal(v.rows[0].score, 350); assert.equal(v.rows[1].score, 200);
+});
+test('bỏ qua người vắng thắng cả khi họ kịp chốt, và không phải chờ họ sẵn sàng', () => {
+  const m = mk([q(1), q(2)]); let v = V(m, P(m, '+', { r: 1, sk: [[0, 'b', 0]] }), P(m, '+')); assert.deepEqual([v.i, v.stage, v.rows[1].score], [1, 'ask', 0]);
+  v = V(m, P(m, '+', { r: 1, sk: [[0, 'b', 1]] }), P(m, '+')); assert.deepEqual([v.i, v.rows[1].score], [1, 100]);
+});
+test('hoà thì chơi câu phụ, phân thắng bại là dừng', () => {
+  const m = mk([q(1), q(2, 3), q(3, 3), q(4, 3)], 1); let v = V(m, P(m, '+', { r: 1 }), P(m, '+', { r: 1 })); assert.deepEqual([v.i, v.stage, v.tie], [1, 'ask', true]);
+  v = V(m, P(m, '++', { r: 2 }), P(m, '+-', { r: 2 })); assert.equal(v.stage, 'end'); assert.deepEqual(v.rows.map(r => r.rank), [1, 2]);
+  v = V(m, P(m, '++++', { r: 4 }), P(m, '++++', { r: 4 })); assert.equal(v.stage, 'end'); assert.deepEqual(v.rows.map(r => r.rank), [1, 1]); assert.deepEqual(losers(v.rows), []);
+});
+test('câu phụ chỉ dành cho người đang dẫn đầu', () => {
+  const p3 = [...ps, { u: 'c', n: 'C', z: 2 }], m = mk([q(1), q(2, 3)], 1, p3), v = view(m, new Map([['a', P(m, '+', { r: 1 })], ['b', P(m, '+', { r: 1 })], ['c', P(m, '-', { r: 1 })]])); assert.deepEqual([v.stage, v.need], ['ask', ['a', 'b']]);
+});
+test('50:50 bỏ đúng 2 câu sai; đáp án trộn đủ 4', () => { const m = mk([...Array(30)].map((_, i) => q(i))); const at = new Set<number>(); for (let i = 0; i < 30; i++) { const h = halved(m, i, 'a'); assert.equal(h.length, 2); assert.ok(!h.includes(right(m, i))); assert.equal(new Set(options(m, i)).size, 4); assert.equal(options(m, i)[right(m, i)], 'đúng' + i); at.add(right(m, i)); } assert.equal(at.size, 4); });
+test('quay thử thách: giống nhau trên mọi máy, lần 2 khác lần 1', () => { const m = mk([q(1)]); assert.equal(dare(m, 'a', 0), ''); assert.ok(m.dares.includes(dare(m, 'a', 1))); assert.notEqual(dare(m, 'a', 1), dare(m, 'a', 2)); });
+test('dựng trận: đủ số câu, khó dần, ưu tiên câu mới, câu đố nhau chia đều', () => {
+  const pool = ['A', 'B', 'C'].flatMap((t, k) => [...Array(30)].map((_, i) => q(k * 100 + i, (i % 3 + 1) as 1, t))), seen = new Set(pool.filter((_, i) => i % 2).map(x => x.id)), own = { a: [q(901), q(902), q(903)], b: [q(911), q(912)] };
+  const m = build({ id: 'x', at: 1, ps, count: 10, topics: [], pool, extra: [], only: false, own, dares: [], seen }); assert.equal(m.base, 14); assert.equal(m.items.length, 17); assert.equal(m.items.filter(i => i.by === 'a').length, 2); assert.equal(m.items.filter(i => i.by === 'b').length, 2);
+  const main = m.items.slice(0, 14).filter(i => !i.by); assert.deepEqual(main.map(i => i.l), [1, 1, 1, 1, 2, 2, 2, 3, 3, 3]); assert.ok(!m.items.some(i => seen.has(i.id))); assert.equal(new Set(m.items.map(i => i.id)).size, 17); assert.ok(m.items.slice(14).every(i => i.l === 3));
+  const one = build({ id: 'x', at: 1, ps, count: 10, topics: ['B'], pool, extra: [], only: false, own: {}, dares: [], seen: new Set() }); assert.ok(one.items.every(i => i.t === 'B')); assert.equal(one.base, 10);
+});

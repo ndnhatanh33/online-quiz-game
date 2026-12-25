@@ -1,0 +1,31 @@
+# Thể thao
+1|Mỗi đội bóng đá có bao nhiêu cầu thủ trên sân?|11|10|9|12|Tính cả thủ môn.
+1|World Cup bóng đá nam tổ chức mấy năm một lần?|4 năm|2 năm|3 năm|5 năm|Giải không diễn ra năm 1942 và 1946 vì chiến tranh.
+1|Biểu tượng Olympic có mấy vòng tròn?|5|4|6|7|Năm vòng tượng trưng cho năm châu lục đoàn kết.
+1|Mỗi đội bóng rổ có mấy người trên sân?|5|6|7|4|Bóng rổ 3x3 là một nội dung thi đấu riêng.
+1|Huyền thoại bóng đá Pelé là người nước nào?|Brazil|Argentina|Bồ Đào Nha|Uruguay|Pelé ba lần vô địch World Cup: 1958, 1962 và 1970.
+1|Mỗi đội bóng chuyền trong nhà có mấy người trên sân?|6|5|7|8|Bóng chuyền bãi biển thì mỗi đội chỉ có 2 người.
+1|Vovinam là môn võ của nước nào?|Việt Nam|Hàn Quốc|Nhật Bản|Trung Quốc|Môn võ do võ sư Nguyễn Lộc sáng lập năm 1938.
+1|Môn vật sumo là của nước nào?|Nhật Bản|Mông Cổ|Hàn Quốc|Trung Quốc|Cấp cao nhất của võ sĩ sumo là yokozuna.
+1|Một trận bóng đá có thời gian thi đấu chính thức bao nhiêu phút?|90|80|100|120|Hai hiệp, mỗi hiệp 45 phút, chưa tính bù giờ.
+1|Lionel Messi khoác áo đội tuyển quốc gia nào?|Argentina|Tây Ban Nha|Brazil|Bồ Đào Nha|Messi cùng Argentina vô địch World Cup 2022.
+2|Olympic hiện đại đầu tiên diễn ra ở thành phố nào?|Athens|Paris|London|Rome|Kỳ Olympic này diễn ra năm 1896.
+2|Nước nào đăng cai World Cup 2022?|Qatar|Nga|Nam Phi|UAE|Đây là World Cup đầu tiên ở Trung Đông.
+2|Đội tuyển nam Việt Nam vô địch AFF Cup lần đầu năm nào?|2008|1998|2014|2018|Lê Công Vinh ghi bàn quyết định vào lưới Thái Lan ở trận chung kết lượt về.
+2|Ai giành huy chương vàng Olympic đầu tiên cho Việt Nam?|Hoàng Xuân Vinh|Trần Hiếu Ngân|Hoàng Anh Tuấn|Nguyễn Thị Ánh Viên|Anh giành huy chương vàng bắn súng tại Rio 2016.
+2|Quãng đường chạy marathon dài bao nhiêu?|42,195 km|40 km|45,5 km|21,1 km|21,1 km là bán marathon.
+2|Giải quần vợt Wimbledon thi đấu trên mặt sân nào?|Cỏ|Đất nện|Cứng|Thảm|Roland Garros là giải Grand Slam trên sân đất nện.
+2|Tay vợt nào được gọi là "Vua đất nện"?|Rafael Nadal|Roger Federer|Novak Djokovic|Andy Murray|Nadal vô địch Roland Garros 14 lần.
+2|Đội nào vô địch World Cup 2018?|Pháp|Croatia|Đức|Bỉ|Pháp thắng Croatia 4-2 trong trận chung kết tại Moskva.
+2|Michael Phelps là huyền thoại môn nào?|Bơi lội|Điền kinh|Thể dục dụng cụ|Quyền Anh|Anh giành tổng cộng 28 huy chương Olympic, trong đó 23 huy chương vàng.
+2|Trận "El Clásico" là cuộc đối đầu giữa hai đội nào?|Real Madrid và Barcelona|AC Milan và Inter|MU và Liverpool|Atlético và Real Madrid|Trận giữa hai đội thành Milan gọi là Derby della Madonnina.
+3|World Cup đầu tiên năm 1930 tổ chức ở nước nào?|Uruguay|Brazil|Ý|Pháp|Chủ nhà Uruguay cũng là đội vô địch.
+3|Ai ghi 13 bàn trong một kỳ World Cup?|Just Fontaine|Gerd Müller|Pelé|Ronaldo (Brazil)|Cầu thủ người Pháp lập kỷ lục này tại World Cup 1958.
+3|Vành rổ bóng rổ cao bao nhiêu so với mặt sân?|3,05 m|2,85 m|3,25 m|3,5 m|Tương đương 10 feet.
+3|Lưới bóng chuyền nam cao bao nhiêu?|2,43 m|2,24 m|2,55 m|2,35 m|Lưới của nữ cao 2,24 m.
+3|Ai giành huy chương Olympic đầu tiên cho thể thao Việt Nam?|Trần Hiếu Ngân|Hoàng Anh Tuấn|Hoàng Xuân Vinh|Lê Văn Công|Chị giành huy chương bạc taekwondo tại Sydney 2000.
+3|Tên khai sinh của Muhammad Ali là gì?|Cassius Clay|Joe Frazier|George Foreman|Sonny Liston|Ông đổi tên năm 1964 sau khi theo đạo Hồi. Ba cái tên còn lại là các đối thủ của ông.
+3|Olympic mùa hè 1980 diễn ra ở thành phố nào?|Moskva|Los Angeles|Montreal|Munich|Nhiều nước, dẫn đầu là Mỹ, đã tẩy chay kỳ Olympic này.
+3|Ai là người khởi xướng Olympic hiện đại?|Pierre de Coubertin|Jules Rimet|Juan Antonio Samaranch|Jesse Owens|Jules Rimet là người khởi xướng World Cup bóng đá.
+3|Michael Jordan giành cả 6 chức vô địch NBA cùng đội nào?|Chicago Bulls|Los Angeles Lakers|Boston Celtics|Washington Wizards|Các năm 1991-1993 và 1996-1998.
+3|Hoàng Xuân Vinh giành huy chương vàng Olympic 2016 ở nội dung nào?|10 m súng ngắn hơi nam|50 m súng ngắn nam|10 m súng trường hơi nam|25 m súng ngắn bắn nhanh|Anh còn giành thêm huy chương bạc ở nội dung 50 m súng ngắn.

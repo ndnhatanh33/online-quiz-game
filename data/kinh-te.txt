@@ -1,0 +1,31 @@
+# Kinh tế
+1|Đơn vị tiền tệ của Nhật Bản là gì?|Yên|Won|Nhân dân tệ|Baht|Won của Hàn Quốc, nhân dân tệ của Trung Quốc, baht của Thái Lan.
+1|Đơn vị tiền tệ của Hàn Quốc là gì?|Won|Yên|Đô la|Ringgit|Ringgit là tiền của Malaysia.
+1|Máy ATM dùng chủ yếu để làm gì?|Rút tiền|Gọi điện|In ảnh|Mua vé số|ATM là viết tắt của Automated Teller Machine, máy giao dịch tự động.
+1|Phố Wall, trung tâm tài chính của Mỹ, nằm ở thành phố nào?|New York|Chicago|Boston|Los Angeles|Sở giao dịch chứng khoán New York nằm ngay tại đây.
+1|Gửi 100 triệu, lãi suất 6% một năm, sau một năm được bao nhiêu tiền lãi?|6 triệu|600 nghìn|60 triệu|16 triệu|100 triệu x 6% = 6 triệu.
+1|Hãng xe Toyota là của nước nào?|Nhật Bản|Hàn Quốc|Đức|Mỹ|Toyota có trụ sở tại thành phố cùng tên ở tỉnh Aichi.
+1|Tập đoàn Samsung là của nước nào?|Hàn Quốc|Nhật Bản|Trung Quốc|Singapore|Samsung thành lập năm 1938, ban đầu là công ty buôn bán thực phẩm.
+1|Giá cả hàng hóa nhìn chung tăng liên tục gọi là gì?|Lạm phát|Giảm phát|Phá sản|Thặng dư|Khi lạm phát, cùng một số tiền mua được ít hàng hơn.
+1|Món hàng 200 nghìn được giảm 25%, giá còn bao nhiêu?|150 nghìn|175 nghìn|160 nghìn|125 nghìn|25% của 200 nghìn là 50 nghìn.
+1|Đồng tiền chung của nhiều nước châu Âu là gì?|Euro|Đô la|Bảng|Franc|Euro bắt đầu lưu hành tiền giấy và tiền xu từ năm 2002.
+2|GDP là viết tắt của chỉ số nào?|Tổng sản phẩm quốc nội|Tổng thu nhập cá nhân|Chỉ số giá tiêu dùng|Tổng nợ công|Chỉ số giá tiêu dùng viết tắt là CPI.
+2|Công cuộc Đổi mới ở Việt Nam bắt đầu từ năm nào?|1986|1975|1991|1995|Đường lối Đổi mới được thông qua tại Đại hội VI của Đảng.
+2|Việt Nam trở thành thành viên chính thức của WTO năm nào?|2007|1995|2000|2010|Việt Nam là thành viên thứ 150, từ ngày 11/1/2007.
+2|Bill Gates cùng ai sáng lập Microsoft?|Paul Allen|Steve Jobs|Steve Ballmer|Larry Page|Hai người bạn học lập công ty năm 1975.
+2|Hãng nội thất IKEA ra đời ở nước nào?|Thụy Điển|Đan Mạch|Na Uy|Hà Lan|Ingvar Kamprad lập IKEA năm 1943 khi mới 17 tuổi.
+2|Nokia là công ty của nước nào?|Phần Lan|Thụy Điển|Nhật Bản|Đức|Nokia khởi đầu là một nhà máy bột giấy năm 1865.
+2|Ai sáng lập Amazon?|Jeff Bezos|Elon Musk|Jack Ma|Mark Zuckerberg|Amazon ban đầu chỉ bán sách qua mạng.
+2|Thuế VAT là thuế gì?|Thuế giá trị gia tăng|Thuế thu nhập cá nhân|Thuế nhập khẩu|Thuế môn bài|VAT là Value Added Tax, người tiêu dùng cuối cùng là người chịu thuế.
+2|Người nắm giữ cổ phiếu của một công ty gọi là gì?|Cổ đông|Chủ nợ|Kiểm toán|Môi giới|Cổ phiếu xác nhận quyền sở hữu một phần công ty. Chủ nợ thì nắm trái phiếu.
+2|Đơn vị tiền tệ của Thái Lan là gì?|Baht|Kip|Riel|Rupiah|Kip của Lào, riel của Campuchia, rupiah của Indonesia.
+3|Ai là tác giả cuốn Của cải của các dân tộc (1776)?|Adam Smith|Karl Marx|John Maynard Keynes|David Ricardo|Ông nổi tiếng với hình ảnh "bàn tay vô hình" của thị trường.
+3|Nikkei 225 là chỉ số chứng khoán của nước nào?|Nhật Bản|Hàn Quốc|Trung Quốc|Singapore|Chỉ số theo dõi 225 công ty trên sàn Tokyo.
+3|Cuộc Đại khủng hoảng kinh tế thế giới bắt đầu từ năm nào?|1929|1914|1939|1945|Mở đầu là vụ sụp đổ của thị trường chứng khoán Mỹ tháng 10/1929.
+3|Số lượng Bitcoin tối đa có thể tồn tại là bao nhiêu?|21 triệu|18 triệu|100 triệu|Không giới hạn|Giới hạn này nằm trong thiết kế ban đầu của Satoshi Nakamoto.
+3|Trụ sở của Quỹ Tiền tệ Quốc tế (IMF) đặt ở đâu?|Washington D.C.|New York|Geneva|London|Ngân hàng Thế giới cũng đặt trụ sở tại đây.
+3|"Hội chứng hoa tulip", bong bóng tài chính thế kỷ 17, xảy ra ở nước nào?|Hà Lan|Anh|Pháp|Thổ Nhĩ Kỳ|Có lúc một củ tulip hiếm được trả giá ngang một căn nhà.
+3|Theo quy tắc 72, lãi kép 8% một năm thì khoảng bao lâu tiền gấp đôi?|9 năm|12 năm|6 năm|15 năm|Lấy 72 chia cho lãi suất: 72 / 8 = 9.
+3|Tổ chức OPEC tập hợp các nước xuất khẩu mặt hàng gì?|Dầu mỏ|Cà phê|Gạo|Vàng|OPEC được thành lập tại Baghdad năm 1960.
+3|IPO là thuật ngữ chỉ việc gì?|Phát hành cổ phiếu ra công chúng lần đầu|Sáp nhập hai công ty|Tuyên bố phá sản|Chia cổ tức|IPO là Initial Public Offering.
+3|Đơn vị tiền tệ của Thụy Sĩ là gì?|Franc|Euro|Krona|Mark|Thụy Sĩ không thuộc Liên minh châu Âu và giữ đồng tiền riêng.

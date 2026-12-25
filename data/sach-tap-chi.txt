@@ -1,0 +1,31 @@
+# Sách & tạp chí
+1|Ai là tác giả Truyện Kiều?|Nguyễn Du|Nguyễn Trãi|Hồ Xuân Hương|Nguyễn Khuyến|Tên gốc của tác phẩm là Đoạn trường tân thanh.
+1|Ai là tác giả Dế Mèn phiêu lưu ký?|Tô Hoài|Nam Cao|Nguyễn Nhật Ánh|Võ Quảng|Tác phẩm ra đời năm 1941.
+1|Ai viết bộ truyện Harry Potter?|J. K. Rowling|J. R. R. Tolkien|C. S. Lewis|Roald Dahl|Tolkien viết Chúa tể những chiếc nhẫn, C. S. Lewis viết Biên niên sử Narnia.
+1|Sherlock Holmes làm nghề gì?|Thám tử|Bác sĩ|Luật sư|Nhà báo|Bác sĩ là nghề của người bạn thân, Watson.
+1|Trong truyện Tấm Cám, Tấm bước ra từ quả gì?|Quả thị|Quả bưởi|Quả na|Quả dưa|"Thị ơi thị rụng bị bà..."
+1|Ai viết Romeo và Juliet?|William Shakespeare|Victor Hugo|Charles Dickens|Molière|Câu chuyện diễn ra ở thành phố Verona, nước Ý.
+1|Tôn Ngộ Không là nhân vật trong tác phẩm nào?|Tây du ký|Thủy hử|Tam quốc diễn nghĩa|Hồng lâu mộng|Đây là bốn tác phẩm lớn của văn học cổ điển Trung Quốc.
+1|Ai là tác giả Cô bé bán diêm?|Hans Christian Andersen|Anh em Grimm|Charles Perrault|Aesop|Andersen là nhà văn Đan Mạch.
+1|Mũi của Pinocchio dài ra khi nào?|Khi nói dối|Khi khóc|Khi ngủ|Khi đói|Tác giả là nhà văn Ý Carlo Collodi.
+1|Mai An Tiêm gắn với sự tích loại quả nào?|Dưa hấu|Dừa|Xoài|Mít|Ông thả dưa trôi biển để người đất liền biết mình còn sống.
+2|Xuân Tóc Đỏ là nhân vật trong tác phẩm nào?|Số đỏ|Giông tố|Tắt đèn|Bước đường cùng|Số đỏ là tiểu thuyết trào phúng của Vũ Trọng Phụng.
+2|Chị Dậu là nhân vật trong tác phẩm nào?|Tắt đèn|Chí Phèo|Vợ nhặt|Đời thừa|Tắt đèn là tiểu thuyết của Ngô Tất Tố.
+2|Cho tôi xin một vé đi tuổi thơ là sách của ai?|Nguyễn Nhật Ánh|Tô Hoài|Nguyễn Ngọc Tư|Phan Thị Vàng Anh|Sách nhận Giải thưởng Văn học ASEAN.
+2|Ai là tác giả Nhà giả kim?|Paulo Coelho|Gabriel García Márquez|Haruki Murakami|Dan Brown|Paulo Coelho là nhà văn Brazil.
+2|Ai là tác giả Ông già và biển cả?|Ernest Hemingway|Mark Twain|Jack London|John Steinbeck|Tác phẩm giúp ông đoạt giải Pulitzer năm 1953.
+2|Ai là tác giả Truyện Lục Vân Tiên?|Nguyễn Đình Chiểu|Nguyễn Du|Phan Văn Trị|Trương Vĩnh Ký|Ông bị mù nhưng vẫn làm thơ, dạy học và bốc thuốc.
+2|Ai là tác giả Đắc nhân tâm?|Dale Carnegie|Napoleon Hill|Stephen Covey|Robert Kiyosaki|Kiyosaki là tác giả Cha giàu, cha nghèo.
+2|Ai là tác giả Hoàng tử bé?|Antoine de Saint-Exupéry|Jules Verne|Alexandre Dumas|Albert Camus|Ông vừa là nhà văn vừa là phi công.
+2|Jean Valjean là nhân vật chính trong tác phẩm nào?|Những người khốn khổ|Nhà thờ Đức Bà Paris|Ba chàng lính ngự lâm|Bá tước Monte Cristo|Tác giả là Victor Hugo. Hai cuốn sau là của Alexandre Dumas.
+2|Truyện ngắn Vợ nhặt là của nhà văn nào?|Kim Lân|Nam Cao|Thạch Lam|Nguyễn Công Hoan|Truyện lấy bối cảnh nạn đói năm 1945.
+3|Tạp chí nào nổi tiếng với bìa có viền vàng?|National Geographic|Time|Forbes|Vogue|Bìa của Time có viền đỏ.
+3|Tạp chí nào bình chọn "Nhân vật của năm" từ năm 1927?|Time|Life|Newsweek|The Economist|Người đầu tiên được chọn là phi công Charles Lindbergh.
+3|Nỗi buồn chiến tranh là tiểu thuyết của ai?|Bảo Ninh|Nguyễn Minh Châu|Chu Lai|Lê Lựu|Sách từng ra mắt với tên Thân phận của tình yêu.
+3|Tờ báo tiếng Việt bằng chữ quốc ngữ đầu tiên là tờ nào?|Gia Định báo|Nông cổ mín đàm|Nam Phong|Phụ nữ tân văn|Tờ báo ra số đầu năm 1865.
+3|Ai là tác giả Đôn Ki-hô-tê?|Miguel de Cervantes|Lope de Vega|Dante Alighieri|Boccaccio|Phần đầu xuất bản năm 1605.
+3|Ai là tác giả Trăm năm cô đơn?|Gabriel García Márquez|Mario Vargas Llosa|Jorge Luis Borges|Pablo Neruda|Truyện kể về dòng họ Buendía ở làng Macondo.
+3|Ai là tác giả tiểu thuyết 1984?|George Orwell|Aldous Huxley|Ray Bradbury|H. G. Wells|Orwell cũng là tác giả Trại súc vật.
+3|Truyện Kiều có bao nhiêu câu thơ?|3.254|2.254|1.254|4.254|Viết theo thể lục bát.
+3|Truyền kỳ mạn lục là tác phẩm của ai?|Nguyễn Dữ|Lê Thánh Tông|Ngô Sĩ Liên|Đoàn Thị Điểm|Chuyện người con gái Nam Xương nằm trong tập truyện này.
+3|Ai là tác giả Giết con chim nhại?|Harper Lee|Toni Morrison|Sylvia Plath|Virginia Woolf|Sách đoạt giải Pulitzer năm 1961.

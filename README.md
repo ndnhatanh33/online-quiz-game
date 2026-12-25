@@ -1,1 +1,62 @@
-# online-quiz-game
+# Trở thành Tỷ phú
+
+Game đố vui chạy trên trình duyệt cho 2 đến 8 người, chơi trên điện thoại hoặc máy tính. Có sẵn 300 câu hỏi thuộc 10 chủ đề. Người chơi không cần tài khoản.
+
+## Cách chơi
+
+1. Mở trang, nhập tên và chọn con giáp.
+2. Bấm nút mã QR để mời: quét mã hoặc gửi link phòng.
+3. Chủ phòng chọn chủ đề, số câu (10, 15 hoặc 20) rồi bấm **Cất cánh**. Khách vào sau khi trận bắt đầu thì chỉ xem.
+4. Chọn đáp án rồi **nhấn giữ** nút ở giữa để chốt. Không giới hạn thời gian. Đủ người chốt mới lật đáp án.
+5. Tất cả bấm **Tiếp** để sang câu sau.
+
+| Trường hợp | Tiền |
+|---|---|
+| Đúng câu dễ / vừa / khó | 100 / 200 / 300 triệu |
+| Đúng từ câu thứ 3 liên tiếp | Thêm 50 triệu mỗi câu |
+| Đúng câu do người khác đố | 200 triệu |
+| Hoà điểm cao nhất | Tối đa 3 câu phụ, vẫn hoà thì đồng hạng nhất |
+
+- **50:50** và **x2**: mỗi loại dùng 1 lần mỗi trận, bấm trước khi chốt.
+- **Đố nhau**: mỗi người soạn tối đa 5 câu. Người soạn không trả lời câu của mình.
+- **Thử thách**: người thua quay ngẫu nhiên, được đổi 1 lần.
+- Ai mất kết nối quá 30 giây thì người còn lại có nút **Bỏ qua**. Mở lại link phòng trên cùng máy, cùng trình duyệt thì chơi tiếp với điểm cũ.
+
+## Thêm câu hỏi
+
+**Dùng riêng trên máy bạn:** ở phòng chờ, chủ phòng bấm **Excel**, rồi dán ô copy từ Excel hoặc chọn file `.xlsx`. Có link tải file mẫu ngay trong đó.
+
+**Dùng cho mọi người:** sửa file trong thư mục `data/`. Mỗi câu một dòng, 7 phần cách nhau bằng dấu `|`:
+
+```
+độ khó|câu hỏi|đáp án đúng|đáp án sai|đáp án sai|đáp án sai|giải thích
+```
+
+Độ khó: 1 là dễ, 2 là vừa, 3 là khó. Game tự trộn thứ tự đáp án. Nếu có dòng sai định dạng hoặc trùng câu, bước deploy sẽ dừng và báo lỗi, bản đang chạy giữ nguyên.
+
+## Đưa lên GitHub Pages
+
+1. Vào repo > **Settings** > **Pages** > **Build and deployment** > **Source** > chọn **GitHub Actions**.
+2. Merge code vào nhánh `main`.
+3. Vào tab **Actions**, chờ workflow **Đưa game lên GitHub Pages** xong. Link game hiện trong bước `deploy`.
+
+## Giới hạn
+
+- Các máy tìm nhau qua 3 server MQTT công cộng miễn phí, rồi nối thẳng bằng WebRTC. Không nối thẳng được thì đi tiếp qua MQTT. Các server này không cam kết luôn hoạt động.
+- Dữ liệu phòng được mã hoá bằng mã trong link. Ai có link đều vào được phòng.
+- Đáp án nằm trong mã nguồn của trang, nên người cố tình vẫn xem trước được.
+
+## Chạy trên máy
+
+Cần Node.js 22 trở lên.
+
+| Lệnh | Tác dụng |
+|---|---|
+| `npm ci` | Cài thư viện |
+| `npm run dev` | Chạy thử tại chỗ |
+| `npm test` | Kiểm tra luật chơi, đồng bộ, nhập Excel |
+| `npm run questions` | Kiểm tra bộ câu hỏi |
+| `npm run e2e` | Chơi thử bằng trình duyệt tự động (cần Playwright) |
+| `npm run build` | Tạo bản phát hành trong `dist/` |
+
+GSAP dùng giấy phép miễn phí riêng của hãng, không phải MIT.
