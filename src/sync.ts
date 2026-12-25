@@ -28,7 +28,7 @@ export function okMatch(v: unknown): Match | null {
 }
 function okPlay(v: unknown): Play {
   const o = obj(v), p = newPlay(); if (!o) return p; for (const [k, x] of Object.entries(obj(o.a) ?? {}).slice(0, 40)) { const i = Number(k); if (Number.isInteger(i) && i >= 0 && i < 40 && Number.isInteger(x) && x >= 0 && x < 4) p.a[i] = x; }
-  p.r = int(o.r, 0, 40); p.sk = arr(o.sk).slice(0, 400).filter(s => Array.isArray(s) && Number.isInteger(s[0]) && idOf(s[1]) && (s[2] === 0 || s[2] === 1 || s[2] === 2)).map(s => [s[0], s[1], s[2]]); p.n = [int(arr(o.n)[0], -1, 40), int(arr(o.n)[1], 0, NUDGES)]; p.f = int(o.f, -1, 40); p.d = int(o.d, -1, 40); p.sp = int(o.sp, 0, 2); return p;
+  p.r = int(o.r, 0, 40); p.sk = arr(o.sk).slice(0, 400).filter(s => Array.isArray(s) && Number.isInteger(s[0]) && idOf(s[1]) && (s[2] === 0 || s[2] === 1 || s[2] === 2)).map(s => [s[0], s[1], s[2]]); p.n = [int(arr(o.n)[0], -1, 40), int(arr(o.n)[1], 0, NUDGES)]; p.f = int(o.f, -1, 40); p.d = int(o.d, -1, 40); p.sp = int(o.sp, 0, 2); for (const [k, x] of Object.entries(obj(o.ms) ?? {}).slice(0, 40)) { const i = Number(k); if (Number.isInteger(i) && i >= 0 && i < 40 && Number.isFinite(x)) p.ms[i] = int(x, 0, 10 * LIMIT); } return p;
 }
 export const okCfg = (v: unknown): Cfg => { const o = obj(v); return { t: [...new Set(arr(o?.t).filter(i => Number.isInteger(i) && i >= 0 && i < TOPICS.length))], c: COUNTS.includes(o?.c) ? o!.c : COUNTS[0], ...(o?.g === 1 ? { g: 1 } : {}), ...([0, 1, 2].includes(o?.d) ? { d: o!.d } : {}) }; };
 export function okState(v: unknown): State | null {
@@ -116,7 +116,7 @@ export class Game {
     const b = this.both(); if (!b) this.hold = 0; else if (!this.hold) this.hold = now; else if (now - this.hold >= HOLD[b]) { const e = this.me.e; this.hold = 0; if (this.alone && b === 'pow' && !e.kp) e.kp = e.h; else e.f[b] = 1; e.h = ''; this.touch(); }
   }
   close() { if (this.run) { this.me.x = this.run.at; this.run = null; this.touch(); this.tick(); } if (this.match) { this.me.x = this.match.at; this.match = null; this.touch(); this.tick(); } }
-  answer(pick: number, dbl: boolean) { const v = this.view(), p = this.me.p; if (v?.stage !== 'ask' || !v.wait.includes(this.me.u) || pick < 0 || pick > 3) return false; p.a[v.i] = pick; if (dbl && p.d < 0 && !v.tie) p.d = v.i; this.touch(); this.tick(); return true; }
+  answer(pick: number, dbl: boolean) { const v = this.view(), p = this.me.p; if (v?.stage !== 'ask' || !v.wait.includes(this.me.u) || pick < 0 || pick > 3) return false; p.a[v.i] = pick; p.ms[v.i] = this.clk.at ? Math.max(0, this.now - this.clk.at) : LIMIT; if (dbl && p.d < 0 && !v.tie) p.d = v.i; this.touch(); this.tick(); return true; }
   half() { const v = this.view(); if (v?.stage !== 'ask' || v.tie || !v.wait.includes(this.me.u) || this.me.p.f >= 0) return; this.me.p.f = v.i; this.touch(); this.tick(); }
   /* Đồng hồ: mỗi máy tự đếm từ lúc câu hiện ra trên máy mình, không so giờ giữa các máy. Ai chưa chốt thì chính máy người đó tự tuyên hết giờ. */
   /** Câu này đã nhắc mấy lần. */

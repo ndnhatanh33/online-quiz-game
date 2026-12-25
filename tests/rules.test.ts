@@ -47,3 +47,7 @@ test('bị nhắc đủ lần mà không chốt: tiền về người kia nếu 
   assert.equal(V(m, P(m, '+', { d: 0, sk: [[0, 'b', 2]] }), P(m, '')).turns[0].a.got, 300, 'x2 chỉ nhân phần của mình');
   const p3 = [...ps, { u: 'c', n: 'C', z: 2 }], t = mk([q(1)], 1, p3), v = view(t, new Map([['a', P(t, '+', { sk: [[0, 'c', 2]] })], ['b', P(t, '+')], ['c', P(t, '')]])); assert.equal(v.turns[0].a.got, 100, 'từ 3 người không chuyển tiền');
 });
+test('ai đúng và nhanh hơn thì được thêm tiền', () => {
+  const m = mk([q(1), q(2)]), at = (s: string, ms: number) => ({ ...P(m, s), ms: { 0: ms } }); let v = V(m, at('+', 3000), at('+', 5000)); assert.deepEqual(v.rows.map(r => r.score), [150, 100]); assert.ok(v.turns[0].a.fast && !v.turns[0].b.fast);
+  v = V(m, at('-', 1000), at('+', 9000)); assert.deepEqual(v.rows.map(r => r.score), [0, 150]); v = V(m, at('+', 4000), at('+', 4000)); assert.deepEqual(v.rows.map(r => r.score), [150, 150]); v = V(m, at('-', 1), at('-', 2)); assert.deepEqual(v.rows.map(r => r.score), [0, 0]);
+});

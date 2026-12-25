@@ -21,6 +21,7 @@ Trong game có mục **Luật chơi** ở màn hình đầu và trong menu.
 |---|---|
 | Đúng câu dễ / vừa / khó | 100 / 200 / 300 triệu |
 | Đúng từ câu thứ 3 liên tiếp | Thêm 50 triệu mỗi câu |
+| Đúng và nhanh nhất trong câu | Thêm 50 triệu |
 | Đúng câu do người khác đố | 200 triệu |
 | Hoà điểm cao nhất | Tối đa 3 câu phụ, vẫn hoà thì đồng hạng nhất |
 
