@@ -1,6 +1,6 @@
 // Thoát tàu bản 3D: dựng phòng từ chính tranh của bản 2D (escape-art.ts), nhân vật đi lại tự do, nhìn từ sau lưng.
 // File này chỉ lo hình và di chuyển; chạm vào vật thì gọi lại escape-ui.ts xử lý như bản 2D.
-import * as THREE from 'three'; import type { Shot } from './escape-art.ts'; import { TONE } from './escape-art.ts'; import { Z } from './zoo.ts';
+import * as THREE from 'three'; import type { Shot } from './escape-art.ts'; import { TONE } from './escape-art.ts'; import { pet, type Pet } from './zoo-3d.ts';
 const S = 28, SIDE = 360 / S + 2.2, HALF = SIDE / 2, TALL = 12.4, FLOOR = 372, BODY = .75, SPEED = 7.5, REACH = 2.6, px = (n: number) => n / S;
 /** Khối thật đứng sau mỗi tranh: x, y, rộng, cao theo toạ độ tranh, độ dày, màu. */
 type Solid = [x: number, y: number, w: number, h: number, d: number, c: string];
@@ -23,17 +23,6 @@ function texture(svg: string, w: number, h: number, zoom = 2.5) { const c = docu
 const crop = (x: number, y: number, w: number, h: number, art: string) => `<svg viewBox="${x} ${y} ${w} ${h}">${art}</svg>`;
 const lamb = (c: string, more: THREE.MeshLambertMaterialParameters = {}) => new THREE.MeshLambertMaterial({ color: c, ...more });
 
-/** Con giáp: thân tròn, đầu cắt theo hình mặt và có bề dày nên nhìn từ sau vẫn nhận ra. */
-function animal(z: number) {
-  const g = new THREE.Group(), c = Z[z][1], face = texture(`<svg viewBox="0 0 100 100">${Z[z][2]}</svg>`, 100, 100, 3), add = (geo: THREE.BufferGeometry, m: THREE.Material, x: number, y: number, k: number) => { const s = new THREE.Mesh(geo, m); s.position.set(x, y, k); g.add(s); return s; }, suit = lamb(c), dark = lamb('#17233f');
-  add(new THREE.CapsuleGeometry(.52, .55, 4, 14), suit, 0, 1.15, 0); add(new THREE.BoxGeometry(.62, .72, .34), lamb('#d7e3f4'), 0, 1.3, .52).name = 'pack'; add(new THREE.BoxGeometry(.4, .1, .06), lamb('#ff6a55'), 0, 1.42, .71);
-  const legs = [-.24, .24].map(x => add(new THREE.CapsuleGeometry(.17, .3, 3, 8), dark, x, .34, 0)), arms = [-.62, .62].map(x => add(new THREE.CapsuleGeometry(.14, .42, 3, 8), suit, x, 1.25, 0)); const head = new THREE.Group(); head.position.y = 2.42; g.add(head);
-  const quad = new THREE.PlaneGeometry(1.75, 1.75), back = new THREE.MeshBasicMaterial({ map: face, alphaTest: .5, color: '#7d8aa0', side: THREE.DoubleSide }); for (let i = 0; i < 20; i++) { const m = new THREE.Mesh(quad, back); m.position.z = -.26 + i * .027; head.add(m); }
-  const front = new THREE.Mesh(quad, new THREE.MeshBasicMaterial({ map: face, alphaTest: .4 })); front.rotation.y = Math.PI; front.position.z = -.28; head.add(front); const hind = new THREE.Mesh(quad, new THREE.MeshBasicMaterial({ map: face, alphaTest: .4, color: '#c3cbd8' })); hind.position.z = .28; head.add(hind);
-  // sau gáy không có mắt mũi: phủ một mảng tròn cùng màu mũ bay
-  const cap = new THREE.Mesh(new THREE.SphereGeometry(.56, 18, 12), suit); cap.scale.set(1, 1, .32); cap.position.z = .26; head.add(cap); const shade = new THREE.Mesh(new THREE.CircleGeometry(.72, 24), new THREE.MeshBasicMaterial({ color: '#000', transparent: true, opacity: .28, depthWrite: false })); shade.rotation.x = -Math.PI / 2; shade.position.y = .02; g.add(shade);
-  let t = 0; return { g, walk(dt: number, v: number) { t += dt * (v > .1 ? 11 : 2.4); const a = v > .1 ? Math.sin(t) * .75 : 0; legs[0].rotation.x = a; legs[1].rotation.x = -a; arms[0].rotation.x = -a * .8; arms[1].rotation.x = a * .8; head.position.y = 2.42 + Math.abs(Math.sin(t)) * (v > .1 ? .09 : .025); head.rotation.z = v > .1 ? Math.sin(t) * .04 : 0; } };
-}
 const free = (o: THREE.Object3D) => o.traverse(m => { const x = m as THREE.Mesh; x.geometry?.dispose(); for (const k of [x.material].flat()) if (k) { (k as THREE.MeshBasicMaterial).map?.dispose(); k.dispose(); } });
 
 export function create(box: HTMLElement, hooks: Hooks) {
@@ -43,7 +32,7 @@ export function create(box: HTMLElement, hooks: Hooks) {
   const dots = new Float32Array(900); for (let i = 0; i < 300; i++) { const a = i * 2.39996, y = 1 - i / 150, r = Math.sqrt(1 - y * y); dots.set([Math.cos(a) * r * 110, y * 110, Math.sin(a) * r * 110], i * 3); } const far = new THREE.BufferGeometry(); far.setAttribute('position', new THREE.BufferAttribute(dots, 3)); scene.add(new THREE.Points(far, new THREE.PointsMaterial({ color: '#cfe4ff', size: 2, sizeAttenuation: false })));
   const mark = new THREE.Mesh(new THREE.ConeGeometry(.24, .5, 4), new THREE.MeshBasicMaterial({ color: '#ffcb3d' })); mark.rotation.x = Math.PI; mark.visible = false; scene.add(mark); const spot = new THREE.Mesh(new THREE.RingGeometry(.35, .5, 24), new THREE.MeshBasicMaterial({ color: '#ffcb3d', transparent: true, opacity: .8 })); spot.rotation.x = -Math.PI / 2; spot.position.y = .04; spot.visible = false; scene.add(spot);
 
-  let room: THREE.Group | null = null, walls: THREE.Group[] = [], things: Thing[] = [], blocks: [x0: number, z0: number, x1: number, z1: number][] = [], glow: THREE.Mesh[] = [], key = '', arts = new Map<string, { sig: string; set: (art: string) => void }>(), me: ReturnType<typeof animal> | null = null, meZ = -1, mate: ReturnType<typeof animal> | null = null, mateZ = -1, look: Look | null = null;
+  let room: THREE.Group | null = null, walls: THREE.Group[] = [], things: Thing[] = [], blocks: [x0: number, z0: number, x1: number, z1: number][] = [], glow: THREE.Mesh[] = [], key = '', arts = new Map<string, { sig: string; set: (art: string) => void }>(), me: Pet | null = null, meZ = -1, mate: Pet | null = null, mateZ = -1, look: Look | null = null;
   const pos = new THREE.Vector3(), to = { x: 0, z: 0, r: 0 }; let rot = 0, yaw = 0, face = NaN, pitch = .36, run = 0, live = false, raf = 0, last = 0, near: Thing | null = null, goal: { x: number; z: number; o?: Thing; stuck: number } | null = null, stick = { x: 0, y: 0 }, sent = '', sentAt = 0, seen = -1, frames = 0, since = 0; const keys = new Set<string>();
 
   /* ---------- Dựng phòng ---------- */
@@ -112,7 +101,7 @@ export function create(box: HTMLElement, hooks: Hooks) {
   return {
     set(l: Look) {
       const k = l.id + l.st + l.side; look = l; if (k !== key) { key = k; build(l); } else l.shots.forEach((x, i) => { for (const [id, art] of [['deco' + i, x.deco.replace(/<g class="uv">.*?<\/g>/g, '')], ...x.objs.map(o => [o.o, o.art])]) { const a = arts.get(id); if (a && a.sig !== art) { a.sig = art; a.set(art); } } });
-      if (meZ !== l.me) { if (me) { scene.remove(me.g); free(me.g); } meZ = l.me; me = animal(l.me); scene.add(me.g); me.g.position.copy(pos); } const m = l.mate; if (mateZ !== (m?.z ?? -1)) { if (mate) { scene.remove(mate.g); free(mate.g); } mateZ = m?.z ?? -1; mate = m ? animal(m.z) : null; if (mate) { mate.g.position.set(2, 0, 2.5); scene.add(mate.g); } }
+      if (meZ !== l.me) { if (me) { scene.remove(me.g); free(me.g); } meZ = l.me; me = pet(l.me); scene.add(me.g); me.g.position.copy(pos); } const m = l.mate; if (mateZ !== (m?.z ?? -1)) { if (mate) { scene.remove(mate.g); free(mate.g); } mateZ = m?.z ?? -1; mate = m ? pet(m.z) : null; if (mate) { mate.g.position.set(2, 0, 2.5); scene.add(mate.g); } }
       if (m) { if (m.xy) { to.x = m.xy[0] / 100; to.z = m.xy[1] / 100; to.r = m.xy[2] / 100; } else { const w = l.shots.length === 2 ? m.v + 1 : m.v; to.x = [-2.6, 1.6, 2.6][w] ?? 0; to.z = [1, -2.4, 1][w] ?? 0; to.r = [Math.PI / 2, 0, -Math.PI / 2][w] ?? 0; } $('.tag3').textContent = m.n; }
       sky.intensity = l.off ? 1.5 : 3.2; sun.intensity = l.off ? .3 : 1.3; red.intensity = l.off ? 26 : 0;
     },
