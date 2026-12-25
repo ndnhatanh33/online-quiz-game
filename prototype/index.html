@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8">
+<title>Đố Nhau: xem thử giao diện</title>
+<meta name="claude:search" content="Bản xem thử giao diện của một game đố vui tiếng Việt cho hai người trở lên, gần giống Ai là triệu phú. Bấm qua bốn màn: sảnh chờ, trả lời câu hỏi, lật đáp án có emoji và chat, kết quả có quay thử thách. Nền đỏ sơn mài, chữ vàng, thẻ câu hỏi màu vỏ trứng. Dữ liệu mẫu, chưa kết nối thật.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Phudu:wght@500;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:dark;--red:#a81f1a;--deep:#6f110f;--ink:#2a0d0a;--gold:#f2bd4b;--egg:#fbf0d9;--egg2:#efdcb6;--jade:#1f7a5c;--soft:#f3cfa8}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--red);color:var(--egg);font:500 16px/1.5 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip;min-height:100vh}
+button,input{font:inherit;color:inherit}button{cursor:pointer;border:0;min-height:44px;border-radius:12px;background:none}
+button:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+h1,h2,.big{font-family:Phudu,"Be Vietnam Pro",sans-serif;font-weight:800;line-height:1.08;margin:0;text-wrap:balance}
+p{margin:0}
+.demo{background:var(--ink);padding:8px 12px}.demo div{max-width:1040px;margin:auto;display:flex;gap:4px;align-items:center;flex-wrap:wrap}
+.demo span{font-size:13px;color:var(--soft);margin-right:auto;padding-right:8px}.demo button{font-size:14px;padding:0 12px}@media(max-width:600px){.demo span{width:100%}.demo button{flex:1;padding:0 4px}}.demo button[aria-current=true]{background:var(--gold);color:var(--ink);font-weight:700}
+main{max-width:1040px;margin:auto;padding:16px 16px 40px}
+section[hidden]{display:none}
+.btn{background:var(--gold);color:var(--ink);font-weight:700;font-size:18px;padding:12px 22px;box-shadow:0 4px 0 #a86f12;width:100%}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 #a86f12}.btn:disabled{background:#c98f6a;box-shadow:none;cursor:default}
+.ghost{border:2px solid #f2bd4b88;padding:8px 14px;font-weight:600}
+.face{display:block;width:100%;height:auto}
+/* sảnh */
+.hero{display:grid;gap:8px 32px;align-items:center}.hero svg.bell{width:min(56vw,250px);margin:0 auto;display:block;transform-origin:50% 8%;animation:ring 5s infinite}
+@keyframes ring{0%,80%,100%{transform:none}84%{transform:rotate(9deg)}88%{transform:rotate(-8deg)}92%{transform:rotate(5deg)}96%{transform:rotate(-2deg)}}
+.hero h1{font-size:clamp(40px,11vw,52px);color:var(--gold);text-align:center}.hero p{text-align:center;color:var(--egg)}
+.cols{display:grid;gap:16px;margin-top:20px}
+.pane{background:var(--deep);border-radius:20px;padding:16px}.pane h2{font-size:22px;margin-bottom:12px}
+.seats{display:flex;gap:12px;flex-wrap:wrap}.seats>div{width:84px;text-align:center;font-weight:600}.seats small{display:block;font-size:13px;font-weight:500;color:var(--soft)}
+.empty{height:84px;border:2px dashed #f2bd4b88;border-radius:50%;display:grid;place-items:center;font-size:28px;color:var(--gold)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}.chips button{padding:0 14px;background:#8a1713;font-size:15px}.chips button[aria-pressed=true]{background:var(--egg);color:var(--ink);font-weight:700}
+.row{display:flex;gap:10px;flex-wrap:wrap}.row>*{flex:1}
+.lab{font-size:14px;color:var(--soft);margin-bottom:6px}
+/* bàn chơi */
+.play{display:grid;gap:16px}
+.duel{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px}
+.pl{display:flex;align-items:center;gap:10px}.pl.r{flex-direction:row-reverse;text-align:right}.pl .av{width:62px;flex:none;position:relative}
+.pl b{display:block;line-height:1.2}.pl .big{font-size:28px;color:var(--gold)}.pl small{display:block;font-size:13px;color:var(--soft)}
+.step{text-align:center;font-size:14px;color:var(--soft)}.step .big{font-size:26px;color:var(--egg)}
+.card{background:var(--egg);color:var(--ink);border-radius:22px;padding:20px 18px 18px;box-shadow:0 8px 0 var(--deep)}
+.meta{display:flex;justify-content:space-between;font-size:14px;font-weight:600;color:var(--red);margin-bottom:8px}
+.card h2{font-size:clamp(23px,6vw,31px);line-height:1.2;margin-bottom:16px;font-weight:700}
+.ans{display:grid;gap:10px}
+.ans button{display:flex;align-items:center;gap:12px;text-align:left;background:#fff;border:2px solid var(--egg2);padding:9px 12px;font-weight:600;min-height:56px;width:100%;transition:background .25s,opacity .25s}
+.ans i{font:800 20px/1 Phudu;width:34px;height:34px;border-radius:50%;background:var(--egg2);display:grid;place-items:center;flex:none}
+.ans span{flex:1}.ans em{display:flex;gap:4px;flex:none}.ans em svg{width:34px;border-radius:50%;box-shadow:0 0 0 2px #fff}
+.ans .on{border-color:var(--red);background:#fde3c4}.ans .on i{background:var(--red);color:#fff}
+.ans .off{opacity:.3;text-decoration:line-through}
+.ans .ok{background:var(--jade);border-color:var(--jade);color:#fff}.ans .ok i{background:#fff;color:var(--jade)}.ans .no{opacity:.75}
+.help{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}.help button{border:2px solid var(--ink);font-weight:700;padding:0 8px}.help button[aria-pressed=true]{background:var(--ink);color:var(--gold)}.help button:disabled{opacity:.35;cursor:default}
+.why{background:var(--egg2);border-radius:14px;padding:12px 14px;margin:14px 0;font-size:15px}
+.wait{text-align:center;margin-top:12px;font-size:15px;color:#6b3a2a}
+.wait button{text-decoration:underline;font-weight:700;padding:0 8px}
+/* tương tác */
+.emo{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}.emo button{font-size:26px;background:#8a1713;padding:0}
+.tease{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.tease button{background:#8a1713;padding:0 12px;font-size:14px}
+.log{display:grid;gap:8px;max-height:230px;overflow:auto;margin-bottom:10px;align-content:start}
+.log p{justify-self:start;background:#8a1713;border-radius:4px 14px 14px 14px;padding:7px 12px;max-width:85%;overflow-wrap:anywhere}.log .me{justify-self:end;background:var(--egg);color:var(--ink);border-radius:14px 4px 14px 14px}
+form{display:flex;gap:8px}form input{flex:1;background:var(--ink);border:2px solid #f2bd4b66;border-radius:12px;padding:0 12px;min-height:46px;font-size:16px}form button{background:var(--gold);color:var(--ink);font-weight:700;padding:0 16px}
+.fly{position:fixed;font-size:46px;bottom:90px;pointer-events:none;animation:fly 2.2s ease-out forwards;z-index:9}
+@keyframes fly{to{transform:translateY(-62vh) rotate(18deg);opacity:0}}
+/* kết quả */
+.podium+.cols{position:relative}.podium .box{border-radius:16px!important}.podium{display:grid;grid-template-columns:1.25fr 1fr;gap:12px;align-items:end;max-width:460px;margin:18px auto 0;text-align:center}
+.podium svg.face{width:78%;margin:auto}.podium .box{border-radius:16px 16px 0 0;padding:14px 8px;background:var(--deep)}.podium .win .box{background:var(--gold);color:var(--ink);padding-block:26px 34px}.podium .big{font-size:34px}
+.stat{width:100%;border-collapse:collapse;font-size:15px}.stat td,.stat th{padding:9px 4px;border-top:1px solid #f2bd4b44;text-align:center;font-weight:600}.stat tr:first-child>*{border:0}.stat th:first-child,.stat td:first-child{text-align:left;font-weight:500;color:var(--soft)}
+.dare{background:var(--egg);color:var(--ink);border-radius:20px;padding:18px;text-align:center}.dare h2{color:var(--red)}.dare .big{font-size:24px;min-height:84px;display:grid;place-items:center;margin:8px 0 14px;font-weight:700}
+@media(min-width:820px){main{padding-top:28px}.hero{grid-template-columns:1fr 1fr}.hero h1{font-size:84px;text-align:left}.hero p{text-align:left;font-size:19px}.hero svg.bell{grid-column:2;grid-row:1/3;width:270px}.hero h1{grid-area:1/1;align-self:end}.hero p{grid-area:2/1;align-self:start}.cols{grid-template-columns:1fr 1fr}.play{grid-template-columns:1.7fr 1fr;align-items:start}.duel{grid-column:1/-1}.ans{grid-template-columns:1fr 1fr}.log{max-height:300px}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition:none!important}}
+</style></head><body>
+<nav class="demo"><div><span>Bản xem thử, dữ liệu mẫu</span>
+<button data-go="lobby">Sảnh</button><button data-go="ask">Trả lời</button><button data-go="show">Lật đáp án</button><button data-go="end">Kết quả</button></div></nav>
+<main>
+<section id="lobby">
+ <div class="hero"><svg class="bell" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="16" r="11" fill="none" stroke="#f2bd4b" stroke-width="7"/><circle cx="100" cy="172" r="15" fill="#b87a17"/><path d="M100 26c40 0 54 30 56 66 2 34 10 48 24 60H20c14-12 22-26 24-60 2-36 16-66 56-66z" fill="#f2bd4b"/><path d="M100 26c40 0 54 30 56 66 2 34 10 48 24 60h-40c-8-30-2-100-40-126z" fill="#d6962b"/><path d="M45 88h110M43 104h115" stroke="#6f110f" stroke-width="4"/><path d="M66 82q8-34 24-42" stroke="#fff3cf" stroke-width="7" fill="none" stroke-linecap="round"/><g fill="#6f110f"><circle cx="72" cy="126" r="5"/><circle cx="100" cy="126" r="5"/><circle cx="128" cy="126" r="5"/></g><rect x="12" y="150" width="176" height="13" rx="6.5" fill="#ffd676"/></svg>
+ <h1>Đố Nhau</h1><p>Cùng trả lời, cùng lật đáp án. Thua thì chịu thử thách.</p></div>
+ <div class="cols">
+ <div class="pane"><h2>Trong phòng</h2><div class="seats" id="seats"></div>
+  <div class="row" style="margin-top:16px"><button class="ghost" id="copy">Copy link mời</button><button class="ghost" id="qr">Hiện mã QR</button></div>
+  <p class="lab" id="note" role="status" style="margin:10px 0 0">Gửi link cho người chơi cùng, không cần tài khoản.</p></div>
+ <div class="pane"><h2>Trận này</h2><p class="lab">Chủ đề</p><div class="chips" id="topics"></div><p class="lab">Số câu</p><div class="chips" id="num"></div>
+  <div class="row"><button class="ghost" id="own">Soạn câu đố nhau (3)</button><button class="ghost" id="dr">Thử thách (6)</button></div></div>
+ </div><p style="margin-top:20px"><button class="btn" data-go="ask">Bắt đầu</button></p>
+</section>
+<section id="game" hidden><div class="play">
+ <div class="duel" id="duel"></div>
+ <div class="card"><div class="meta"><span>Lịch sử</span><span>Vừa, 200 điểm</span></div><h2>Chiến thắng Bạch Đằng năm 938 do ai chỉ huy?</h2><div class="ans" id="ans"></div><div id="under"></div></div>
+ <div class="pane"><div class="emo" id="emo"></div><div class="tease" id="tease"></div><div class="log" id="log" aria-live="polite"></div><form id="f"><input id="msg" maxlength="140" placeholder="Nhắn gì đó" aria-label="Tin nhắn" autocomplete="off"><button>Gửi</button></form></div>
+</div></section>
+<section id="end" hidden>
+ <h1 style="text-align:center;font-size:clamp(36px,9vw,52px);color:var(--gold)">Hân thắng!</h1>
+ <div class="podium" id="podium"></div>
+ <div class="cols"><div class="dare"><h2>Thử thách cho bạn</h2><p class="big" id="dare" aria-live="polite">Bấm quay để xem số phận</p><button class="btn" id="spin">Quay</button></div>
+ <div class="pane"><h2>Nhìn lại trận đấu</h2><table class="stat"><tr><th></th><th>Hân</th><th>Bạn</th></tr><tr><td>Trả lời đúng</td><td>8/10</td><td>7/10</td></tr><tr><td>Chuỗi đúng dài nhất</td><td>5</td><td>3</td></tr><tr><td>Chủ đề mạnh nhất</td><td>Hội hoạ</td><td>Thể thao</td></tr></table></div></div>
+ <p style="margin-top:20px"><button class="btn" data-go="lobby">Chơi trận nữa</button></p>
+</section>
+</main>
+<script>{
+const $=i=>document.getElementById(i),H=(a,f)=>a.map(f).join('');
+const cat='<svg class="face" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="50" fill="#1f7a5c"/><path d="M20 20l24 14H56L80 20l2 40H18z" fill="#fbf0d9"/><path d="M26 30l10 6-9 8zM74 30l-10 6 9 8z" fill="#e88f7d"/><ellipse cx="50" cy="60" rx="33" ry="27" fill="#fbf0d9"/><path d="M50 33c12 0 24 5 30 16-10 6-22 2-24-15z" fill="#e59a3c"/><circle cx="38" cy="57" r="4.5" fill="#2a0d0a"/><circle cx="62" cy="57" r="4.5" fill="#2a0d0a"/><path d="M46 66h8l-4 4z" fill="#c4473a"/><path d="M50 70q-5 7-11 3M50 70q5 7 11 3M14 62l14 2M14 71l14-2M86 62l-14 2M86 71l-14-2" stroke="#2a0d0a" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>',
+ox='<svg class="face" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="50" fill="#f2bd4b"/><path d="M30 36C12 38 8 24 14 12c4 10 12 14 24 14zM70 36c18 2 22-12 16-24-4 10-12 14-24 14z" fill="#fbf0d9"/><ellipse cx="19" cy="48" rx="12" ry="7" fill="#4a352f"/><ellipse cx="81" cy="48" rx="12" ry="7" fill="#4a352f"/><path d="M28 34q22-14 44 0l-4 36H32z" fill="#5f463e"/><ellipse cx="50" cy="73" rx="24" ry="16" fill="#c99a83"/><circle cx="41" cy="71" r="3.6" fill="#2a0d0a"/><circle cx="59" cy="71" r="3.6" fill="#2a0d0a"/><path d="M41 80q9 6 18 0" stroke="#2a0d0a" stroke-width="2.6" fill="none" stroke-linecap="round"/><circle cx="38" cy="49" r="4.5" fill="#fff"/><circle cx="62" cy="49" r="4.5" fill="#fff"/><circle cx="39" cy="50" r="2.6" fill="#2a0d0a"/><circle cx="61" cy="50" r="2.6" fill="#2a0d0a"/></svg>';
+const A=['Ngô Quyền','Lê Hoàn','Trần Hưng Đạo','Lý Thường Kiệt'],dares=['Hát một đoạn bài người thắng chọn','Bao một ly trà sữa','Gọi người thắng là "sư phụ" hết hôm nay','Kể một chuyện xấu hổ hồi đi học','Để người thắng chọn avatar trong một ngày','Rửa chén tối nay'];
+let pick=-1,half=false,dbl=false,stage='ask',locked=false,ready=false,timer=0,spun=0;
+const wrong=()=>dbl?400:200;
+function duel(){const s=stage==='show',won=s&&pick===0;$('duel').innerHTML=`<div class="pl"><div class="av">${ox}</div><div><b>Bạn</b><span class="big">${600+(won?wrong():0)}</span><small>${s?(ready?'Sẵn sàng':won?'+'+wrong():'Không có điểm'):locked?'Đã chốt':'Đang nghĩ'}</small></div></div><div class="step"><span class="big">4/10</span><br>câu</div><div class="pl r"><div class="av">${cat}</div><div><b>Hân</b><span class="big">${s?750:500}</span><small>${s?'+250, chuỗi 3':'Đã chốt'}</small></div></div>`}
+function ans(){const s=stage==='show';$('ans').innerHTML=H(A,(t,i)=>`<button data-i="${i}" ${s||locked||(half&&(i===1||i===3))?'disabled':''} class="${s?(i===0?'ok':'no'):half&&(i===1||i===3)?'off':pick===i?'on':''}"><i>${'ABCD'[i]}</i><span>${t}</span><em>${s?(i===pick?ox:'')+(i===0?cat:''):''}</em></button>`);
+$('under').innerHTML=s?`<p class="why"><b>${pick===0?'Đúng rồi.':'Chưa đúng.'}</b> Ngô Quyền cho đóng cọc gỗ dưới lòng sông Bạch Đằng, nhử thuyền Nam Hán vào lúc triều lên rồi phản công khi triều rút.</p><button class="btn" id="next">${ready?'Đang chờ Hân':'Sẵn sàng câu tiếp'}</button>`:`<div class="help"><button id="half" ${half||locked?'disabled':''}>50:50</button><button id="dbl" aria-pressed="${dbl}" ${locked?'disabled':''}>Nhân đôi điểm</button></div><button class="btn" id="lock" ${pick<0||locked?'disabled':''}>${locked?'Đã chốt':pick<0?'Chọn một đáp án':'Chốt '+'ABCD'[pick]}</button><p class="wait">Hân đã chốt, đang chờ bạn.<button id="nudge">Nhắc nhau</button></p>`;
+if($('next'))$('next').onclick=()=>{ready=true;draw();timer=setTimeout(()=>go('end'),1400)};
+if($('half'))$('half').onclick=()=>{half=true;if(pick===1||pick===3)pick=-1;draw()};
+if($('dbl'))$('dbl').onclick=()=>{dbl=!dbl;draw()};
+if($('nudge'))$('nudge').onclick=()=>fly('👋');
+if($('lock'))$('lock').onclick=()=>{locked=true;draw();timer=setTimeout(()=>{stage='show';draw();if(pick===0)fly('🎉')},900)}}
+function draw(){duel();ans()}
+$('ans').onclick=e=>{const b=e.target.closest('button');if(b&&stage==='ask'&&!locked){pick=+b.dataset.i;draw()}};
+function go(v){clearTimeout(timer);const g=v==='ask'||v==='show';$('lobby').hidden=v!=='lobby';$('end').hidden=v!=='end';$('game').hidden=!g;if(g){stage=v;ready=false;locked=false;if(v==='ask'){pick=-1;half=dbl=false}else if(pick<0)pick=2;draw()}if(v==='end'){spun=0;$('spin').disabled=false;$('spin').textContent='Quay';$('dare').textContent='Bấm quay để xem số phận'}
+document.querySelectorAll('.demo button').forEach(b=>b.setAttribute('aria-current',b.dataset.go===v));scrollTo(0,0)}
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));
+function fly(x){for(let k=0;k<3;k++){const e=document.createElement('div');e.className='fly';e.textContent=x;e.style.left=15+Math.random()*65+'%';e.style.animationDelay=k*.13+'s';document.body.append(e);setTimeout(()=>e.remove(),2600)}}
+function say(t,me=true){const p=document.createElement('p');p.textContent=t;if(me)p.className='me';$('log').append(p);$('log').scrollTop=1e6}
+const E=['😂','😱','🔥','👏','😭','❤️'];$('emo').innerHTML=H(E,x=>`<button aria-label="Thả ${x}">${x}</button>`);$('emo').onclick=e=>{const b=e.target.closest('button');if(b)fly(b.textContent)};
+$('tease').innerHTML=H(['Dễ mà!','Ăn may thôi','Chờ hoài luôn'],x=>`<button>${x}</button>`);$('tease').onclick=e=>{const b=e.target.closest('button');if(b)say(b.textContent)};
+say('Câu này học rồi nha',false);say('Khoan, để nhớ lại coi');$('f').onsubmit=e=>{e.preventDefault();const t=$('msg').value.trim();if(t){say(t);$('msg').value=''}};
+$('seats').innerHTML=`<div>${ox}Bạn<small>Chủ phòng</small></div><div>${cat}Hân<small>Đã vào</small></div><div><div class="empty">+</div>Mời thêm<small>Tối đa 8</small></div>`;
+$('topics').innerHTML=H(['Xã hội','Lịch sử','Giải trí','Hội hoạ','Kinh tế','Thể thao','Thời gian','Phim ảnh','Ca nhạc','Sách & tạp chí'],x=>`<button aria-pressed="true">${x}</button>`);$('topics').onclick=e=>{const b=e.target.closest('button');if(b)b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true')};
+$('num').innerHTML=H([10,15,20],x=>`<button aria-pressed="${x===10}">${x} câu</button>`);$('num').onclick=e=>{const b=e.target.closest('button');if(b)for(const c of $('num').children)c.setAttribute('aria-pressed',c===b)};
+for(const i of['copy','qr','own','dr'])$(i).onclick=()=>$('note').textContent='Nút này sẽ hoạt động ở bản thật.';
+$('podium').innerHTML=`<div class="win">${cat}<div class="box"><b>Hân</b><div class="big">1.850</div>Nhất</div></div><div>${ox}<div class="box"><b>Bạn</b><div class="big">1.500</div>Nhì</div></div>`;
+$('spin').onclick=()=>{let n=0;const s=$('spin');s.disabled=true;const end=Math.floor(Math.random()*6)+12,t=setInterval(()=>{$('dare').textContent=dares[n++%6];if(n>end){clearInterval(t);spun++;s.disabled=spun>1;s.textContent=spun>1?'Chốt, không đổi nữa':'Đổi một lần'}},90)};
+go('lobby');
+}</script></body></html>
