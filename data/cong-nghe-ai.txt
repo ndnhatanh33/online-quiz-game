@@ -25,13 +25,13 @@
 2|Trợ lý AI Claude là của công ty nào?|Anthropic|OpenAI|Google|Meta|Bản đầu tiên ra mắt năm 2023.
 2|DeepSeek là công ty AI của nước nào?|Trung Quốc|Mỹ|Hàn Quốc|Nhật Bản|Công ty có trụ sở ở Hàng Châu.
 2|Khi AI bịa ra thông tin sai mà nghe như thật, người ta gọi là gì?|Ảo giác|Nhiễu sóng|Đơ máy|Quá tải|Tiếng Anh gọi là hallucination, nên cần kiểm tra lại câu trả lời.
-2|"Deepfake" là gì?|Hình, tiếng giả do AI tạo|Virus khoá máy|Web lừa đảo|Tài khoản ảo|Từ này ghép từ "deep learning" và "fake".
+2|"Deepfake" là gì?|Hình, tiếng giả do AI tạo|Virus khoá máy đòi tiền|Trang web bán hàng giả|Tài khoản ảo do robot lập|Từ này ghép từ "deep learning" và "fake".
 2|Lừa đảo "phishing" thường làm gì?|Giả mạo để lấy thông tin|Khoá dữ liệu đòi tiền|Làm nóng máy|Xoá file hệ thống|Khoá dữ liệu để đòi tiền chuộc là ransomware.
 2|iPhone đầu tiên bán ra năm nào?|2007|2005|2009|2010|Steve Jobs giới thiệu máy vào tháng 1 năm đó.
 2|Hãng nào chế tạo tên lửa Falcon 9 có thể hạ cánh để dùng lại?|SpaceX|Boeing|Blue Origin|NASA|SpaceX do Elon Musk lập năm 2002.
 2|Thuật ngữ "4K" trên màn hình chỉ điều gì?|Độ phân giải|Tần số quét|Độ sáng|Kích thước|Bề ngang của ảnh có khoảng 4.000 điểm ảnh.
 2|RAM trong máy tính là gì?|Bộ nhớ tạm|Ổ lưu trữ lâu dài|Bộ xử lý đồ hoạ|Nguồn điện|RAM thường mất hết dữ liệu khi tắt máy.
-2|Hãng NVIDIA nổi tiếng nhất nhờ sản phẩm gì?|Chip đồ hoạ (GPU)|Điện thoại|Máy in|Màn hình|Chip của hãng được dùng rất nhiều để huấn luyện AI.
+2|Hãng NVIDIA nổi tiếng nhất nhờ sản phẩm gì?|Chip đồ hoạ (GPU)|Điện thoại gập|Máy in 3D gia đình|Màn hình cong|Chip của hãng được dùng rất nhiều để huấn luyện AI.
 2|Ai là nhà đồng sáng lập và CEO của NVIDIA?|Jensen Huang|Lisa Su|Sam Altman|Satya Nadella|Lisa Su điều hành AMD, Satya Nadella điều hành Microsoft.
 2|Trong địa chỉ web, "https" có chữ "s" nghĩa là gì?|Bảo mật|Tốc độ|Đơn giản|Máy chủ|Dữ liệu được mã hoá trên đường truyền.
 2|Linh vật của hệ điều hành Linux là con gì?|Chim cánh cụt|Gấu trúc|Cáo|Voi|Chú chim cánh cụt này tên là Tux.

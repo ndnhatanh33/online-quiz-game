@@ -22,7 +22,7 @@ h1,h2,p{margin:0}h1,h2,.u{font-family:"Unbounded Variable","Lexend Variable",san
 .crew{display:flex;align-items:center;gap:10px}.crew .m{width:46px;height:46px;border-radius:50%;padding:4px;flex:none}.crew .t{flex:1;line-height:1.25;font-weight:600}.crew small{display:block;font-size:13px;font-weight:400;color:#335c8d}
 .ic{width:46px;height:46px;border-radius:50%;background:#cfeaff;color:var(--deep);font-size:23px;display:grid;place-items:center;flex:none}
 .rail{display:flex;gap:8px;overflow-x:auto;margin:0 -16px;padding:2px 16px;scrollbar-width:none}.rail::-webkit-scrollbar{display:none}
-.rail button{flex:0 0 78px;height:76px;border-radius:20px;background:#cfeaff;color:#335c8d;font-size:13px;font-weight:600;line-height:1.15}.rail .ph{display:block;font-size:27px;margin-bottom:4px}.rail [aria-pressed=true]{background:var(--sea);color:#fff}.rail [aria-pressed=true] .ph{color:var(--gold)}
+.rail button{flex:0 0 78px;height:76px;border-radius:20px;background:#cfeaff;color:#335c8d;font-size:13px;font-weight:600;line-height:1.15}.rail [data-i="-1"]{flex-basis:96px}.rail .ph{display:block;font-size:27px;margin-bottom:4px}.rail [aria-pressed=true]{background:var(--sea);color:#fff}.rail [aria-pressed=true] .ph{color:var(--gold)}
 .opts{display:grid;grid-template-columns:1fr 1fr 1fr 46px 46px;gap:8px}.opts .n{border-radius:23px;background:#cfeaff;font-weight:600;font-size:15px}.opts .n[aria-pressed=true]{background:var(--night);color:var(--gold)}
 .go{background:var(--gold);color:var(--night);font:800 18px "Unbounded Variable";border-radius:28px;min-height:58px;width:100%;box-shadow:0 5px 0 #c98700}.go:active{transform:translateY(4px);box-shadow:0 1px 0 #c98700}.go:disabled{opacity:.5}
 /* bàn chơi */

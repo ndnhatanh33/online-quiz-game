@@ -48,4 +48,4 @@
 3|"Bàn tay vô hình" là khái niệm nổi tiếng của ai?|Adam Smith|Karl Marx|John Maynard Keynes|Milton Friedman|Ý này nói lợi ích riêng có thể vô tình đem lại lợi ích chung.
 3|Gửi 100 triệu, lãi kép 10% một năm, sau 2 năm có tất cả bao nhiêu?|121 triệu|120 triệu|110 triệu|125 triệu|Năm hai tính lãi trên 110 triệu, được thêm 11 triệu.
 3|Đường cung và đường cầu cắt nhau ở điểm gọi là gì?|Điểm cân bằng|Điểm hoà vốn|Điểm bão hoà|Điểm gãy|Tại đó lượng người muốn mua bằng lượng người muốn bán.
-3|"Thiên nga đen" trong tài chính chỉ sự kiện thế nào?|Hiếm, khó đoán, tác động lớn|Lặp lại mỗi năm|Luôn có lợi|Đã được dự báo|Khái niệm này nổi tiếng nhờ sách của Nassim Nicholas Taleb.
+3|"Thiên nga đen" trong tài chính chỉ sự kiện thế nào?|Hiếm, khó đoán, tác động lớn|Lặp lại đều đặn mỗi năm|Luôn có lợi cho người mua|Đã được dự báo từ trước|Khái niệm này nổi tiếng nhờ sách của Nassim Nicholas Taleb.

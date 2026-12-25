@@ -63,10 +63,11 @@ const edit = (f: (c: { t: number[]; c: number }) => void) => { if (!g) return; i
 $('topics').onclick = e => { const b = (e.target as Element).closest<HTMLElement>('button'); if (b) edit(c => { const i = +b.dataset.i!, next = c.t.includes(i) ? c.t.filter(k => k !== i) : [...c.t, i]; c.t = i < 0 || next.length === TOPICS.length ? [] : next; }); };
 $('nums').onclick = e => { const b = (e.target as Element).closest<HTMLElement>('button'); if (b) edit(c => { c.c = +b.dataset.c!; }); };
 $('start').onclick = () => { if (!g) return; if (g.mine && g.here().length < 2) return invite(); if (g.start(POOL, extra, only, seen, DARES)) play('next'); };
+let railT: string | null = null; // chủ đề khách thấy lần trước: đổi thì cuộn tới chỗ đang chọn
 function drawLobby() {
   const s = g!, h = s.here(), cfg = s.cfg(), boss = s.boss(), mine = s.mine;
   $('crew').innerHTML = H(h, p => `<div class="m"><span style="background:${Z[p.z][1]}">${face(p.z)}</span><small>${p.u === boss ? ic('crown') : ''}${esc(p.u === uid ? 'Bạn' : p.n)}</small></div>`) + (h.length < 2 ? '<p>Chưa có ai khác. Bấm mã QR để mời.</p>' : '');
-  [...$('topics').children].forEach((b, i) => b.setAttribute('aria-pressed', String(i ? cfg.t.includes(i - 1) : !cfg.t.length))); [...$('nums').children].forEach(b => b.setAttribute('aria-pressed', String(+(b as HTMLElement).dataset.c! === cfg.c)));
+  [...$('topics').children].forEach((b, i) => b.setAttribute('aria-pressed', String(i ? cfg.t.includes(i - 1) : !cfg.t.length))); if (!mine && railT !== (railT = cfg.t.join())) { const r = $('topics'), b = r.querySelector<HTMLElement>('[aria-pressed=true]'); if (b) r.scrollLeft += b.getBoundingClientRect().left - r.getBoundingClientRect().left - 16; } [...$('nums').children].forEach(b => b.setAttribute('aria-pressed', String(+(b as HTMLElement).dataset.c! === cfg.c)));
   $('room').classList.toggle('guest', !mine); $('town').lastElementChild!.textContent = `Đố nhau (${own.length})`; $('tdare').lastElementChild!.textContent = `Thử thách (${dares.length})`; $('txls').hidden = !mine; $('txls').lastElementChild!.textContent = `Excel (${extra.length})`;
   const b = $<HTMLButtonElement>('start'); b.disabled = !mine; b.textContent = mine ? h.length < 2 ? 'Mời bạn vào phòng' : 'Cất cánh' : boss ? `Chờ ${h.find(p => p.u === boss)?.n ?? 'chủ phòng'} bắt đầu` : room!.connected() ? 'Đang tìm chủ phòng' : 'Đang kết nối';
   const z = s.me.z; if (z !== zoo) { zoo = z; db.set('z', z); slide(z); } paint();

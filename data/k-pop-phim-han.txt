@@ -15,7 +15,7 @@
 1|Phim Nàng Dae Jang Geum lấy bối cảnh ở đâu?|Hoàng cung Joseon|Bệnh viện Seoul|Làng chài Busan|Trường học Jeju|Nhân vật chính từ phụ bếp trong cung trở thành nữ thầy thuốc của vua.
 1|Ba cô gái trong KPop Demon Hunters (2025) thuộc nhóm nhạc nào?|HUNTR/X|Saja Boys|BLACKPINK|NewJeans|Saja Boys là nhóm nhạc đối thủ, gồm toàn quỷ giả dạng.
 1|Trong nhóm nhạc K-pop, "maknae" là ai?|Em út|Trưởng nhóm|Quản lý|Người nhảy giỏi nhất|Trưởng nhóm thì gọi là "leader".
-1|Nam chính phim Vì sao đưa anh tới là ai?|Người ngoài hành tinh|Hồn ma|Người sói|Robot|Anh đến Trái Đất từ thời Joseon, khoảng 400 năm trước.
+1|Nam chính phim Vì sao đưa anh tới là ai?|Người ngoài hành tinh|Hồn ma từ thời Joseon|Người sói|Robot hình người|Anh đến Trái Đất từ thời Joseon, khoảng 400 năm trước.
 1|Gangnam trong bài Gangnam Style là một khu ở thành phố nào?|Seoul|Busan|Incheon|Daegu|Gangnam nằm ở phía nam sông Hàn.
 1|Trò chơi đầu tiên trong Squid Game mùa 1 là gì?|Đèn xanh, đèn đỏ|Kéo co|Bắn bi|Tách kẹo đường|Con búp bê khổng lồ sẽ phát hiện ai còn cử động.
 1|Người chơi trong Squid Game mặc đồ thể thao màu gì?|Xanh lá|Hồng|Đỏ|Vàng|Lính canh mới là người mặc đồ màu hồng.
@@ -23,7 +23,7 @@
 2|BTS ra mắt dưới công ty nào?|Big Hit|SM|YG|JYP|Công ty mẹ sau này đổi tên thành HYBE.
 2|Khi ra mắt năm 2007, Girls' Generation (SNSD) có mấy thành viên?|9|5|7|12|Jessica rời nhóm năm 2014, nhóm còn 8 người.
 2|Trong Hạ cánh nơi anh, nữ chính Yoon Se-ri vô tình rơi xuống đâu?|Triều Tiên|Nhật Bản|Đảo Jeju|Mông Cổ|Cô gặp nạn khi đang chơi dù lượn và được một sĩ quan Triều Tiên giúp đỡ.
-2|Jennie (BLACKPINK) ra mắt solo năm 2018 với ca khúc nào?|Solo|Lalisa|Flower|On the Ground|Lalisa là của Lisa, Flower của Jisoo, On the Ground của Rosé.
+2|Jennie (BLACKPINK) hát riêng lần đầu năm 2018 với ca khúc nào?|Solo|Lalisa|Flower|On the Ground|Lalisa là của Lisa, Flower của Jisoo, On the Ground của Rosé.
 2|Ca khúc tiếng Anh nào giúp BTS lần đầu đứng số 1 Billboard Hot 100?|Dynamite|Butter|Permission to Dance|Fake Love|Bài hát phát hành tháng 8 năm 2020.
 2|Ai đóng vai chính trong phim Yêu tinh (Goblin, 2016)?|Gong Yoo|Lee Min-ho|Hyun Bin|Song Joong-ki|Gong Yoo cũng đóng chính trong Train to Busan.
 2|Phim Lời hồi đáp 1988 lấy bối cảnh khu phố nào ở Seoul?|Ssangmun-dong|Itaewon|Myeong-dong|Hongdae|Phim kể về năm người bạn và gia đình họ trong cùng một con hẻm.
@@ -47,7 +47,7 @@
 3|Ai là đạo diễn phim Oldboy (2003)?|Park Chan-wook|Bong Joon-ho|Kim Jee-woon|Lee Chang-dong|Phim đoạt giải Grand Prix tại Cannes 2004.
 3|Giải thưởng tối đa trong Squid Game mùa 1 là bao nhiêu won?|45,6 tỷ|4,56 tỷ|10 tỷ|100 tỷ|Mỗi người chơi trị giá 100 triệu won, có tất cả 456 người.
 3|Ai là người sáng lập SM Entertainment?|Lee Soo-man|Yang Hyun-suk|Park Jin-young|Bang Si-hyuk|Yang Hyun-suk lập YG, Park Jin-young lập JYP, Bang Si-hyuk lập Big Hit.
-3|Trước khi lập YG, Yang Hyun-suk là thành viên nhóm nào?|Seo Taiji and Boys|H.O.T.|Sechs Kies|god|Nhóm này được xem là mở đường cho K-pop hiện đại từ năm 1992.
+3|Trước khi lập YG, Yang Hyun-suk là thành viên nhóm nào?|Seo Taiji and Boys|H.O.T.|Sechs Kies|Shinhwa|Nhóm này được xem là mở đường cho K-pop hiện đại từ năm 1992.
 3|Tên công ty JYP là viết tắt tên của ai?|Park Jin-young|Jo Yong-pil|Jang Yoon-jung|Jeon Yeo-been|Ông vừa là ca sĩ vừa là nhà sản xuất của Wonder Girls và 2PM.
 3|Ai đóng vai Seong Gi-hun, người chơi 456 trong Squid Game?|Lee Jung-jae|Lee Byung-hun|Park Hae-soo|Wi Ha-joon|Vai diễn này giúp ông thắng giải Emmy năm 2022.
 3|BTS ra mắt năm nào?|2013|2010|2015|2017|Ngày ra mắt là 13 tháng 6, sau này thành ngày hội của fan.

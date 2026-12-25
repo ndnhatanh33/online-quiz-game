@@ -9,7 +9,7 @@
 1|Trong Flappy Bird, người chơi điều khiển con gì?|Chim|Cá|Ong|Bướm|Tác giả trò chơi là Nguyễn Hà Đông, người Việt Nam.
 1|Trong Angry Birds, lũ chim phải tiêu diệt con gì?|Heo xanh|Mèo đen|Khỉ vàng|Chuột xám|Lũ heo đã ăn trộm trứng của chim.
 1|Trong PUBG, người thắng chung cuộc thấy dòng chữ nhắc tới món gì?|Gà|Pizza|Bít tết|Tôm hùm|Câu nguyên văn là "Winner winner chicken dinner".
-1|Nhân vật Luffy trong One Piece có khả năng gì?|Cơ thể co giãn như cao su|Tàng hình|Phun lửa|Điều khiển nước|Luffy có năng lực này do ăn trái ác quỷ.
+1|Nhân vật Luffy trong One Piece có khả năng gì?|Cơ thể co giãn như cao su|Tàng hình trước kẻ thù|Phun lửa từ miệng|Điều khiển nước biển|Luffy có năng lực này do ăn trái ác quỷ.
 1|Totoro là nhân vật hoạt hình của hãng nào?|Studio Ghibli|Toei Animation|Pixar|Kyoto Animation|Totoro cũng là hình ảnh biểu tượng trên logo của hãng.
 1|Trò chơi Pac-Man có hình dạng giống cái gì bị cắt mất một miếng?|Bánh pizza|Quả táo|Chiếc bánh mì|Quả cam|Tác giả Iwatani kể rằng ông nghĩ tới chiếc pizza thiếu một miếng.
 1|Shin trong Cậu bé bút chì học ở đâu?|Trường mẫu giáo|Trường tiểu học|Trường trung học|Ở nhà|Shin 5 tuổi, học lớp Hoa Hướng Dương.
@@ -45,7 +45,7 @@
 3|Ai là người tạo ra nhân vật Mario?|Shigeru Miyamoto|Satoru Iwata|Hideo Kojima|Gunpei Yokoi|Mario xuất hiện lần đầu trong Donkey Kong năm 1981.
 3|Trong Donkey Kong (1981), Mario ban đầu được gọi là gì?|Jumpman|Mr. Plumber|Super Man|Hammer Boy|Khi đó nhân vật này là thợ mộc.
 3|Ai sáng tạo ra Pokémon?|Satoshi Tajiri|Ken Sugimori|Shigeru Miyamoto|Junichi Masuda|Ý tưởng đến từ sở thích bắt côn trùng hồi nhỏ của ông.
-3|Phim anime nào đoạt Oscar Phim hoạt hình năm 2024?|Thiếu niên và chim diệc|Suzume|Your Name|Gió nổi|Đây là tượng vàng thứ hai của Hayao Miyazaki ở hạng mục này.
+3|Phim anime nào đoạt Oscar Phim hoạt hình năm 2024?|Thiếu niên và chim diệc|Hàng xóm của tôi là Totoro|Lâu đài bay của pháp sư Howl|Gió nổi|Đây là tượng vàng thứ hai của Hayao Miyazaki ở hạng mục này.
 3|Trong Fullmetal Alchemist, hai anh em nhà Elric mất cơ thể vì cố làm gì?|Hồi sinh mẹ|Luyện vàng|Trở nên bất tử|Triệu hồi quỷ|Edward mất một tay và một chân, Alphonse mất cả thân thể.
 3|Hoạ sĩ nào vẽ 20th Century Boys và Monster?|Naoki Urasawa|Junji Ito|Kentaro Miura|Takehiko Inoue|Junji Ito nổi tiếng với truyện kinh dị, Kentaro Miura vẽ Berserk.
 3|Nhân vật Astro Boy ra mắt lần đầu trong thập niên nào?|1950|1930|1970|1980|Truyện đăng từ năm 1952.

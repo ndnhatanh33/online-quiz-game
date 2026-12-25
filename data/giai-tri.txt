@@ -30,7 +30,7 @@
 3|Bàn cờ vây tiêu chuẩn có bao nhiêu đường kẻ mỗi chiều?|19|15|17|21|Bàn 19 x 19 có 361 giao điểm.
 3|Ai là tác giả truyện bóng rổ Slam Dunk?|Takehiko Inoue|Yoichi Takahashi|Naoko Takeuchi|Rumiko Takahashi|Yoichi Takahashi là tác giả truyện bóng đá Tsubasa.
 1|Trong trò cờ caro kiểu phổ biến, cần bao nhiêu quân thẳng hàng để thắng?|5|3|4|6|Trên thế giới trò này gọi là Gomoku.
-1|Trò Bingo cần làm gì với các con số được gọi?|Đánh dấu trên phiếu|Cộng lại|Đoán tiếp|Viết ngược|Ai kín hàng trước thì hô "Bingo!".
+1|Trò Bingo cần làm gì với các con số được gọi?|Đánh dấu trên phiếu|Cộng tất cả lại|Đoán số tiếp theo|Viết ngược các số|Ai kín hàng trước thì hô "Bingo!".
 1|Ông già Noel thường mặc bộ đồ màu gì?|Đỏ|Xanh lá|Vàng|Tím|Xe của ông do đàn tuần lộc kéo.
 1|Chuột Mickey có bạn gái tên là gì?|Minnie|Daisy|Jessie|Betty|Daisy là bạn gái của Vịt Donald.
 1|Bộ xếp hình Tangram gồm mấy mảnh?|7|5|9|12|Trò này có gốc từ Trung Quốc.

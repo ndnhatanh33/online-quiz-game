@@ -530,7 +530,7 @@ File này do `npm run questions` viết ra, đừng sửa tay. Sửa ở `docs/n
 | 22 | BTS ra mắt dưới công ty nào? | Big Hit | [en.wikipedia.org](<https://en.wikipedia.org/wiki/BTS>) |  |
 | 23 | Khi ra mắt năm 2007, Girls' Generation (SNSD) có mấy thành viên? | 9 | [en.wikipedia.org](<https://en.wikipedia.org/wiki/Girls'_Generation>) |  |
 | 24 | Trong Hạ cánh nơi anh, nữ chính Yoon Se-ri vô tình rơi xuống đâu? | Triều Tiên | [en.wikipedia.org](<https://en.wikipedia.org/wiki/Crash_Landing_on_You>) |  |
-| 25 | Jennie (BLACKPINK) ra mắt solo năm 2018 với ca khúc nào? | Solo | [en.wikipedia.org](<https://en.wikipedia.org/wiki/Jennie_(singer)>) |  |
+| 25 | Jennie (BLACKPINK) hát riêng lần đầu năm 2018 với ca khúc nào? | Solo | [en.wikipedia.org](<https://en.wikipedia.org/wiki/Jennie_(singer)>) |  |
 | 26 | Ca khúc tiếng Anh nào giúp BTS lần đầu đứng số 1 Billboard Hot 100? | Dynamite | [en.wikipedia.org](<https://en.wikipedia.org/wiki/Dynamite_(BTS_song)>) |  |
 | 27 | Ai đóng vai chính trong phim Yêu tinh (Goblin, 2016)? | Gong Yoo | [en.wikipedia.org](<https://en.wikipedia.org/wiki/Guardian:_The_Lonely_and_Great_God>) |  |
 | 28 | Phim Lời hồi đáp 1988 lấy bối cảnh khu phố nào ở Seoul? | Ssangmun-dong | [en.wikipedia.org](<https://en.wikipedia.org/wiki/Reply_1988>) |  |

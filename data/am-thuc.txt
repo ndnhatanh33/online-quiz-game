@@ -1,6 +1,6 @@
 # Ẩm thực
 1|Cao lầu là đặc sản nổi tiếng của nơi nào?|Hội An|Huế|Hà Nội|Cần Thơ|Sợi mì dày, ăn cùng thịt xá xíu và rau sống.
-1|Phở truyền thống thường nấu với thịt gì?|Bò hoặc gà|Vịt|Dê|Cá|Nước dùng thường ninh từ xương và gia vị như quế, hồi.
+1|Phở truyền thống thường nấu với thịt gì?|Bò hoặc gà|Vịt hoặc ngan|Dê hoặc cừu|Cá hoặc tôm|Nước dùng thường ninh từ xương và gia vị như quế, hồi.
 1|Sushi là món ăn của nước nào?|Nhật Bản|Hàn Quốc|Trung Quốc|Thái Lan|Thành phần chính là cơm trộn giấm.
 1|Kim chi là món ăn của nước nào?|Hàn Quốc|Nhật Bản|Mông Cổ|Việt Nam|Kim chi làm từ rau lên men, hay gặp nhất là cải thảo.
 1|Pizza có nguồn gốc từ nước nào?|Ý|Pháp|Mỹ|Hy Lạp|Thành phố Naples được xem là quê của pizza hiện đại.
@@ -25,11 +25,11 @@
 3|Bánh cáy là đặc sản của làng nào ở Thái Bình cũ?|Làng Nguyễn|Làng Vòng|Làng Sình|Làng Chuông|Nay Thái Bình thuộc tỉnh Hưng Yên.
 2|Món tom yum, canh chua cay với tôm, là của nước nào?|Thái Lan|Malaysia|Ấn Độ|Campuchia|Món canh có sả, lá chanh, riềng và ớt.
 2|Phô mai mozzarella truyền thống làm từ sữa con gì?|Trâu|Dê|Cừu|Lạc đà|Ngày nay nhiều loại mozzarella làm từ sữa bò.
-2|Gia vị đắt nhất thế giới tính theo cân nặng là gì?|Nghệ tây (saffron)|Vani|Quế|Hồ tiêu|Gia vị này lấy từ nhuỵ hoa nên phải hái bằng tay.
+2|Gia vị đắt nhất thế giới tính theo cân nặng là gì?|Nghệ tây (saffron)|Vani Madagascar|Quế Ceylon|Hồ tiêu đen|Gia vị này lấy từ nhuỵ hoa nên phải hái bằng tay.
 2|Nước nào uống cà phê bình quân đầu người thuộc loại nhiều nhất thế giới?|Phần Lan|Việt Nam|Brazil|Mỹ|Mỗi người Phần Lan dùng khoảng 12 kg cà phê mỗi năm.
 2|Việt Nam đứng thứ mấy thế giới về sản lượng cà phê?|Thứ hai|Thứ nhất|Thứ năm|Thứ mười|Đứng đầu là Brazil. Cà phê Việt Nam chủ yếu là loại robusta.
 2|Món sushi không có cơm, chỉ có lát cá sống gọi là gì?|Sashimi|Tempura|Ramen|Udon|Tempura là món chiên bột, ramen và udon là mì.
-2|Trong món Ý, "al dente" chỉ mì được nấu thế nào?|Còn hơi cứng khi cắn|Thật mềm|Chiên giòn|Để nguội|Cụm này nghĩa là "vừa răng".
+2|Trong món Ý, "al dente" chỉ mì được nấu thế nào?|Còn hơi cứng khi cắn|Thật mềm, dễ nát|Chiên giòn vàng|Để nguội rồi ăn|Cụm này nghĩa là "vừa răng".
 3|Món bánh tiramisu có tên nghĩa là gì trong tiếng Ý?|Kéo tôi dậy|Ngọt như mật|Mây trắng|Nụ hôn|Bánh có vị cà phê, nên cái tên này rất hợp.
 2|Món nào sau đây là món chính trong lễ Tạ ơn ở Mỹ?|Gà tây|Tôm hùm|Cừu nướng|Cá hồi|Lễ này vào thứ Năm tuần thứ tư của tháng 11.
 2|Rượu sake của Nhật được làm từ gì?|Gạo|Nho|Lúa mạch|Khoai lang|Rượu làm từ khoai lang thường là loại shochu.
