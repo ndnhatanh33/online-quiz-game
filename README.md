@@ -39,9 +39,18 @@ Nhập sai trừ 30 giây. Có 3 gợi ý, mỗi lần trừ 1 phút. Một ngư
 
 Mỗi máy tự chọn hình **2D** hoặc **3D** ở phòng chờ, hoặc trong Menu lúc đang chơi; hai người chọn khác nhau vẫn chơi chung được. Bản 3D (`src/escape-3d.ts`, dùng Three.js, giấy phép MIT) chỉ đổi cách nhìn và đi lại, câu đố giữ nguyên. Điện thoại: kéo bên trái để đi, bên phải để xoay. Máy tính: W A S D, kéo chuột, E. Máy không có WebGL tự chuyển về 2D.
 
+### Không có bạn chơi cùng
+
+Bấm **Chơi một mình** ở màn hình đầu, chọn **Thoát tàu**, rồi chọn:
+
+- **Cùng Máy:** máy ngồi bên kia (`src/mate.ts`). Chạm vào manh mối rồi bấm **Kể cho Máy**, hoặc gõ trong chat. Máy kể lại thứ nó thấy, làm phần bên nó và giữ cần cùng bạn. Ở màn chung phòng, máy chỉ giải giúp khi kẹt lâu (dễ 1 phút, vừa 2 phút, khó hơn 3 phút); nhắn "giúp" để máy làm ngay, "khoan" để máy đợi.
+- **Một mình:** bạn điều khiển cả hai nhân vật, bấm nút **Đổi** để qua lại. Cầu dao giữ một lúc thì tự chốt.
+
+Kỷ lục ba kiểu chơi (hai người, cùng máy, một mình) tính riêng.
+
 ## Đấu với máy
 
-Bấm **Đấu với máy** ở màn hình đầu. Không cần bạn chơi cùng và không cần mạng sau khi trang đã mở. Ở phòng chờ, bấm nút **Máy** để đổi mức:
+Bấm **Chơi một mình** ở màn hình đầu, để nguyên game **Tỷ phú**. Không cần bạn chơi cùng và không cần mạng sau khi trang đã mở. Ở phòng chờ, bấm nút **Máy** để đổi mức:
 
 | Mức | Tỉ lệ máy đúng ở câu dễ / vừa / khó |
 |---|---|

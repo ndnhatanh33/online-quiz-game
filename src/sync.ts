@@ -1,7 +1,7 @@
 // Gộp trạng thái của mọi người trong phòng. Mỗi máy chỉ sửa và phát trạng thái CỦA MÌNH; gói nào rơi thì gói sau bù.
 // Dữ liệu từ máy khác là dữ liệu không tin được: chỉ nhận đúng kiểu, cắt đúng độ dài.
 import { GAP, LAST, LIMIT, NUDGES, build, hash, newPlay, view, MAX, OWN_MAX, COUNTS, TOPICS, type Item, type Match, type Play, type Q, type Seat, type View } from './rules.ts';
-import { HOLD, TIPS, answerOf, bag, can, eview, newE, nextStep, okE, okRun, sideOf, step, type EPlay, type EView, type Run } from './escape.ts';
+import { HOLD, TIPS, answerOf, bag, can, eview, lone, TWIN, newE, nextStep, okE, okRun, sideOf, step, type EPlay, type EView, type Run } from './escape.ts';
 import type { RoomLike } from './p2p.ts';
 
 export interface Cfg { /** chỉ số chủ đề */ t: number[]; c: number; /** 1 là chơi Thoát tàu */ g?: number; /** mức của Thoát tàu, 0 đến 2 */ d?: number }
@@ -53,7 +53,7 @@ export class Game {
   get closed() { let x = this.me.x; for (const o of this.others.values()) x = Math.max(x, o.s.x); return x; }
   /** Mọi người đang có mặt, kể cả mình, theo thứ tự vào phòng. */
   here() { return [this.me, ...[...this.others.values()].filter(o => o.on).map(o => o.s)].sort((a, b) => a.jo - b.jo || (a.u < b.u ? -1 : 1)); }
-  online(u: string) { return u === this.me.u || !!this.others.get(u)?.on; }
+  online(u: string) { return u === this.me.u || u === TWIN || !!this.others.get(u)?.on; }
   /** Vắng bao lâu (ms), 0 nếu đang có mặt. */
   away(u: string) { if (this.online(u)) return 0; return this.now - (this.others.get(u)?.at ?? this.born); }
   /** Người điều khiển phòng: người tạo; người tạo vắng quá 30 giây thì người vào sớm nhất. */
@@ -75,14 +75,22 @@ export class Game {
   private adopt(m: Match) { this.run = null; this.match = m; if (this.me.mid !== m.id) { this.me.mid = m.id; this.me.p = newPlay(); } this.me.mat = m.at; this.touch(); }
   /* ----- Thoát tàu ----- */
   private hold = 0; private last = 0;
-  embark() { const ps = this.here(); if (!this.mine || ps.length !== 2 || this.match || this.run) return false; this.board({ id: 'e' + this.now.toString(36) + Math.random().toString(36).slice(2, 7), at: Math.max(this.now, this.closed + 1), seed: Math.floor(Math.random() * 4294967296), d: this.cfg().d ?? 1, ps: ps.map(({ u, n, z }) => ({ u, n, z })) }); this.tick(); return true; }
+  /** one: chơi một mình, điều khiển cả hai nhân vật. */
+  embark(one = false) { const ps = one ? [this.me, { u: TWIN, n: 'Nhân vật 2', z: (this.me.z + 6) % ZOO }] : this.here(); if (!this.mine || ps.length !== 2 || this.match || this.run) return false; this.board({ id: 'e' + this.now.toString(36) + Math.random().toString(36).slice(2, 7), at: Math.max(this.now, this.closed + 1), seed: Math.floor(Math.random() * 4294967296), d: this.cfg().d ?? 1, ps: ps.map(({ u, n, z }) => ({ u, n, z })) }); this.tick(); return true; }
   private board(r: Run) { this.match = null; this.run = r; this.last = 0; if (this.me.mid !== r.id) { this.me.mid = r.id; this.me.e = newE(); } this.me.mat = r.at; this.touch(); }
   get aboard() { return !!this.run?.ps.some(p => p.u === this.me.u); }
   eplays() { const m = new Map<string, EPlay>(); if (this.run) for (const s of [this.me, ...[...this.others.values()].map(o => o.s)]) if (s.mid === this.run.id) m.set(s.u, s.e); return m; }
   ev(): EView | null { return this.run ? eview(this.run, this.eplays()) : null; }
   /** Mình đang ở phía nào: 0 trái, 1 phải. */
-  side() { const v = this.ev(); return v ? sideOf(this.run!, v.w, this.me.u) : 0; }
-  mate() { return this.run?.ps.find(p => p.u !== this.me.u) ?? null; }
+  side() { const v = this.ev(); return v ? sideOf(this.run!, v.w, this.alter ? TWIN : this.me.u) : 0; }
+  /** Đang chơi một mình. */
+  get alone() { return !!this.run && lone(this.run); }
+  private get alter() { return this.alone && this.me.mid === this.run!.id && this.me.e.sw; }
+  /** Một mình: đổi sang điều khiển nhân vật kia. */
+  swap() { if (!this.alone || !this.aboard) return; const e = this.me.e; e.sw = !e.sw; e.h = ''; e.v = 0; e.xy = null; this.touch(); this.tick(); }
+  /** Nhân vật mình đang điều khiển, và nhân vật còn lại. */
+  self() { return this.run?.ps.find(p => p.u === (this.alter ? TWIN : this.me.u)) ?? null; }
+  mate() { const s = this.self()?.u ?? this.me.u; return this.run?.ps.find(p => p.u !== s) ?? null; }
   private flag(k: string) { this.me.e.f[k] = (this.me.e.f[k] ?? 0) + 1; this.touch(); this.tick(); }
   /** Làm một việc. 'ok' là xong, 'bad' là sai mã và bị trừ giờ, 'no' là chưa làm được. */
   act(id: string, input?: string): 'ok' | 'bad' | 'no' { const v = this.ev(); if (!v || !this.aboard || id in HOLD || id === 'nav' || !can(v, id, this.side())) return 'no'; const want = answerOf(id, v.w); if (want !== undefined && input !== want) { this.me.e.bad++; this.touch(); this.tick(); return 'bad'; } this.flag(id); return 'ok'; }
@@ -98,12 +106,12 @@ export class Game {
   tip() { const v = this.ev(), s = v && nextStep(v); if (!v || !s || v.lost || v.won || !this.aboard || v.tips.length >= TIPS) return false; this.me.e.tip.push(s.id); this.touch(); this.tick(); return true; }
   more() { const v = this.ev(); if (v?.lost && this.aboard) { this.me.e.ag = v.ag + 1; this.touch(); this.tick(); } }
   /** Cả hai có đang cùng giữ cần không. */
-  both() { const v = this.ev(), m = this.mate(); if (!v || !m || !this.online(m.u)) return ''; const a = this.me.e.h, b = this.eplays().get(m.u)?.h ?? ''; if (a === 'go' && b === 'go' && can(v, 'go', 0)) return 'go'; return a && b && a !== b && a !== 'go' && b !== 'go' && can(v, 'pow', 0) ? 'pow' : ''; }
+  both() { const v = this.ev(), m = this.mate(); if (!v || !m || !this.online(m.u)) return ''; const a = this.me.e.h; if (this.alone) return a === 'go' ? can(v, 'go', 0) ? 'go' : '' : a && a !== this.me.e.kp && can(v, 'pow', 0) ? 'pow' : ''; const b = this.eplays().get(m.u)?.h ?? ''; if (a === 'go' && b === 'go' && can(v, 'go', 0)) return 'go'; return a && b && a !== b && a !== 'go' && b !== 'go' && can(v, 'pow', 0) ? 'pow' : ''; }
   private voyage() {
     const v = this.ev(), now = this.now, m = this.mate(); if (!v || !m || !this.aboard || v.won || v.lost) { this.last = 0; return; }
     // đồng hồ chỉ chạy khi cả hai cùng có mặt; máy nào đếm nhiều hơn thì theo máy đó
     if (this.online(m.u)) { if (this.last) { const e = this.me.e, was = Math.floor(e.ms / 1000); e.ms = Math.max(e.ms, this.eplays().get(m.u)?.ms ?? 0) + Math.min(3000, Math.max(0, now - this.last)); if (Math.floor(e.ms / 1000) !== was) this.touch(); } this.last = now; } else this.last = 0;
-    const b = this.both(); if (!b) this.hold = 0; else if (!this.hold) this.hold = now; else if (now - this.hold >= HOLD[b]) { this.hold = 0; this.me.e.f[b] = 1; this.me.e.h = ''; this.touch(); }
+    const b = this.both(); if (!b) this.hold = 0; else if (!this.hold) this.hold = now; else if (now - this.hold >= HOLD[b]) { const e = this.me.e; this.hold = 0; if (this.alone && b === 'pow' && !e.kp) e.kp = e.h; else e.f[b] = 1; e.h = ''; this.touch(); }
   }
   close() { if (this.run) { this.me.x = this.run.at; this.run = null; this.touch(); this.tick(); } if (this.match) { this.me.x = this.match.at; this.match = null; this.touch(); this.tick(); } }
   answer(pick: number, dbl: boolean) { const v = this.view(), p = this.me.p; if (v?.stage !== 'ask' || !v.wait.includes(this.me.u) || pick < 0 || pick > 3) return false; p.a[v.i] = pick; if (dbl && p.d < 0 && !v.tie) p.d = v.i; this.touch(); this.tick(); return true; }

@@ -1,6 +1,6 @@
 // Đối thủ máy: một Game thứ hai chạy ngay trong trang, nối với người chơi qua một phòng giả, không dùng mạng.
 // Máy chơi đúng luật như người: cùng giới hạn giờ, cùng cách chốt. Nó chỉ biết đáp án theo tỉ lệ ở RATE.
-import { LIMIT, losers, right, type Level } from './rules.ts'; import { Game, type Cfg, type Store } from './sync.ts'; import type { PeerLike, RoomLike } from './p2p.ts';
+import { LIMIT, losers, right, type Level } from './rules.ts'; import { Mate } from './mate.ts'; import { Game, type Cfg, type Store } from './sync.ts'; import type { PeerLike, RoomLike } from './p2p.ts';
 
 export const BOT = 'may-doi-thu', LEVEL = ['dễ', 'vừa', 'khó'];
 /** Tỉ lệ máy trả lời đúng: [câu dễ, câu vừa, câu khó] theo từng mức của máy. */
@@ -14,10 +14,10 @@ export function pair(via: string): [RoomLike, RoomLike] {
 }
 
 export class Bot {
-  g: Game; private level: () => number; private clock: () => number; private rnd: () => number; private k = ''; private at = 0; private pick = 0; private asked = 0; private born = 0; private todo: { at: number; f: () => void }[] = []; private spoke = 0;
+  g: Game; /** phần Thoát tàu */ mate: Mate; private level: () => number; private clock: () => number; private rnd: () => number; private k = ''; private at = 0; private pick = 0; private asked = 0; private born = 0; private todo: { at: number; f: () => void }[] = []; private spoke = 0;
   constructor(room: RoomLike, store: Store, z: number, cfg: Cfg, jo: number, level: () => number, clock: () => number = Date.now, rnd: () => number = Math.random) {
-    this.level = level; this.clock = clock; this.rnd = rnd; this.g = new Game(room, store, { u: BOT, n: 'Máy', z, h: false, cfg, own: [], dr: [] }, clock); this.g.me.jo = Math.max(this.g.me.jo, jo + 1);
-    this.g.onLine = l => { if (l.u !== BOT) this.say(TALK, 1200 + this.rnd() * 1800); }; this.g.onEvent = (_u, e) => { if (e[1] === 'n') this.at = Math.min(this.at, this.clock() + 600 + this.rnd() * 1500); else if (this.rnd() < .6) this.later(700 + this.rnd() * 900, () => this.g.event('e', ['😂', '😎', '🔥', '❤️'][this.any(4)])); };
+    this.level = level; this.clock = clock; this.rnd = rnd; this.g = new Game(room, store, { u: BOT, n: 'Máy', z, h: false, cfg, own: [], dr: [] }, clock); this.g.me.jo = Math.max(this.g.me.jo, jo + 1); this.mate = new Mate(this.g, rnd);
+    this.g.onLine = l => { if (l.u === BOT) return; if (this.g.run) { if (this.g.aboard) this.later(900, () => this.mate.hear(l.s)); } else this.say(TALK, 1200 + this.rnd() * 1800); }; this.g.onEvent = (_u, e) => { if (e[1] === 'n') this.at = Math.min(this.at, this.clock() + 600 + this.rnd() * 1500); else if (this.rnd() < .6) this.later(700 + this.rnd() * 900, () => this.g.event('e', ['😂', '😎', '🔥', '❤️'][this.any(4)])); };
   }
   private any(n: number) { return Math.floor(this.rnd() * n); }
   private later(ms: number, f: () => void) { this.todo.push({ at: this.clock() + ms, f }); }
@@ -34,6 +34,6 @@ export class Bot {
     }
     if (v?.wait.includes(BOT) && now >= this.at) { if (v.stage === 'ask') g.answer(this.pick, false); else if (v.stage === 'show') g.ready(); }
     else if (v?.stage === 'ask' && !v.wait.includes(BOT) && this.asked < NUDGE_AT.length && now - this.born >= NUDGE_AT[this.asked] && now - this.born < LIMIT && g.nudge()) this.asked++;
-    g.tick();
+    this.mate.tick(); g.tick();
   }
 }

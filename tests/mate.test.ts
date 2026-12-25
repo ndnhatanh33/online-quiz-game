@@ -1,0 +1,30 @@
+import test from 'node:test'; import assert from 'node:assert/strict';
+import { STEPS, START, SPLIT, answerOf, bag, can, okE, step, steps, type EView } from '../src/escape.ts'; import { BOT, Bot, pair } from '../src/bot.ts'; import { CLUES, PATIENCE, clueAt } from '../src/mate.ts'; import { Game } from '../src/sync.ts';
+function table(d = 1, seed = 7) {
+  let t = 1e12, x = seed; const rnd = () => (x = (x * 1103515245 + 12345) % 2147483648) / 2147483648, now = () => t, [p, q] = pair(''), disk: Record<string, string> = {}, mem = (k: string) => ({ get: () => JSON.parse(disk[k] ?? 'null'), set: (_k: string, v: unknown) => { disk[k] = JSON.stringify(v); } }), cfg = { t: [], c: 10, g: 1, d };
+  const mk = () => new Game(p, mem('me'), { u: 'a', n: 'Anh', z: 2, h: true, cfg, own: [], dr: [] }, now), bk = () => new Bot(q, mem('bot'), 8, cfg, t, () => 1, now, rnd); const o = { me: mk(), bot: bk(), rnd, reload() { o.me = mk(); o.bot = bk(); }, run(ms: number) { for (let k = 0; k < ms; k += 100) { t += 100; o.bot.tick(); o.me.tick(); } } }; o.run(500); return o;
+}
+const route = (v: EView) => [0, 1, 2, 3].find(k => { const n = step(v.pos, k); return n >= 0 && !v.w.rock.includes(n) && steps(v.w.rock, n, v.w.goal) === steps(v.w.rock, v.pos, v.w.goal) - 1; })!;
+/** Làm một việc mà người chơi ở phía này làm được. */
+function mine(g: Game) { const v = g.ev()!, side = g.side(); if (v.st === 0) for (const i of bag(v, side)) if (STEPS.find(s => s.item === i.id)!.side !== side) return g.send(i.id); for (const s of STEPS) if (can(v, s.id, side)) { if (s.id === 'nav') return g.fly(route(v)) === 'ok'; if (s.id === 'pow' || s.id === 'go') continue; return g.act(s.id, answerOf(s.id, v.w)) === 'ok'; } return false; }
+test('cùng máy: người chỉ làm bên mình và kể manh mối thì luôn thoát, máy không nhập sai lần nào', () => {
+  const sides = new Set<number>(); for (let k = 0; k < 40; k++) { const t = table(k % 3, k * 97 + 1); assert.ok(t.me.embark()); t.run(300); sides.add(t.me.side()); let n = 0;
+    while (!t.me.ev()!.won) { assert.ok(n++ < 500, `kẹt chuyến ${k} màn ${t.me.ev()!.st} ${JSON.stringify(t.me.ev()!.f)}`); assert.ok(!t.me.ev()!.lost, 'hết giờ'); const g = t.me, v = g.ev()!, side = g.side();
+      if (can(v, 'pow', side)) g.grip('pow' + k % 2); else if (can(v, 'go', side)) g.grip('go'); else if (!mine(g)) { const c = CLUES.find(c => clueAt(c.o, v, side) && !g.log.some(l => l.u === 'a' && l.id >= g.run!.at && l.s === c.say(v.w))); if (c) g.chat(c.say(v.w)); else if (v.st === 3 && side === 1 && v.f.engine && !v.f.nav && n % 2) t.bot.mate.order(route(v)); } t.run(1500); }
+    assert.equal(t.me.ev()!.bad, 0); assert.ok(t.me.log.some(l => l.u === BOT)); assert.ok(t.me.log.every(l => l.s.length < 140)); }
+  assert.equal(sides.size, 2);
+});
+test('màn chia khoang: không kể gì thì máy không tự mở khoá', () => { for (let k = 0; k < 20; k++) { const t = table(2, k * 31 + 5); t.me.embark(); t.run(5 * 60000); const v = t.me.ev()!; assert.deepEqual(v.f, {}); assert.equal(v.bad, 0); } });
+test('màn chung phòng: máy đợi rồi mới giúp, nhắn khoan thì chờ, nhắn giúp thì làm liền', () => {
+  const to2 = (d: number) => { const t = table(d, 3); t.me.embark(); t.run(300); const f = t.me.me.e.f; for (const s of STEPS) if (s.st === 0) f[s.id] = 1; t.me.touch(); t.run(300); assert.equal(t.me.ev()!.st, 1); return t; }, n = (t: ReturnType<typeof table>) => Object.keys(t.bot.g.me.e.f).length;
+  const a = to2(1); a.run(PATIENCE[1] * .3); assert.equal(n(a), 0); a.run(PATIENCE[1] * .2); assert.equal(n(a), 1); a.run(PATIENCE[1] - 8000); const m = n(a); a.me.chat('khoan để mình'); a.run(PATIENCE[1] * .8); assert.equal(n(a), m); a.me.chat('giúp với'); a.run(9000); assert.equal(n(a), m + 1);
+  const b = to2(0); b.run(16 * 60000); assert.equal(b.me.ev()!.st, 1); assert.ok(b.me.ev()!.f.wire && b.me.ev()!.f.fuse, 'máy phải gỡ được hết trừ cầu dao'); b.me.grip('pow0'); b.run(1000); assert.equal(b.bot.g.me.e.h, 'pow1'); b.me.grip(''); b.run(300); assert.equal(b.bot.g.me.e.h, ''); assert.equal(b.me.ev()!.st, 1); b.me.grip('pow1'); b.run(2600); assert.equal(b.me.ev()!.st, 2);
+});
+test('máy hiểu câu gõ tay, có dấu hay không dấu', () => { const t = table(); t.me.embark(); t.run(200); const v = t.me.ev()!.w, C = (o: string) => CLUES.find(c => c.o === o)!, x = { ...v, ord: [0, 4, 9, 3], code: '472', gau: [8, 4, 7], pods: [1, 0, 1, 1, 0], pin: '1234' };
+  assert.ok(C('roster').ok('chuot rong ga meo nha', x)); assert.ok(!C('roster').ok('Chuột, Gà, Rồng, Mèo', x)); assert.ok(C('poster').ok('số là 4 7 2', x)); assert.ok(!C('poster').ok('427', x)); assert.ok(C('gauges').ok('oxy 8 nhiệt 4 áp 7', x)); assert.ok(C('gauges').ok('4 7 8', x)); assert.ok(C('beds').ok('sáng tắt sáng sáng tắt', x)); assert.ok(C('it-half').ok('1 và 3', x)); for (const c of CLUES) assert.ok(c.ok(c.say(x), x), c.o); });
+test('một mình: đổi nhân vật qua lại, chốt từng cầu dao, chơi trọn 4 màn và máy đứng ngoài', () => {
+  for (let k = 0; k < 40; k++) { const t = table(k % 3, k + 1); assert.ok(t.me.embark(true)); t.run(300); assert.ok(t.me.alone && !t.bot.g.aboard); const left = t.me.ev()!.left; t.run(2000); assert.ok(t.me.ev()!.left < left); if (k === 3) { t.me.swap(); const s = t.me.side(); t.run(200); t.reload(); t.run(300); assert.equal(t.me.side(), s); } let n = 0, turned = 0;
+    while (!t.me.ev()!.won) { assert.ok(n++ < 300, 'kẹt màn ' + t.me.ev()!.st); const g = t.me, v = g.ev()!; if (can(v, 'pow', 0)) { g.grip('pow0'); t.run(1000); assert.equal(g.me.e.kp, ''); t.run(1000); if (!g.me.e.kp) continue; assert.equal(g.ev()!.st, 1); g.grip('pow0'); t.run(2000); assert.equal(g.ev()!.st, 1); g.grip('pow1'); t.run(2000); assert.equal(g.ev()!.st, 2); } else if (can(v, 'go', 0)) { g.grip('go'); t.run(3500); } else if (!mine(g)) { assert.ok(SPLIT[v.st]); const a = g.self()!.u; g.swap(); assert.notEqual(g.self()!.u, a); assert.equal(g.mate()!.u, a); turned++; } t.run(200); }
+    assert.ok(turned >= 3); assert.equal(t.me.ev()!.bad, 0); assert.equal(Object.keys(t.bot.g.me.e.f).length, 0); t.me.close(); t.run(300); assert.equal(t.me.run, null); }
+  assert.equal(okE({ kp: 'x', sw: 1 }).kp, ''); assert.ok(START > 0);
+});
