@@ -3,7 +3,7 @@
 Nhiều trò chơi chung qua một đường link, chạy trên trình duyệt điện thoại hoặc máy tính. Người chơi không cần tài khoản.
 
 - **Trở thành Tỷ phú**: đố vui cho 2 đến 8 người, có sẵn hơn 1.200 câu hỏi thuộc 20 chủ đề, có câu chọn đáp án, câu đoán emoji và câu sắp xếp.
-- **Escape room**: 2 người cùng phe giải đố để thoát. Có 6 phòng: *Thoát tàu*, *Vụ án biệt thự*, *Bệnh viện bỏ hoang* (có hù dọa), *Kim tự tháp*, *Lâu đài phù thủy*, *Đêm ở bảo tàng*.
+- **Escape room**: 2 người cùng phe giải đố để thoát. Có 10 phòng: *Thoát tàu*, *Vụ án biệt thự*, *Đoàn tàu tốc hành*, *Đêm ở bảo tàng*, *Kim tự tháp*, *Tàu ngầm dưới đáy biển*, *Ngôi nhà cổ ngày Tết*, *Lâu đài phù thủy*, *Trường học lúc nửa đêm* và *Bệnh viện bỏ hoang* (hai phòng cuối có hù dọa).
 
 Chọn trò ở màn hình đầu. Đã vào phòng thì chủ phòng bấm **Đổi trò**.
 
@@ -36,13 +36,15 @@ Trong game có mục **Luật chơi** ở màn hình đầu và trong menu.
 - **Thử thách**: người thua quay ngẫu nhiên, được đổi 1 lần.
 - Ai mất kết nối quá 30 giây thì người còn lại có nút **Bỏ qua**. Mở lại link phòng trên cùng máy, cùng trình duyệt thì chơi tiếp với điểm cũ.
 
-## Sáu phòng escape room
+## Mười phòng escape room
 
 Bấm **Đổi trò** rồi chọn phòng. Mỗi phòng có 4 đến 5 màn, chơi 2 người, cùng Máy hoặc một mình, hình 2D hoặc 3D.
 
-- Năm phòng mới ghép từ 16 dạng câu đố trong `src/rooms/kit.ts`. Mỗi chuyến rút lại dạng đố, đáp án, đồ vật và chỗ để. Máy chủ phòng nhớ 4 chuyến gần nhất của từng phòng để chọn chuyến khác. Kho có hạn nên chơi nhiều vẫn gặp lại dạng quen.
+- Trừ Thoát tàu, chín phòng còn lại ghép từ 22 dạng câu đố trong `src/rooms/kit.ts`. Mỗi chuyến rút lại dạng đố, đáp án, đồ vật và chỗ để. Máy chủ phòng nhớ 4 chuyến gần nhất của từng phòng để chọn chuyến khác. Kho có hạn nên chơi nhiều vẫn gặp lại dạng quen.
 - Nội dung từng phòng ở `src/rooms/data.ts`, hình ở `src/rooms/art.ts`, cách ghép màn ở `src/rooms/build.ts`.
-- **Bệnh viện bỏ hoang** có hình và tiếng giật mình. Vào **Menu** để giảm hù dọa, chỉ ảnh hưởng máy của mình.
+- **Vụ án biệt thự** và **Đoàn tàu tốc hành**: dấu vết rải ở bốn màn đầu, màn cuối phải gọi đúng tên thủ phạm.
+- **Tàu ngầm**: nước dâng dần theo đồng hồ, chỉ là hình, không trừ thêm giờ.
+- **Bệnh viện bỏ hoang** có hình và tiếng giật mình, **Trường học lúc nửa đêm** cũng có nhưng thưa bằng nửa. Vào **Menu** để giảm hù dọa, chỉ ảnh hưởng máy của mình.
 
 ## Luật chung và phòng Thoát tàu
 

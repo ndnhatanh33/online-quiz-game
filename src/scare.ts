@@ -9,8 +9,8 @@ export class Scare {
   private id = ''; private list: Fright[] = []; private i = 0; private box: HTMLElement; private calm: boolean;
   constructor(box: HTMLElement, calm: boolean) { this.box = box; this.calm = calm; }
   /** ms: thời gian đã chơi. soft: máy này xin giảm hù dọa. busy: đang mở bảng chat hay gợi ý thì mặt ma chờ. */
-  tick(id: string, seed: number, ms: number, soft: boolean, busy: boolean) {
-    if (this.id !== id) { this.id = id; this.list = plan(seed); this.i = this.list.findIndex(f => f.at > ms); if (this.i < 0) this.i = this.list.length; }
+  tick(id: string, seed: number, ms: number, soft: boolean, busy: boolean, mild = false) {
+    if (this.id !== id) { this.id = id; this.list = plan(seed, mild); this.i = this.list.findIndex(f => f.at > ms); if (this.i < 0) this.i = this.list.length; }
     const f = this.list[this.i]; if (!f || ms < f.at || busy && f.k === 'face') return; this.i++; if (ms - f.at > 20000) return; this.show(f.k, soft || this.calm, f.at);
   }
   stop() { this.id = ''; this.box.replaceChildren(); }

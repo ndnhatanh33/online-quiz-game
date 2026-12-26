@@ -66,6 +66,8 @@ jobs:
         include:
           - { g: cu, t: noi-chuyen cung-may-3d mot-minh-2d dau-may het-gio-webrtc het-gio-mqtt }
           - { g: tau, t: thoat-tau-webrtc thoat-tau-mqtt }
+          - { g: phong-moi-2d, t: phong-tau-ngam-mqtt phong-toc-hanh }
+          - { g: phong-moi-3d, t: phong-nha-tet phong-truong-dem }
           - { g: phong-2d, t: phong-biet-thu phong-benh-vien phong-bao-tang phong-benh-vien-mqtt }
           - { g: phong-3d, t: phong-kim-tu-thap phong-lau-dai phong-lau-dai-mqtt }
     runs-on: ubuntu-latest

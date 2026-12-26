@@ -39,7 +39,11 @@ const _ = -99, MOOD: { root: number[]; mel: number[]; lead: OscillatorType; up: 
   { root: [49, 52, 49, 46], mel: [_, _, _, _, 13, _, _, _, _, _, _, _, 6, _, _, _], lead: 'sine', up: 8, tick: 0, gap: .42 },
   { root: [73, 73, 78, 73], mel: [0, 1, 4, _, 5, 4, 1, _, 0, _, 1, _, 4, _, _, _], lead: 'triangle', up: 4, tick: 2, gap: .26 },
   { root: [98, 82, 110, 73], mel: [0, _, 7, _, 12, _, 16, _, 14, _, 12, _, 7, _, _, _], lead: 'sine', up: 4, tick: 0, gap: .28 },
-  { root: [82, 82, 98, 73], mel: [0, _, 0, 3, _, 5, _, 6, 5, _, 3, _, 0, _, _, _], lead: 'square', up: 2, tick: 2, gap: .21 } ];
+  { root: [82, 82, 98, 73], mel: [0, _, 0, 3, _, 5, _, 6, 5, _, 3, _, 0, _, _, _], lead: 'square', up: 2, tick: 2, gap: .21 },
+  { root: [98, 110, 131, 98], mel: [0, _, 4, 7, 9, _, 7, _, 12, _, 9, 7, 4, _, 0, _], lead: 'triangle', up: 4, tick: 2, gap: .22 },
+  { root: [55, 55, 49, 58], mel: [12, _, _, _, _, _, 7, _, _, _, _, _, 10, _, _, _], lead: 'sine', up: 8, tick: 0, gap: .4 },
+  { root: [62, 58, 65, 62], mel: [0, _, 3, _, 8, _, 7, _, _, _, 3, _, 2, _, _, _], lead: 'sine', up: 8, tick: 1, gap: .34 },
+  { root: [82, 82, 73, 87], mel: [0, _, 3, 7, _, 3, 10, _, 7, _, 3, _, 5, _, 2, _], lead: 'triangle', up: 4, tick: 2, gap: .18 } ];
 function hum(i: number, at: number) { const s = MOOD[bgm.mood] ?? MOOD[0], n = i % 64, root = s.root[n >> 4], m = s.mel[n % 16]; if (n % 16 === 0) { tone(root, at, s.gap * 14, 'triangle', .2); tone(root * 1.5, at + .1, s.gap * 13, 'sine', .1); } if (s.tick && n % 2 === 0) { if (s.tick === 1) tone(n % 4 ? 1200 : 1500, at, .03, 'square', .014); else if (n % 4 === 0) tone(120, at, .14, 'sine', .16, 60); else noise(at, .03, .025); } if (m !== _ && (n >> 4) % 2 === 0 || n % 16 === 8) tone(root * s.up * 2 ** ((m === _ ? 0 : m) / 12), at, s.gap * 3, s.lead, s.lead === 'square' ? .035 : .07); }
 export const bgm = { on: true, /** trong trận thì nhỏ lại */ low: false, /** đang trong escape room thì chơi bài khác */ ship: false, /** bài của phòng nào, xem MOOD */ mood: 0, /** có người bật mic thì nhường tiếng */ duck: false };
 /** Bật, tắt hoặc chỉnh nhỏ nhạc nền theo bgm; gọi lại bao nhiêu lần cũng được. */
