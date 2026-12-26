@@ -14,7 +14,9 @@ Trang cài được ra màn hình chính như một app, không qua CH Play hay 
 - **Android:** mở bằng Chrome, bấm **Cài app** trong game (hoặc ba chấm > *Thêm vào màn hình chính*).
 - **iPhone:** mở bằng Safari, bấm **Chia sẻ** > *Thêm vào MH chính* > *Thêm*.
 
-Vào phòng: chủ phòng bấm **Tạo phòng** và đọc mã 6 ký tự, người kia bấm **Nhập mã phòng** rồi gõ mã (dán link cũng được). Mã dùng trong 15 phút, chỉ khi còn ở phòng chờ và máy chủ phòng đang mở game. Người dùng app và người dùng trình duyệt vào chung phòng được.
+Vào phòng khỏi cần mã: mỗi máy bấm **Đặt mật khẩu chung** một lần và gõ giống nhau (từ 10 ký tự). Hai máy hiện ba hình giống nhau là đúng. Từ đó mở game là thấy nhau, ai bấm **Tạo phòng** thì máy kia có nút **Vào phòng của...** (`src/group.ts`). Cả hai phải đang mở game. Máy chỉ lưu khoá sinh từ mật khẩu; ai biết mật khẩu đều vào được phòng.
+
+Vào bằng mã: chủ phòng bấm **Tạo phòng** và đọc mã 6 ký tự, người kia bấm **Nhập mã phòng** rồi gõ mã (dán link cũng được). Mã dùng trong 15 phút, chỉ khi còn ở phòng chờ và máy chủ phòng đang mở game. Người dùng app và người dùng trình duyệt vào chung phòng được.
 
 Tắt app giữa trận thì mở lại và bấm **Vào lại phòng đang chơi**, trong vòng 12 giờ. App vẫn cần mạng để mở.
 
