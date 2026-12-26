@@ -32,7 +32,14 @@ class Broker {
   }
   /** Vừa mở lại màn hình hoặc có mạng lại: nối ngay, khỏi đợi hết giờ chờ. */
   kick() { this.wait = 1000; if (this.again) { clearTimeout(this.again); this.open(); } }
+  close() { const w = this.ws; this.ws = null; this.ok = false; clearTimeout(this.again); this.again = 0; w?.close(); }
   send(p: Uint8Array) { if (this.ok && this.ws!.readyState === 1 && this.ws!.bufferedAmount < 200000) this.ws!.send(frame(0x30, str(this.topic), p) as BufferSource); }
+}
+
+/** Nghe một chủ đề trên mọi máy chủ, dùng cho mã phòng ngắn. */
+export function wire(topic: string, on: (p: Uint8Array) => void, up: () => void) {
+  const bs = BROKERS.map(u => new Broker(u, 'ttp/' + topic, on, up)), kick = () => { if (document.visibilityState === 'visible') for (const b of bs) b.kick(); }; document.addEventListener('visibilitychange', kick); addEventListener('online', kick);
+  return { send: (p: Uint8Array) => { for (const b of bs) b.send(p); }, close: () => { document.removeEventListener('visibilitychange', kick); removeEventListener('online', kick); for (const b of bs) b.close(); } };
 }
 
 /** Mã phòng ngẫu nhiên, vừa để tìm nhau vừa để sinh khóa. */

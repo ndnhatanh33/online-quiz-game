@@ -7,12 +7,23 @@ Nhiều trò chơi chung qua một đường link, chạy trên trình duyệt �
 
 Chọn trò ở màn hình đầu. Đã vào phòng thì chủ phòng bấm **Đổi trò**.
 
+## Cài thành app và vào phòng bằng mã
+
+Trang cài được ra màn hình chính như một app, không qua CH Play hay App Store.
+
+- **Android:** mở bằng Chrome, bấm **Cài app** trong game (hoặc ba chấm > *Thêm vào màn hình chính*).
+- **iPhone:** mở bằng Safari, bấm **Chia sẻ** > *Thêm vào MH chính* > *Thêm*.
+
+Vào phòng: chủ phòng bấm **Tạo phòng** và đọc mã 6 ký tự, người kia bấm **Nhập mã phòng** rồi gõ mã (dán link cũng được). Mã dùng trong 15 phút, chỉ khi còn ở phòng chờ và máy chủ phòng đang mở game. Người dùng app và người dùng trình duyệt vào chung phòng được.
+
+Tắt app giữa trận thì mở lại và bấm **Vào lại phòng đang chơi**, trong vòng 12 giờ. App vẫn cần mạng để mở.
+
 ## Cách chơi Trở thành Tỷ phú
 
 Trong game có mục **Luật chơi** ở màn hình đầu và trong menu.
 
 1. Mở trang, nhập tên và chọn con giáp.
-2. Bấm nút mã QR để mời: quét mã hoặc gửi link phòng.
+2. Bấm nút mã QR để mời: đọc mã 6 ký tự, quét QR hoặc gửi link phòng.
 3. Chủ phòng để **Ngẫu nhiên** cho game tự phối các chủ đề, hoặc tự chọn chủ đề. Chọn số câu (10, 15 hoặc 20) rồi bấm **Cất cánh**. Khách vào sau khi trận bắt đầu thì chỉ xem.
 4. Chọn đáp án rồi **nhấn giữ** nút ở giữa để chốt. Đủ người chốt mới lật đáp án. Mỗi câu tối đa **1 phút**, hết giờ mà chưa chốt thì 0 điểm câu đó.
 5. Tất cả bấm **Tiếp** để sang câu sau.
@@ -114,7 +125,7 @@ Hai máy phải mở cùng một bản, nếu không câu đố sẽ khác nhau.
 ## Giới hạn
 
 - Các máy tìm nhau qua 3 server MQTT công cộng miễn phí, rồi nối thẳng bằng WebRTC. Không nối thẳng được thì đi tiếp qua MQTT. Các server này không cam kết luôn hoạt động.
-- Dữ liệu phòng được mã hoá bằng mã trong link. Ai có link đều vào được phòng.
+- Dữ liệu phòng được mã hoá bằng mã trong link. Ai có link đều vào được phòng. Mã 6 ký tự chỉ dùng để xin mã dài đó (`src/code.ts`), dễ đọc hơn nhưng kém kín hơn link nên hết hạn sau 15 phút.
 - Đáp án nằm trong mã nguồn của trang, nên người cố tình vẫn xem trước được.
 
 ## Chạy trên máy
