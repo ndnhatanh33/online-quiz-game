@@ -1,4 +1,5 @@
 import test from 'node:test'; import assert from 'node:assert/strict';
+import { ROOMS } from '../src/rooms/data.ts';
 import { levers, trueTime, fresh, defOf, ITEMS, STEPS, TIME, MORE, START, answerOf, bag, can, eview, newE, okE, okRun, sideOf, stars, step, steps, world, GW, GH, type EPlay, type Run } from '../src/escape.ts'; import { Game } from '../src/sync.ts';
 const seats = [{ u: 'a', n: 'A', z: 0 }, { u: 'b', n: 'B', z: 1 }], run = (seed: number, d = 1): Run => ({ id: 'e1', at: 1, seed, d, k: 'tau', ps: seats });
 test('mật mã: 3000 chuyến đều hợp lệ, mỗi chuyến một khác', () => {
@@ -36,4 +37,30 @@ test('dữ liệu rác không làm hỏng', () => { for (const v of [null, 1, []
 test('Thoát tàu: chuyến mới khác luật và dạng đố với chuyến vừa chơi', () => { for (let i = 0; i < 60; i++) { const old = defOf('tau', i * 31)[1].sig, now = defOf('tau', fresh('tau', [old]))[1].sig; assert.ok(now.filter(x => old.includes(x)).length <= 3); } });
 test('máy thấy thắng sau, đồng hồ đã nhích thêm chưa kịp báo: kết quả vẫn giống nhau', () => {
   const { n, a, b, L, R } = duo(); toStage(n, L, R, 3); const f = Object.fromEntries(a.ev()!.d.steps.map(s => [s.id, 1])); b.me.e.ms += 700; /* chưa touch nên máy a chưa biết */ a.me.e.f = f; a.touch(); n.go(600, a, b); assert.ok(a.ev()!.won && b.ev()!.won); assert.equal(a.ev()!.left, b.ev()!.left);
+});
+
+/* ---------- Mất mạng ---------- */
+/** Một người tự làm hết cả hai phần, đổi nhân vật khi cần. until: dừng ở màn nào. */
+function carry(n: Net, g: Game, until = 99, max = 99) {
+  const go = (ms = 200) => n.go(ms, g), on = (s: number) => { if (g.side() !== s) { g.swap(); assert.equal(g.side(), s); } }; let done = 0;
+  for (let k = 0; k < 400 && done < max; k++) {
+    const v = g.ev()!; if (v.won || v.st >= until) return; const end = v.d.ends[v.st][0]; assert.ok(!v.lost);
+    const t = v.d.steps.find(s => s.st === v.st && !v.f[s.id] && (s.need ?? []).every(x => v.f[x]) && s.id !== 'go' && s.id !== 'pow' && (!s.item || v.d.items.some(i => i.id === s.item && v.f[i.from])));
+    if (t) { done++; if (t.id === v.nav?.id) { on(t.side!); const { rock, goal } = v.nav; while (!g.ev()!.f[t.id]) { const p = g.ev()!.pos, d = [0, 1, 2, 3].find(k => { const c = step(p, k); return c >= 0 && !rock.includes(c) && steps(rock, c, goal) === steps(rock, p, goal) - 1; })!; assert.equal(g.fly(d), 'ok'); go(100); } continue; }
+      if (t.side !== undefined) on(t.side); if (t.item && !bag(g.ev()!, g.side()).some(i => i.id === t.item)) { const s = g.side(); on(1 - s); assert.ok(g.send(t.item), 'gửi ' + t.item); go(); on(s); } solve(g, t.id); go(); continue; }
+    if (end === 'pow') { g.grip('pow0'); go(1800); g.grip('pow1'); go(1800); } else if (end === 'go') { g.grip('go'); go(3400); } else assert.fail('kẹt ở màn ' + v.st);
+  }
+}
+const KINDS = ['tau', ...ROOMS.map(r => r.k)], trip = (k: string) => { const n = new Net(), a = n.game('a', true), b = n.game('b'); n.go(300, a, b); a.me.cfg = { ...a.me.cfg, r: k }; a.touch(); n.go(300, a, b); assert.ok(a.embark()); n.go(300, a, b); assert.equal(b.run!.k, k); return { n, a, b }; };
+test('chưa đủ 30 giây thì chưa làm thay được; làm thay thì đồng hồ chạy lại', () => {
+  const { n, a, b, L } = duo(), left = () => a.ev()!.left; assert.equal(a.cover(), false); n.off.add('b'); n.go(25000, a); assert.equal(a.canCover, false); assert.equal(a.cover(), false); const was = left(); n.go(6000, a); assert.equal(left(), was); assert.ok(a.canCover); assert.ok(a.cover()); assert.ok(a.one && !a.alone); n.go(5000, a); assert.ok(was - left() >= 4500);
+  const s = a.side(); a.swap(); assert.equal(a.side(), 1 - s); assert.equal(a.self()!.u, 'b'); /* tải lại trang giữa lúc làm thay */ const c = n.game('a', true); n.go(300, c); assert.ok(c.covering); assert.equal(c.side(), 1 - s); void L;
+  const said: string[] = []; c.onNote = x => said.push(x); n.off.clear(); n.go(500, c, b); assert.ok(!c.covering && !c.one); assert.equal(c.side(), s); assert.equal(b.side(), 1 - s); assert.deepEqual(said, ['B đã vào lại và nhận phần của mình']); c.swap(); assert.equal(c.side(), s, 'bạn về rồi thì không đổi được nữa');
+});
+test('làm thay từ đầu tới cuối: phòng nào cũng thoát được, dù là chủ phòng hay khách', () => { for (const k of KINDS) for (let i = 0; i < 12; i++) { const { n, a, b } = trip(k), [x, y] = i % 2 ? [a, 'b'] : [b, 'a']; n.off.add(y); n.go(31000, x); assert.ok(x.cover(), k); carry(n, x); assert.ok(x.ev()!.won, k); } });
+test('bạn vào lại giữa chừng ở bất kỳ bước nào: gộp đúng, hai máy như nhau, chơi tiếp thoát được', () => { for (const k of KINDS) for (let i = 0; i < 12; i++) { const { n, a, b } = trip(k); n.off.add('b'); n.go(31000, a); a.cover(); carry(n, a, 99, 2 + i * 3); n.off.clear(); n.go(600, a, b); assert.ok(!a.covering); assert.deepEqual(a.ev()!.f, b.ev()!.f); assert.equal(a.ev()!.st, b.ev()!.st); assert.notEqual(a.side(), b.side()); if (a.ev()!.won) continue; n.off.add('a'); n.go(31000, b); assert.ok(b.cover()); carry(n, b); assert.ok(b.ev()!.won, k); n.off.clear(); n.go(600, a, b); assert.ok(a.ev()!.won); } });
+test('hai máy cùng tưởng nhau mất mạng, cùng chơi tiếp: nối lại thì gộp, không kẹt', () => { for (const k of KINDS) for (let i = 0; i < 12; i++) { const { n, a, b } = trip(k); n.off.add('a').add('b'); n.go(31000, a, b); assert.ok(a.cover() && b.cover()); carry(n, a, 99, 1 + i); carry(n, b, 99, 14 - i); n.off.clear(); n.go(800, a, b); assert.ok(!a.covering && !b.covering); assert.deepEqual(a.ev()!.f, b.ev()!.f); assert.ok(Math.abs(a.ev()!.left - b.ev()!.left) < 1500); if (a.ev()!.won) continue; n.off.add('b'); n.go(31000, a); assert.ok(a.cover()); carry(n, a); assert.ok(a.ev()!.won, k); } });
+test('mạng của mình rớt thì không đổ cho bạn kia; bạn tự thoát thì nói là thoát', () => {
+  const { n, a, b } = duo(), said: string[] = [], l = { d: false, left: false }; (a as any).room.link = { down: () => l.d, of: () => ({ st: 1, ms: 40, direct: true }), left: () => l.left }; a.onNote = x => said.push(x); n.go(300, a, b); assert.equal(a.link('b').st, 1); assert.equal(a.link('a').left, false);
+  l.d = true; n.off.add('b'); n.go(500, a); assert.ok(a.down); assert.equal(a.link('b').st, 2); assert.deepEqual(said, []); l.d = false; n.off.clear(); n.go(500, a, b); assert.deepEqual(said, []); n.off.add('b'); n.go(500, a); l.left = true; n.off.clear(); n.go(500, a, b); n.off.add('b'); n.go(500, a); assert.deepEqual(said, ['B mất kết nối', 'B đã vào lại', 'B đã thoát game']); assert.ok(a.link('b').left);
 });

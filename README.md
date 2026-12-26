@@ -94,6 +94,15 @@ Bấm **Chơi một mình** ở màn hình đầu, để nguyên game **Tỷ ph�
 
 Máy theo đúng luật như người, nhưng chỉ nhắc bạn tối đa 2 lần mỗi câu.
 
+## Khi mạng yếu
+
+- Mất mạng hay tải lại trang thì game tự nối lại, trận và điểm vẫn còn.
+- Phòng chờ và **Menu** có chấm màu cạnh tên: xanh là tốt, vàng là chập chờn, đỏ là mất. Nối thẳng thì có thêm độ trễ (ms).
+- Máy bạn rớt mạng thì hiện **Mạng của bạn đang rớt**, không báo nhầm là người kia mất kết nối. Người kia tự đóng game thì báo **đã thoát game**.
+- Tỷ phú: vắng quá 30 giây thì có nút **Bỏ qua**.
+- Escape room: đồng hồ dừng khi có người mất mạng. Quá 30 giây thì người còn lại có nút **Làm luôn phần của** bạn, chơi cả hai nhân vật bằng nút **Đổi**. Bạn vào lại thì tự nhận phần của mình, đồ và cửa đã mở vẫn còn.
+- Khoá màn hình hoặc sang app khác thì điện thoại có thể ngắt game, máy kia thấy như mất kết nối. Mở lại game là tự nối.
+
 ## Nói chuyện bằng mic
 
 Bấm nút mic ở phòng chờ, trong trận hoặc trong escape room (`src/voice.ts`). Mic luôn tắt khi vừa vào trang. Tiếng đi thẳng giữa các máy bằng WebRTC, có mã hóa, không qua máy chủ nào và không ghi lại. Mạng không cho nối thẳng thì game vẫn chơi được qua MQTT nhưng không nói chuyện được; muốn chạy trên mọi mạng phải thêm máy chủ TURN.
