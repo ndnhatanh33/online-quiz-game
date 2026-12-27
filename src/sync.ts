@@ -6,7 +6,7 @@ import type { RoomLike } from './p2p.ts';
 
 export interface Cfg { /** chỉ số chủ đề */ t: number[]; c: number; /** 1 là chơi escape room */ g?: number; /** 1 là không xen câu emoji và sắp xếp */ m?: number; /** mã phòng, không có là Thoát tàu */ r?: string; /** mức của escape room, 0 đến 2 */ d?: number }
 export type Ev = [id: number, kind: 'e' | 'n', val: string];
-export interface State { /** mã bản game của máy này */ b?: string; u: string; n: string; z: number; /** bản số mấy, chỉ tăng */ t: number; /** giờ vào phòng */ jo: number; /** người tạo phòng */ h: boolean; /** trận đã đóng gần nhất */ x: number; cfg: Cfg; /** số câu import */ xn: number; own: Q[]; dr: string[]; /** trận đang biết */ mat: number; mid: string; p: Play; /** phần của mình trong Thoát tàu */ e: EPlay; ch: [number, string][]; ev: Ev[]; /** đang bật mic */ vo?: boolean; /** những câu có sẵn đã gặp, mỗi ký tự 6 câu; chỉ gửi khi ở phòng chờ */ sn?: string }
+export interface State { /** mã bản game của máy này */ b?: string; u: string; n: string; z: number; /** bản số mấy, chỉ tăng */ t: number; /** giờ vào phòng */ jo: number; /** người tạo phòng */ h: boolean; /** trận đã đóng gần nhất */ x: number; cfg: Cfg; /** số câu import */ xn: number; own: Q[]; dr: string[]; /** trận đang biết */ mat: number; mid: string; p: Play; /** phần của mình trong Thoát tàu */ e: EPlay; ch: [number, string][]; ev: Ev[]; /** đang bật mic */ vo?: boolean; /** không nghe được đường thẳng, nhờ gửi tiếng qua MQTT */ vw?: boolean; /** đếm số lần nghe tiếng mình dội về */ ve?: number; /** những câu có sẵn đã gặp, mỗi ký tự 6 câu; chỉ gửi khi ở phòng chờ */ sn?: string }
 const B64 = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_';
 export const pack = (pool: readonly Q[], seen: ReadonlySet<string>) => { let s = ''; for (let i = 0; i < pool.length; i += 6) { let n = 0; for (let k = 0; k < 6; k++) if (pool[i + k] && seen.has(pool[i + k].id)) n |= 1 << k; s += B64[n]; } return s.replace(/A+$/, ''); };
 export const unpack = (pool: readonly Q[], s: string) => pool.filter((_, i) => B64.indexOf(s[Math.floor(i / 6)] ?? 'A') >> i % 6 & 1).map(q => q.id);
@@ -36,7 +36,7 @@ export function okPlay(v: unknown): Play {
 export const okCfg = (v: unknown): Cfg => { const o = obj(v); return { t: [...new Set(arr(o?.t).filter(i => Number.isInteger(i) && i >= 0 && i < TOPICS.length))], c: COUNTS.includes(o?.c) ? o!.c : COUNTS[0], ...(o?.g === 1 ? { g: 1 } : {}), ...(o?.m === 1 ? { m: 1 } : {}), ...([0, 1, 2].includes(o?.d) ? { d: o!.d } : {}), ...(typeof o?.r === 'string' && roomOf(o.r) ? { r: o.r } : {}) }; };
 export function okState(v: unknown): State | null {
   const o = obj(v), u = idOf(o?.u); if (!o || !u) return null;
-  return { b: idOf(o.b), u, n: text(o.n, 14) || 'Người chơi', z: int(o.z, 0, ZOO - 1), t: num(o.t), jo: num(o.jo), h: o.h === true, x: num(o.x), cfg: okCfg(o.cfg), xn: int(o.xn, 0, 500), own: arr(o.own).slice(0, OWN_MAX).map(okQ).filter(q => !!q), dr: arr(o.dr).slice(0, 12).map(d => text(d, 90)).filter(Boolean), mat: num(o.mat), mid: idOf(o.mid), p: okPlay(o.p), e: okE(o.e), vo: o.vo === true, sn: typeof o.sn === 'string' && /^[\w-]{1,600}$/.test(o.sn) ? o.sn : '',
+  return { b: idOf(o.b), u, n: text(o.n, 14) || 'Người chơi', z: int(o.z, 0, ZOO - 1), t: num(o.t), jo: num(o.jo), h: o.h === true, x: num(o.x), cfg: okCfg(o.cfg), xn: int(o.xn, 0, 500), own: arr(o.own).slice(0, OWN_MAX).map(okQ).filter(q => !!q), dr: arr(o.dr).slice(0, 12).map(d => text(d, 90)).filter(Boolean), mat: num(o.mat), mid: idOf(o.mid), p: okPlay(o.p), e: okE(o.e), vo: o.vo === true, vw: o.vw === true, ve: int(o.ve, 0, 1e6), sn: typeof o.sn === 'string' && /^[\w-]{1,600}$/.test(o.sn) ? o.sn : '',
     ch: arr(o.ch).slice(-12).filter(c => Array.isArray(c) && Number.isFinite(c[0])).map(c => [c[0], text(c[1], 140)] as [number, string]).filter(c => c[1]), ev: arr(o.ev).slice(-6).filter(e => Array.isArray(e) && Number.isFinite(e[0]) && (e[1] === 'n' || e[1] === 'e' && EMO.includes(e[2]))).map(e => [e[0], e[1], text(e[2], 24)] as Ev) };
 }
 
@@ -55,7 +55,8 @@ export class Game {
   /** Báo cho phòng biết mình đã gặp những câu nào, để chủ phòng tránh ra lại. */
   recall(sn: string) { if ((this.me.sn ?? '') !== sn) { this.me.sn = sn; this.touch(); } }
   /** Bật hoặc tắt mic: báo cho cả phòng biết để mở loa. */
-  speak(on: boolean) { if (!!this.me.vo !== on) { this.me.vo = on; this.touch(); } }
+  /** on: mic đang bật. want: cần bạn gửi tiếng qua MQTT vì không nghe được đường thẳng. echo: số lần nghe tiếng mình dội về. */
+  speak(on: boolean, want = false, echo = 0) { const m = this.me; if (!!m.vo !== on || !!m.vw !== want || (m.ve ?? 0) !== echo) { m.vo = on; m.vw = want; m.ve = echo; this.touch(); } }
   get now() { return this.clock(); }
   get closed() { let x = this.me.x; for (const o of this.others.values()) x = Math.max(x, o.s.x); return x; }
   /** Mọi người đang có mặt, kể cả mình, theo thứ tự vào phòng. */

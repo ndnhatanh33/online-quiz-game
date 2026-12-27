@@ -105,7 +105,13 @@ Máy theo đúng luật như người, nhưng chỉ nhắc bạn tối đa 2 l�
 
 ## Nói chuyện bằng mic
 
-Bấm nút mic ở phòng chờ, trong trận hoặc trong escape room (`src/voice.ts`). Mic luôn tắt khi vừa vào trang. Tiếng đi thẳng giữa các máy bằng WebRTC, có mã hóa, không qua máy chủ nào và không ghi lại. Mạng không cho nối thẳng thì game vẫn chơi được qua MQTT nhưng không nói chuyện được; muốn chạy trên mọi mạng phải thêm máy chủ TURN.
+Bấm nút mic để nói. Mic luôn tắt khi vừa vào trang. Có người bật mic thì nhạc nền tắt, hiệu ứng nhỏ lại.
+
+- **Hai đường tiếng:** nối thẳng được thì đi bằng WebRTC. Không nối được, hoặc nối được mà 4 giây không có tiếng, thì tự chuyển sang MQTT, được thì tự về lại. Tiếng qua MQTT nén ADPCM 16 kHz (khoảng 0,5 MB mỗi phút nói cho mỗi server, gửi qua hai server), mã hoá bằng khoá phòng, chỉ gửi khi có người nói. Đường này trễ hơn và phụ thuộc server công cộng miễn phí.
+- **Menu > Mic và loa** có ba chế độ: **Loa ngoài** (bạn kia nói thì mic mình tạm khép), **Đeo tai nghe** (hai bên nói cùng lúc), **Bấm giữ để nói** (hợp khi hai máy ở chung phòng).
+- Cùng màn đó có thanh đo mic, nút thu 3 giây rồi nghe lại, và cho biết tiếng đang đi đường nào, trễ và mất bao nhiêu.
+- Game nghe thấy tiếng mình dội về thì báo máy bên kia khép mic chặt hơn trong 1 phút.
+- Code: `src/voice.ts` (trình duyệt), `src/voice-relay.ts` (nén, bộ đệm, cổng mic). Đo server: `node tests/voice-probe.mjs`.
 
 ## Nhạc nền
 

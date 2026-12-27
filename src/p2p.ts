@@ -2,8 +2,10 @@
 // 1. Các máy tìm nhau qua vài máy chủ MQTT công cộng miễn phí. Mọi gói tin đều mã hóa bằng khóa sinh từ mã phòng trong link.
 // 2. Tìm thấy rồi thì nối thẳng với nhau bằng WebRTC. Mạng nào không cho nối thẳng (hay gặp ở 4G) thì trạng thái đi tiếp qua MQTT.
 export interface PeerLike { peer: string; presence: Readonly<Record<string, unknown>> }
-/** Tiếng nói, chỉ có khi hai máy nối thẳng. */
-export interface Voice { /** gắn mic của mình, null là tắt */ send(t: MediaStreamTrack | null): void; /** tiếng của một máy, null nếu chưa nối thẳng */ track(peer: string): MediaStreamTrack | null; /** độ lớn 0 đến 1 */ level(peer: string): number }
+/** Đường chở tiếng qua MQTT, chủ đề và kết nối riêng nên không làm chậm game. on nhận gói của máy khác, có thể trùng. */
+export interface Line { send(b: Uint8Array): void; /** một gói của mình đi tới máy chủ rồi về lại mất bao lâu, 0 là chưa đo được */ ms(): number; ok(): boolean; close(): void }
+/** Tiếng nói. track và stats chỉ có khi hai máy nối thẳng; line dùng khi không nối thẳng được. */
+export interface Voice { /** gắn mic của mình, null là tắt */ send(t: MediaStreamTrack | null): void; /** tiếng của một máy, null nếu chưa nối thẳng */ track(peer: string): MediaStreamTrack | null; /** độ lớn 0 đến 1 */ level(peer: string): number; /** gói tiếng đã nhận và đã mất qua đường nối thẳng */ stats(peer: string): Promise<{ got: number; lost: number } | null>; line(on: (peer: string, b: Uint8Array) => void): Line }
 /** Sức khoẻ đường truyền. down: chính máy này rớt mạng. of: st 1 là chập chờn, ms là độ trễ đi về (0 nếu chưa đo được). left: máy kia chủ động thoát. */
 export interface Link { down(): boolean; of(peer: string): { st: 0 | 1; ms: number; direct: boolean } | null; left(peer: string): boolean }
 export interface RoomLike { voice?: Voice; link?: Link; presence(p: Record<string, unknown>): void; peers(): readonly PeerLike[]; connected(): boolean; via(): string }
@@ -67,6 +69,7 @@ export async function p2pRoom(s: { topic: string; key: Uint8Array }): Promise<Ro
     o.at = Date.now(); if (via < 0) o.dcAt = o.at; if (m.p && typeof m.p === 'object' && m.n > o.n) { o.n = m.n; if (via >= 0) o.via = via; o.peer = { peer: m.f, presence: m.p }; } if (m.to === id && m.sdp && m.sid) void signal(o, m);
   };
   const bs = BROKERS.map((u, i) => new Broker(u, 'ttp/' + s.topic, async p => { const m = await open(p); if (m) got(m, i); }, () => { dirty = true; lastAll = 0; }));
+  /** kết nối riêng của tiếng nói */ let vl: Broker[] = [];
   const cast = async (m: Msg, only = -1) => { const p = await seal(m); if (only >= 0 && bs[only].ok) bs[only].send(p); else for (const b of bs) b.send(p); };
 
   /* WebRTC: máy có id nhỏ hơn mời, máy kia trả lời; gom sẵn địa chỉ rồi mới gửi nên chỉ cần 2 tin */
@@ -91,10 +94,19 @@ export async function p2pRoom(s: { topic: string; key: Uint8Array }): Promise<Ro
     // qua MQTT: báo có mặt 3 giây một lần trên mọi máy chủ; ai chưa nối thẳng được thì gửi ngay khi có thay đổi
     if (now - lastAll > 3000) { lastAll = now; dirty = false; void cast({ f: id, n: ++n, p: mine }); direct(); } else if (dirty) { dirty = false; if ([...all.values()].some(o => !live(o))) void cast({ f: id, n: ++n, p: mine }); }
   }, 80);
-  const kick = () => { if (document.visibilityState === 'visible') { for (const b of bs) b.kick(); lastAll = 0; } }; document.addEventListener('visibilitychange', kick); addEventListener('online', kick);
+  const kick = () => { if (document.visibilityState === 'visible') { for (const b of [...bs, ...vl]) b.kick(); lastAll = 0; } }; document.addEventListener('visibilitychange', kick); addEventListener('online', kick);
   addEventListener('pagehide', e => { if (!e.persisted) void cast({ f: id, n: ++n, bye: 1 }); });
   return {
-    voice: RTC ? { send: t => { mic = t; for (const o of all.values()) { plug(o); if (t && !live(o)) o.fails = 0; } }, track: k => { const o = all.get(k); return o && live(o) && o.au?.currentDirection === 'sendrecv' ? o.au.receiver.track : null; }, level: k => { try { return all.get(k)?.au?.receiver.getSynchronizationSources()[0]?.audioLevel ?? 0; } catch { return 0; } } } : undefined,
+    voice: { send: t => { mic = t; for (const o of all.values()) { plug(o); if (t && !live(o)) o.fails = 0; } }, track: k => { const o = all.get(k); return o && live(o) && o.au?.currentDirection === 'sendrecv' ? o.au.receiver.track : null; }, level: k => { try { return all.get(k)?.au?.receiver.getSynchronizationSources()[0]?.audioLevel ?? 0; } catch { return 0; } },
+      stats: async k => { const o = all.get(k), r = o && live(o) ? o.au?.receiver : null; if (!r) return null; try { let x: { got: number; lost: number } | null = null; (await r.getStats()).forEach(s => { if (s.type === 'inbound-rtp') x = { got: s.packetsReceived ?? 0, lost: s.packetsLost ?? 0 }; }); return x; } catch { return null; } },
+      line: on => {
+        // HiveMQ không mất gói khi đo, EMQX mất 3 đến 4% nhưng nhanh hơn: gửi cả hai, bên nghe bỏ gói trùng. Server thứ ba chỉ dùng khi thiếu.
+        const head = te.encode(id), sent = new Map<string, number>(); for (const b of vl) b.close(); let ms = 0, off = false; const tag = (b: Uint8Array) => b.slice(0, 12).join();
+        const vs = vl = [1, 0, 2].filter(i => BROKERS[i]).map(i => new Broker(BROKERS[i], `ttp/${s.topic}/v`, async p => { if (off || p.length > 2000 || p.length < 44) return; const k = tag(p), t = sent.get(k); if (t !== undefined) { sent.delete(k); const d = Date.now() - t; ms = ms ? ms + (d - ms) * .2 : d; return; }
+          try { const b = new Uint8Array(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: p.slice(0, 12) as BufferSource, additionalData: te.encode('v') }, key, p.slice(12) as BufferSource)), f = td.decode(b.slice(0, 16)); if (!off && f !== id && !dead.has(f)) on(f, b.slice(16)); } catch { /* rác */ } }, () => {}));
+        return { ms: () => Math.round(ms), ok: () => vs.some(b => b.ok), close: () => { off = true; for (const b of vs) b.close(); if (vl === vs) vl = []; },
+          send: b => { const iv = crypto.getRandomValues(new Uint8Array(12)), k = iv.join(); sent.set(k, Date.now()); if (sent.size > 60) sent.delete(sent.keys().next().value!); void crypto.subtle.encrypt({ name: 'AES-GCM', iv, additionalData: te.encode('v') }, key, join(head, b) as BufferSource).then(c => { const p = join(iv, new Uint8Array(c)); for (const v of vs.filter(v => v.ok).slice(0, 2)) v.send(p); }); } };
+      } },
     link: {
       down: () => { const now = Date.now(); return (now - echo > WEAK || !navigator.onLine) && ![...all.values()].some(o => live(o) && now - o.dcAt < WEAK_DC); },
       of: k => { const o = all.get(k), now = Date.now(), direct = !!o && live(o); return o ? { st: direct ? now - o.dcAt > WEAK_DC ? 1 : 0 : now - o.at > WEAK ? 1 : 0, ms: direct ? Math.round(o.rtt) : 0, direct } : null; },

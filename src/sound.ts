@@ -1,8 +1,10 @@
 // Âm thanh tổng hợp bằng Web Audio, không dùng file nào.
-let ctx: AudioContext | null = null; export const snd = { on: true };
+let ctx: AudioContext | null = null; export const snd = { on: true, /** đang nói chuyện thì không ngắt âm thanh khi rời trang */ hold: false, /** có người bật mic: hiệu ứng nhỏ lại để đỡ lọt vào mic */ soft: false };
+/** Bộ âm thanh chung của cả trang, null nếu người chơi chưa chạm lần nào. */
+export const audio = () => ctx;
 /** Trong lúc xếp nhạc thì nốt đi vào kênh nhạc nền, còn lại đi thẳng ra loa. */
 let out: AudioNode | null = null;
-function tone(f: number, at: number, len: number, type: OscillatorType = 'triangle', vol = .16, to = f) { if (!ctx) return; const t = ctx.currentTime + at, o = ctx.createOscillator(), g = ctx.createGain(); o.type = type; o.frequency.setValueAtTime(f, t); o.frequency.exponentialRampToValueAtTime(to, t + len); g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(vol, t + .012); g.gain.exponentialRampToValueAtTime(.0008, t + len); o.connect(g).connect(out ?? ctx.destination); o.start(t); o.stop(t + len + .02); }
+function tone(f: number, at: number, len: number, type: OscillatorType = 'triangle', vol = .16, to = f) { if (!ctx) return; if (snd.soft && !out) vol *= .4; const t = ctx.currentTime + at, o = ctx.createOscillator(), g = ctx.createGain(); o.type = type; o.frequency.setValueAtTime(f, t); o.frequency.exponentialRampToValueAtTime(to, t + len); g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(vol, t + .012); g.gain.exponentialRampToValueAtTime(.0008, t + len); o.connect(g).connect(out ?? ctx.destination); o.start(t); o.stop(t + len + .02); }
 const S = {
   tap: () => tone(520, 0, .08, 'sine', .1), lock: () => { tone(196, 0, .3, 'triangle', .2); tone(392, .07, .3); }, drum: () => { for (let i = 0; i < 9; i++) tone(95 + i * 4, i * .075, .09, 'triangle', .1 + i * .012); },
   yes: () => [523, 659, 784, 1047].forEach((f, i) => tone(f, i * .09, .35)), no: () => { tone(247, 0, .3, 'sawtooth', .06, 220); tone(185, .2, .5, 'sawtooth', .06, 130); },
@@ -48,11 +50,11 @@ function hum(i: number, at: number) { const s = MOOD[bgm.mood] ?? MOOD[0], n = i
 export const bgm = { on: true, /** trong trận thì nhỏ lại */ low: false, /** đang trong escape room thì chơi bài khác */ ship: false, /** bài của phòng nào, xem MOOD */ mood: 0, /** có người bật mic thì nhường tiếng */ duck: false };
 /** Bật, tắt hoặc chỉnh nhỏ nhạc nền theo bgm; gọi lại bao nhiêu lần cũng được. */
 export function music() {
-  if (!ctx) return; if (!bus) { bus = ctx.createGain(); bus.gain.value = 0; bus.connect(ctx.destination); } bus.gain.setTargetAtTime(bgm.on ? (bgm.low ? .22 : .4) * (bgm.duck ? .3 : 1) : 0, ctx.currentTime, .25);
+  if (!ctx) return; if (!bus) { bus = ctx.createGain(); bus.gain.value = 0; bus.connect(ctx.destination); } bus.gain.setTargetAtTime(bgm.on ? (bgm.low ? .22 : .4) * (bgm.duck ? 0 : 1) : 0, ctx.currentTime, .25);
   if (!bgm.on) { clearInterval(timer); timer = 0; return; } if (timer) return; step = 0; next = ctx.currentTime + .1;
   timer = window.setInterval(() => { if (!ctx || !bus || ctx.state !== 'running') return; if (next < ctx.currentTime) next = ctx.currentTime + .05; out = bus; while (next < ctx.currentTime + .5) { if (bgm.ship) hum(step++, next - ctx.currentTime); else beat(step++, next - ctx.currentTime); next += bgm.ship ? MOOD[bgm.mood]?.gap ?? .32 : STEP; } out = null; }, 120);
 }
 /** Tạo sẵn một vòng nhạc để nghe thử hoặc đo độ to, không phát ra loa. */
 export async function sample(sec: number) { const o = new OfflineAudioContext(1, Math.ceil(sec * 44100), 44100), was = ctx, h = hiss; ctx = o as unknown as AudioContext; hiss = null; const g = o.createGain(); g.gain.value = .4; g.connect(o.destination); out = g; for (let i = 0; i * STEP < sec; i++) beat(i, i * STEP); out = null; ctx = was; hiss = h; return (await o.startRendering()).getChannelData(0); }
 // thoát ra ứng dụng khác hoặc khoá máy thì nhạc dừng, quay lại thì chơi tiếp
-document.addEventListener('visibilitychange', () => { if (ctx) void (document.hidden ? ctx.suspend() : ctx.resume()); });
+document.addEventListener('visibilitychange', () => { if (ctx && !(document.hidden && snd.hold)) void (document.hidden ? ctx.suspend() : ctx.resume()); });
