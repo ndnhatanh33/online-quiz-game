@@ -149,6 +149,8 @@ export class Game {
   /** Lái tàu một ô. Đụng thiên thạch thì về lại chỗ đầu và trừ giờ. */
   fly(dir: number): 'ok' | 'bad' | 'no' { const v = this.ev(); if (!v?.nav || !this.aboard || !can(v, v.nav.id, this.side())) return 'no'; const n = step(v.pos, dir), won = n === v.nav.goal; if (n < 0) return 'no'; const hit = v.nav.rock.includes(n); this.me.e.pos = hit || won ? -1 : n; if (hit) this.me.e.bad++; if (won) this.flag(v.nav.id); else { this.touch(); this.tick(); } return hit ? 'bad' : 'ok'; }
   grip(h: string) { if (this.me.e.h === h) return; this.me.e.h = h; this.hold = 0; this.touch(); this.tick(); }
+  /** Chọn lối ở ngã rẽ. Đi một mình thì đi luôn, hai người thì phải chọn giống nhau. */
+  vote(n: number) { const v = this.ev(); if (!v?.fork || !this.aboard || n !== 1 && n !== 2) return; if (this.one) return this.flag('w' + n); if (this.me.e.w !== n) { this.me.e.w = n; this.touch(); this.tick(); } }
   /** Chỗ đứng trong bản 3D. */
   stand(xy: EPlay['xy']) { if (this.me.e.xy?.join() !== xy?.join()) { this.me.e.xy = xy; this.touch(); } }
   look(n: number) { if (this.me.e.v !== n) { this.me.e.v = n; this.touch(); } }
@@ -161,6 +163,8 @@ export class Game {
     const v = this.ev(), now = this.now, m = this.mate(); if (!v || !m || !this.aboard || v.won || v.lost) { /* báo số mili giây chót, để hai máy hiện cùng một kết quả */ if (this.last && this.aboard) this.touch(); this.last = 0; return; }
     // đồng hồ chỉ chạy khi cả hai cùng có mặt; máy nào đếm nhiều hơn thì theo máy đó
     if (this.one || this.online(m.u)) { if (this.last) { const e = this.me.e, was = Math.floor(e.ms / 1000); e.ms = Math.max(e.ms, this.eplays().get(m.u)?.ms ?? 0) + Math.min(3000, Math.max(0, now - this.last)); if (Math.floor(e.ms / 1000) !== was) this.touch(); } this.last = now; } else this.last = 0;
+    // chỉ người ngồi ghế đầu chốt lối, để hai máy không bao giờ chốt hai lối khác nhau
+    if (v.fork && !this.one && this.online(m.u)) { const w = this.me.e.w; if (w && this.run!.ps[0].u === this.me.u && this.eplays().get(m.u)?.w === w) { this.flag('w' + w); return; } }
     const b = this.both(); if (!b) this.hold = 0; else if (!this.hold) this.hold = now; else if (now - this.hold >= HOLD[b]) { const e = this.me.e; this.hold = 0; if (this.one && b === 'pow' && !e.kp) e.kp = e.h; else e.f[b] = 1; e.h = ''; this.touch(); }
   }
   close() { if (this.duo) { this.me.x = this.duo.at; this.duo = null; this.touch(); this.tick(); } if (this.run) { this.me.x = this.run.at; this.run = null; this.touch(); this.tick(); } if (this.match) { this.me.x = this.match.at; this.match = null; this.touch(); this.tick(); } }

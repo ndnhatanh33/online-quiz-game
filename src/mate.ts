@@ -36,6 +36,7 @@ export class Mate {
     const g = this.g, v = g.ev(), now = g.now; if (!v || !g.run || !g.aboard) return; if (v.lost || v.won) { g.grip(''); return; }
     if (this.run !== g.run.id || this.st !== v.st) { if (this.run !== g.run.id) this.done = -1; this.run = g.run.id; this.st = v.st; this.next = now + 5000; this.quiet = now; this.warned = ''; this.soon = false; this.way = []; this.orders = []; this.walk = { x: 0, z: 0, to: [2, 1], at: now + 3000, last: now, sent: 0 }; }
     const n = Object.keys(v.f).length; if (n !== this.done) { this.done = n; this.quiet = now; this.open = this.beat; this.warned = ''; } this.beat = now;
+    if (v.fork) { const m = g.mate(), w = m ? g.eplays().get(m.u)?.w ?? 0 : 0; if (w && w !== g.me.e.w && now > this.next) { g.vote(w); this.say(`Ok, mình cũng chọn “${v.d.kit!.room.fork!.o[w - 1].n}”.`); } else if (!w) this.next = now + 900; return; }
     this.pilot(v, now); this.levers(v, now); if (!v.split) this.stroll(v, now); if (now < this.next) return;
     if (v.split ? this.apart(v) : this.together(v, now)) this.next = now + 2600 + this.rnd() * 2200; else this.next = now + 400;
   }

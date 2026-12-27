@@ -121,7 +121,11 @@ Bấm **Đổi trò**, nhóm **Trò hai người**. Mỗi ván 5 đến 15 phút
 ### Đố tự tay làm và màn trùm
 
 - Sáu dạng tự tay làm (`HANDS` trong `src/rooms/kit.ts`): trượt tranh, đặt cân, xoay gương, gõ nhịp, kéo qua mê lộ, ghép hai nửa. Chuyến nào cũng có ít nhất một.
-- Màn cuối của chín phòng là màn trùm (`src/rooms/boss.ts`), sáu kiểu: gỡ bom, đấu bùa, trốn bóng ma, đấu nhịp, ghép hai nửa, rượt đuổi. Phòng nào kiểu nào thì ghi ở mục `boss` trong `src/rooms/data.ts`. Thoát tàu giữ kiểu cũ.
+- Màn cuối của mọi phòng trừ Thoát tàu là màn trùm (`src/rooms/boss.ts`), sáu kiểu: gỡ bom, đấu bùa, trốn bóng ma, đấu nhịp, ghép hai nửa, rượt đuổi. Phòng nào kiểu nào thì ghi ở mục `boss` trong `src/rooms/data.ts`. Thoát tàu giữ kiểu cũ.
+
+### Ngã rẽ và cái kết
+
+Bảy phòng có ngã rẽ: Biệt thự, Lâu đài, Tốc hành, Cướp ngân hàng, Phim trường ma, Rừng cổ, Làng cổ tích. Hai người phải chọn cùng một lối. Mỗi lối có màn riêng hoặc màn trùm riêng, và một cái kết riêng. Bảng kết quả ghi đã mở mấy kết, lưu trên từng máy. Khai báo ở mục `fork` trong `src/rooms/data.ts`.
 
 ## Nói chuyện bằng mic
 
