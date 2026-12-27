@@ -118,6 +118,11 @@ Bấm **Đổi trò**, nhóm **Trò hai người**. Mỗi ván 5 đến 15 phút
 - Đồng hồ chỉ chạy khi cả hai có mặt. Mỗi lượt có đúng một máy giữ đồng hồ nên hai máy không bao giờ ra hai kết quả.
 - Code: luật ở `src/duo/` (mỗi trò một file), nội dung ở `src/duo/words.ts`, giao diện ở `src/duo-ui.ts`. Test: `tests/duo.test.ts`, `tests/pairs.mjs`.
 
+### Đố tự tay làm và màn trùm
+
+- Sáu dạng tự tay làm (`HANDS` trong `src/rooms/kit.ts`): trượt tranh, đặt cân, xoay gương, gõ nhịp, kéo qua mê lộ, ghép hai nửa. Chuyến nào cũng có ít nhất một.
+- Màn cuối của chín phòng là màn trùm (`src/rooms/boss.ts`), sáu kiểu: gỡ bom, đấu bùa, trốn bóng ma, đấu nhịp, ghép hai nửa, rượt đuổi. Phòng nào kiểu nào thì ghi ở mục `boss` trong `src/rooms/data.ts`. Thoát tàu giữ kiểu cũ.
+
 ## Nói chuyện bằng mic
 
 Bấm nút mic để nói. Mic luôn tắt khi vừa vào trang. Có người bật mic thì nhạc nền tắt, hiệu ứng nhỏ lại.

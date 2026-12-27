@@ -3,7 +3,7 @@
 import { DIRS, GW, SPOTS, answerOf, bag, can, step, steps, type EView } from './escape.ts'; import type { Game } from './sync.ts';
 const plain = (s: string) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd'), words = (s: string) => plain(s).match(/[a-z]+/g) ?? [];
 /** Manh mối ở vật này đang cần kể cho người ở phía bên kia không. */
-export const clueAt = (o: string, v: EView, side: number) => v.d.clues.find(c => c.o === o && c.st === v.st && c.side === side && !v.f[c.for] && (!c.need || v.f[c.need]));
+export const clueAt = (o: string, v: EView, side: number) => v.d.clues.find(c => c.o === o && c.st === v.st && c.side === side && !v.f[c.for] && [c.need ?? []].flat().every(n => v.f[n]));
 const ASK: Record<string, string> = {
   lockb: 'Bên mình có tủ khoá, phải bấm 4 con giáp theo thứ tự ca trực. Bạn thấy bảng trực ca không?', drawer: 'Bên mình có ngăn kéo khoá 3 số, ghi là mã nằm bên bạn, chỉ thấy qua kính đỏ.', doora: 'Cửa bên mình đòi 3 chỉ số của tàu mà mình không thấy đồng hồ nào. Bên bạn có không?', doorb: 'Cửa bên mình có 5 công tắc, phải gạt giống đèn trên 5 buồng ngủ bên bạn.',
   vent: 'Bên mình có tấm lưới gió bắt vít, cần cái gì để tháo.', poster: 'Bên mình có tấm áp phích loạn màu, có số ẩn mà mắt thường không đọc nổi.', crank: 'Cửa bên mình kẹt vì thiếu tay quay. Bạn có thấy thì gửi qua ống nhé.',
@@ -14,11 +14,11 @@ export const PATIENCE = [60000, 120000, 200000], WARN = 15000;
 const cell = (c: number) => 'ABCDE'[c % GW] + (Math.floor(c / GW) + 1);
 
 export class Mate {
-  private g: Game; private rnd: () => number; private run = ''; private st = -1; private next = 0; private quiet = 0; private done = -1; private warned = ''; private soon = false; private way: number[] = []; private orders: number[] = []; private grab = 0; private flown = 0; private walk = { x: 0, z: 0, to: [0, 0] as [number, number], at: 0, last: 0, sent: 0 };
+  private g: Game; private rnd: () => number; private run = ''; private st = -1; private next = 0; private quiet = 0; /** lượt trùm hiện tại mở từ lúc nào: lấy nhịp ngay trước để không bỏ sót câu nói sát giờ */ private open = 0; private beat = 0; private done = -1; private warned = ''; private soon = false; private way: number[] = []; private orders: number[] = []; private grab = 0; private flown = 0; private walk = { x: 0, z: 0, to: [0, 0] as [number, number], at: 0, last: 0, sent: 0 };
   constructor(g: Game, rnd: () => number) { this.g = g; this.rnd = rnd; }
   /** Người chơi bảo máy lái một ô. */
   order(d: number) { if (this.orders.length < 40) this.orders.push(d); }
-  private lines(mine: boolean) { const at = this.g.run!.at; return this.g.log.filter(l => l.id >= at && (l.u === this.g.me.u) === mine).map(l => l.s); }
+  private lines(mine: boolean, since = 0) { const at = Math.max(since, this.g.run!.at); return this.g.log.filter(l => l.id >= at && (l.u === this.g.me.u) === mine).map(l => l.s); }
   private say(s: string) { this.g.chat(s); }
   /** Nói một câu đúng một lần trong chuyến. */
   private once(s: string) { if (this.lines(true).includes(s)) return false; this.say(s); return true; }
@@ -28,14 +28,14 @@ export class Mate {
     if (!v.split) { if (/\b(khoan|cho da|de minh|de toi|dung)\b/.test(txt)) { this.quiet = now; this.warned = ''; this.soon = false; this.say('Ok, mình chờ.'); } else if (/\b(giup|lam di|cuu|bi roi|chiu)\b/.test(txt)) { this.soon = true; this.say('Để mình làm giúp một câu nhé.'); } else this.say('Bạn cứ lục tiếp nhé, mình cũng đang tìm. Bí thì nhắn “giúp”.'); return; }
     if (v.d.clues.some(c => c.st === v.st && c.side !== side && !v.f[c.for] && c.ok(s, v.w))) return this.say('Nghe rõ rồi, để mình thử!');
     const nav = v.nav && !v.f[v.nav.id] && can(v, v.nav.id, v.nav.side) ? v.nav : null; if (nav?.side === side) { const d = w.map(x => ['len', 'phai', 'xuong', 'trai'].indexOf(x)).filter(k => k >= 0); if (d.length) { for (const k of d) this.order(k); return; } }
-    const mine = v.d.clues.filter(c => clueAt(c.o, v, side)); if (mine.length) return this.say(mine.map(c => c.say(v.w)).join('. ').slice(0, 138));
+    const mine = v.d.clues.filter(c => clueAt(c.o, v, side) === c); if (mine.length) return this.say(mine.map(c => c.say(v.w)).join('. ').slice(0, 138));
     if (nav) { this.way = []; return; }
     this.say('Mình chưa hiểu. Bạn chạm vào manh mối rồi bấm “Kể cho Máy” nhé.');
   }
   tick() {
     const g = this.g, v = g.ev(), now = g.now; if (!v || !g.run || !g.aboard) return; if (v.lost || v.won) { g.grip(''); return; }
     if (this.run !== g.run.id || this.st !== v.st) { if (this.run !== g.run.id) this.done = -1; this.run = g.run.id; this.st = v.st; this.next = now + 5000; this.quiet = now; this.warned = ''; this.soon = false; this.way = []; this.orders = []; this.walk = { x: 0, z: 0, to: [2, 1], at: now + 3000, last: now, sent: 0 }; }
-    const n = Object.keys(v.f).length; if (n !== this.done) { this.done = n; this.quiet = now; this.warned = ''; }
+    const n = Object.keys(v.f).length; if (n !== this.done) { this.done = n; this.quiet = now; this.open = this.beat; this.warned = ''; } this.beat = now;
     this.pilot(v, now); this.levers(v, now); if (!v.split) this.stroll(v, now); if (now < this.next) return;
     if (v.split ? this.apart(v) : this.together(v, now)) this.next = now + 2600 + this.rnd() * 2200; else this.next = now + 400;
   }
@@ -52,10 +52,10 @@ export class Mate {
   private apart(v: EView) {
     const g = this.g, side = g.side(), w = v.w, mine = v.d.steps.filter(s => s.st === v.st && s.side === side && !v.f[s.id]);
     if (v.d.stages[v.st].tube) for (const i of bag(v, side)) { const s = v.d.steps.find(s => s.item === i.id); if (s && s.side !== side && g.send(i.id)) { this.say(`Mình vừa gửi ${i.n.toLowerCase()} sang cho bạn đó.`); return true; } }
-    for (const s of mine) { if (s.id === v.nav?.id || !can(v, s.id, side)) continue; const c = v.d.clues.find(c => c.for === s.id); if (c && !this.lines(false).some(l => c.ok(l, w))) continue; if (g.act(s.id, answerOf(s.id, v)) === 'ok') { this.say(s.ok ?? OK[s.id] ?? 'Xong!'); return true; } }
+    for (const s of mine) { if (s.id === v.nav?.id || !can(v, s.id, side)) continue; const c = v.d.clues.find(c => c.for === s.id); if (c && !this.lines(false, s.live ? this.open : 0).some(l => c.ok(l, w))) continue; if (g.act(s.id, answerOf(s.id, v)) === 'ok') { this.say(s.ok ?? OK[s.id] ?? 'Xong!'); return true; } }
     if (v.nav && v.nav.side !== side && !v.f[v.nav.id] && can(v, v.nav.id, v.nav.side) && this.guide(v)) return true;
     if (can(v, 'go', side)) return this.once(`${v.d.kit?.room.last.n ?? 'Cần phóng'} mở khoá rồi! Bạn giữ đi, mình giữ cùng.`);
-    for (const c of v.d.clues) if (clueAt(c.o, v, side) && this.once(c.say(w))) return true;
+    for (const c of v.d.clues) if (clueAt(c.o, v, side) === c && this.once(c.say(w))) return true;
     const ask = (s: typeof mine[number]) => s.ask ?? ASK[s.id]; for (const s of mine) if (ask(s) && (s.need ?? []).every(n => v.f[n] || s.id === 'poster' || s.id === 'crank' || s.id === 'vent') && !can(v, s.id, side) && this.once(ask(s))) return true;
     for (const s of mine) if (ask(s) && can(v, s.id, side) && this.once(ask(s))) return true; return false;
   }

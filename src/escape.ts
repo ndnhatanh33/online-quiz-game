@@ -37,7 +37,7 @@ export const clock12 = (m: number) => { m = (m + 720) % 720; return [Math.floor(
 
 /* ---------- Việc cần làm ----------
    side: chỉ người ở phía đó làm được. need: việc phải xong trước. item: đồ phải cầm. want: đáp án đúng của ổ khoá. */
-export interface Step { id: string; st: number; side?: number; need?: string[]; item?: string; want?: (w: World) => string; tip: (w: World) => string; /** câu báo khi xong; ba câu sau là lời của Máy: hỏi manh mối, làm xong, sắp làm giúp */ done?: string; ask?: string; ok?: string; doing?: string }
+export interface Step { id: string; st: number; side?: number; need?: string[]; item?: string; want?: (w: World) => string; tip: (w: World) => string; /** lượt của màn trùm: Máy chỉ nghe lời nói sau khi lượt này mở */ live?: boolean; /** câu báo khi xong; ba câu sau là lời của Máy: hỏi manh mối, làm xong, sắp làm giúp */ done?: string; ask?: string; ok?: string; doing?: string }
 export const STEPS: Step[] = [
   { id: 'lockb', st: 0, side: 1, want: w => flip(w.tw.rev, w.ord).join(), tip: w => 'Thứ tự bấm tủ nằm trên bảng trực ca ở khoang trái, bấm ' + (w.tw.rev ? 'ngược từ ca 4 về ca 1.' : 'từ ca 1 tới ca 4.') },
   { id: 'vent', st: 0, side: 0, need: ['lockb'], item: 'driver', tip: () => 'Tua vít trong tủ khoang phải mở được tấm lưới gió ở khoang trái. Gửi qua ống chuyển đồ.' },
