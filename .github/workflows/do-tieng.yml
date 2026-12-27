@@ -1,0 +1,21 @@
+name: Đo tiếng nói qua MQTT
+on:
+  workflow_dispatch:
+  push:
+    branches: ['claude/**']
+    paths: [tests/voice-probe.mjs, .github/workflows/do-tieng.yml]
+permissions:
+  contents: read
+jobs:
+  do:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - run: node tests/voice-probe.mjs 180
