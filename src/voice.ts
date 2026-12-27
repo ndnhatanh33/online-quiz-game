@@ -1,9 +1,9 @@
 // Nói chuyện trong phòng. Nối thẳng được thì tiếng đi bằng WebRTC; không được, hoặc nối mà câm, thì đi qua MQTT (đã mã hoá). Không ghi lại.
 // Mic luôn tắt khi vừa vào trang; chỉ bật khi người chơi bấm. Mỗi người chỉ được phát qua một đường, phát cả hai thì thành tiếng lặp.
-import type { Line, Link, Voice } from './p2p.ts'; import { Down, Echo, FRAME, Gate, Jitter, Packer, START, Speech, rms, unpackVoice, up, type Mode } from './voice-relay.ts'; import { audio } from './sound.ts';
+import type { Line, Link, Voice } from './p2p.ts'; import { Clock, Down, Echo, FRAME, Gate, Jitter, Packer, START, Speech, rms, unpackVoice, up, type Mode } from './voice-relay.ts'; import { audio } from './sound.ts';
 export interface Mouth { /** mã máy trong phòng */ peer: string; n: string; /** người đó đang bật mic */ on: boolean; /** người đó nhờ gửi tiếng qua MQTT */ want?: boolean; /** đếm số lần người đó nghe vọng */ echo?: number }
 /** Một người đang nói: loa, đường tiếng và bộ đệm của họ. */
-interface Ear { a: HTMLAudioElement; relay: boolean; /** lúc bắt đầu chờ tiếng đường thẳng */ since: number; got: number; lost: number; got0: number; lost0: number; fresh: number; good: number; jit: Jitter; dest: MediaStreamAudioDestinationNode | null; mix: GainNode | null; an: AnalyserNode | null; last: number; seq: number; /** mốc đổi giờ máy sang giờ của bộ âm thanh */ t0: number; c0: number }
+interface Ear { a: HTMLAudioElement; relay: boolean; /** lúc bắt đầu chờ tiếng đường thẳng */ since: number; got: number; lost: number; got0: number; lost0: number; fresh: number; good: number; jit: Jitter; dest: MediaStreamAudioDestinationNode | null; mix: GainNode | null; an: AnalyserNode | null; last: number; seq: number; clock: Clock }
 const SILENT = 4000, CHUNK = `registerProcessor('tai', class extends AudioWorkletProcessor { constructor() { super(); this.b = new Float32Array(Math.round(sampleRate / 50)); this.n = 0; } process(i) { const x = i[0][0]; if (x) for (const v of x) { this.b[this.n++] = v; if (this.n === this.b.length) { this.port.postMessage(this.b.slice()); this.n = 0; } } return true; } })`;
 let ready: Promise<void> | null = null, readyFor: AudioContext | null = null; const load = (c: AudioContext) => { if (readyFor !== c || !ready) { readyFor = c; const u = URL.createObjectURL(new Blob([CHUNK], { type: 'text/javascript' })); ready = c.audioWorklet.addModule(u).finally(() => URL.revokeObjectURL(u)); ready.catch(() => { ready = null; }); } return ready; };
 const level = (an: AnalyserNode) => { const d = new Float32Array(an.fftSize); an.getFloatTimeDomainData(d); return rms(d); };
@@ -46,7 +46,7 @@ export class Talk {
   /** Tiếng của người khác tới qua MQTT. */
   private take2(peer: string, b: Uint8Array) {
     const e = this.out.get(peer), c = audio(), p = e?.relay && c?.state === 'running' ? unpackVoice(b) : null; if (!e || !c || !p) return; const now = Date.now(), g = e.jit.push(p.seq, now, p.start); if (!g) return;
-    if (g.fresh) { e.t0 = g.at; e.c0 = c.currentTime + (g.at - now) / 1000; } const at = e.c0 + (g.at - e.t0) / 1000, y = up(p.x, c.sampleRate, p.seq === e.seq + 1 ? e.last : 0); e.last = p.x[FRAME - 1]; e.seq = p.seq; if (at < c.currentTime) return;
+    const at = e.clock.place(g.at, now, c.currentTime, g.fresh), y = up(p.x, c.sampleRate, p.seq === e.seq + 1 ? e.last : 0); e.last = p.x[FRAME - 1]; e.seq = p.seq; if (at < c.currentTime) return;
     const o = c.createBuffer(1, y.length, c.sampleRate); o.copyToChannel(y as Float32Array<ArrayBuffer>, 0); const s = c.createBufferSource(); s.buffer = o; s.connect(e.mix!); s.start(at);
   }
   /** Có đường để người này nghe mình không. */
@@ -61,11 +61,11 @@ export class Talk {
   }
   /** Gọi đều đặn: nối loa cho ai đang bật mic, gỡ loa khi họ tắt, chọn đường cho từng người. */
   tick(who: Mouth[]) {
-    this.who = who; const now = Date.now(), c = audio(); let hear = false;
+    this.who = who; const now = Date.now(), c = audio(); let hear = false; if (c && c.state !== 'running' && this.busy && !document.hidden) void c.resume().catch(() => {});
     for (const [k, e] of this.out) if (!who.some(p => p.peer === k && p.on)) { e.a.pause(); e.a.srcObject = null; e.a.remove(); e.mix?.disconnect(); this.out.delete(k); }
     for (const p of who) {
       const was = this.heardEcho.get(p.peer) ?? p.echo ?? 0; this.heardEcho.set(p.peer, p.echo ?? 0); if ((p.echo ?? 0) > was && this.on) { this.strict = now + 60000; this.toast(`${p.n} đang nghe vọng tiếng mình. Bạn nên đeo tai nghe, hoặc vào Menu chọn Bấm giữ để nói.`); }
-      if (!p.on) continue; let e = this.out.get(p.peer); if (!e) { const a = document.createElement('audio'); a.dataset.voice = p.peer; a.autoplay = true; a.setAttribute('playsinline', ''); document.body.append(a); e = { a, relay: false, since: now, got: -1, lost: 0, got0: 0, lost0: 0, fresh: 0, good: 0, jit: new Jitter(), dest: null, mix: null, an: null, last: 0, seq: -2, t0: 0, c0: 0 }; this.out.set(p.peer, e); }
+      if (!p.on) continue; let e = this.out.get(p.peer); if (!e) { const a = document.createElement('audio'); a.dataset.voice = p.peer; a.autoplay = true; a.setAttribute('playsinline', ''); document.body.append(a); e = { a, relay: false, since: now, got: -1, lost: 0, got0: 0, lost0: 0, fresh: 0, good: 0, jit: new Jitter(), dest: null, mix: null, an: null, last: 0, seq: -2, clock: new Clock() }; this.out.set(p.peer, e); }
       const t = this.room.track(p.peer), x = e; if (t) void this.room.stats(p.peer).then(s => { const at = Date.now(); if (!s) return; if (x.got < 0 || s.got < x.got) { x.got0 = s.got; x.lost0 = s.lost; } else if (s.got > x.got) { x.fresh = at; x.good ||= at; } x.got = s.got; x.lost = s.lost; }); if (!t || now - e.fresh > 1200) e.good = 0;
       if (!e.relay && (!t || now - Math.max(e.since, e.fresh) > SILENT)) { e.relay = true; e.jit = new Jitter(); } else if (e.relay && e.good && now - e.good > 2000) { e.relay = false; e.since = now; }
       let s: MediaStreamTrack | undefined; if (e.relay) { if (c && !e.dest) { e.dest = c.createMediaStreamDestination(); e.mix = c.createGain(); e.an = c.createAnalyser(); e.an.fftSize = 1024; e.mix.connect(e.dest); e.mix.connect(e.an); } s = e.dest?.stream.getAudioTracks()[0]; } else s = t ?? undefined;

@@ -72,3 +72,8 @@ export class Echo {
   score() { const n = 100, T = this.a.length; if (T < 130) return 0; let best = 0; for (let lag = 2; lag <= 30; lag++) { const x = this.a.slice(T - n - lag, T - lag), y = this.b.slice(T - n), mx = x.reduce((s, v) => s + v, 0) / n, my = y.reduce((s, v) => s + v, 0) / n; if (mx < .004 || my < .0015) continue; let xy = 0, xx = 0, yy = 0; for (let i = 0; i < n; i++) { const p = x[i] - mx, q = y[i] - my; xy += p * q; xx += p * p; yy += q * q; } if (xx && yy) best = Math.max(best, xy / Math.sqrt(xx * yy)); } return best; }
   clear() { this.a = []; this.b = []; }
 }
+
+/** Đổi giờ máy sang giờ của bộ âm thanh. Bộ âm thanh bị ngắt (có cuộc gọi, máy khựng) thì hai đồng hồ lệch nhau: lệch quá 150 ms là neo lại, nếu không tiếng sẽ trễ mãi hoặc bị bỏ hết. */
+export class Clock { private d: number | null = null;
+  /** at: giờ máy cần phát, now: giờ máy, cur: giờ bộ âm thanh (giây). */
+  place(at: number, now: number, cur: number, fresh = false) { const d = cur - now / 1000; if (this.d === null || fresh || Math.abs(d - this.d) > .15) this.d = d; return this.d + at / 1000; } }
