@@ -64,7 +64,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { g: cu, t: nhom-webrtc nhom-mqtt ma-ngan-webrtc ma-ngan-mqtt cung-may-3d mot-minh-2d dau-may het-gio-webrtc het-gio-mqtt }
+          - { g: cu, t: nhom-webrtc nhom-mqtt ma-ngan-webrtc ma-ngan-mqtt dau-may het-gio-webrtc het-gio-mqtt }
+          - { g: may, t: cung-may-3d mot-minh-2d }
+          - { g: doi, t: doi-ve-webrtc doi-ve-mqtt doi-bom-webrtc doi-hieu-mqtt doi-cam-mqtt doi-noi-webrtc }
           - { g: tieng, t: noi-chuyen noi-chuyen-mqtt }
           - { g: mang, t: lam-thay-webrtc lam-thay-mqtt }
           - { g: tau, t: thoat-tau-webrtc thoat-tau-mqtt }

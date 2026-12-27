@@ -1,6 +1,6 @@
 // Đối thủ máy: một Game thứ hai chạy ngay trong trang, nối với người chơi qua một phòng giả, không dùng mạng.
 // Máy chơi đúng luật như người: cùng giới hạn giờ, cùng cách chốt. Nó chỉ biết đáp án theo tỉ lệ ở RATE.
-import { ways, LIMIT, losers, right, type Level } from './rules.ts'; import { Mate } from './mate.ts'; import { Game, type Cfg, type Store } from './sync.ts'; import type { PeerLike, RoomLike } from './p2p.ts';
+import { ways, LIMIT, losers, right, type Level } from './rules.ts'; import { Mate } from './mate.ts'; import { chain, nexts } from './duo/noi.ts'; import { Game, type Cfg, type Store } from './sync.ts'; import type { PeerLike, RoomLike } from './p2p.ts';
 
 export const BOT = 'may-doi-thu', LEVEL = ['dễ', 'vừa', 'khó'];
 /** Tỉ lệ máy trả lời đúng: [câu dễ, câu vừa, câu khó] theo từng mức của máy. */
@@ -23,6 +23,14 @@ export class Bot {
   private later(ms: number, f: () => void) { this.todo.push({ at: this.clock() + ms, f }); }
   /** Nói thưa thôi: cách nhau ít nhất 4 giây. */
   private say(a: string[], ms: number) { const now = this.clock(); if (now - this.spoke < 4000) return; this.spoke = now; this.later(ms, () => this.g.chat(a[this.any(a.length)])); }
+  /** Nối từ: máy chỉ dùng từ trong danh sách, từ lạ của người chơi thì máy tin luôn. */
+  private chainK = '';
+  private chain(now: number) {
+    const g = this.g, d = g.duo!; if (d.k !== 'noi' || g.dview()?.st !== 'play') return; const c = chain(d, g.recs()), me = g.seat, k = d.id + '/' + c.k + (c.ask ? 'h' : ''); if (k !== this.chainK) { this.chainK = k; const lv = Math.min(2, Math.max(0, this.level())); this.at = now + (c.ask ? 900 : 1500 + this.rnd() * [6000, 4500, 2500][lv]); this.asked = this.rnd() < [.22, .1, .03][lv] ? 1 : 0; }
+    if (now < this.at) return; const r = g.me.d.r[0] ?? {};
+    if (c.ask) { if (c.ask.p !== me) { const v = (r.v ?? '').padEnd(c.ask.k >> 1, '-'); g.put(0, { v: v + 'y' }); this.say(['Từ này máy mới học, tính đúng nhé', 'Ghi vào sổ rồi đó'], 400); } return; }
+    if (c.p !== me) return; const a = nexts(c.turns, c.from); if (!a.length || this.asked) { if (g.dleft() < 1500) { g.put(0, { w: [...(r.w ?? []), ''] }); this.say(['Bí rồi!', 'Từ này khó quá'], 300); } return; } g.put(0, { w: [...(r.w ?? []), a[this.any(a.length)]] });
+  }
   tick() {
     const g = this.g, now = this.clock(), due = this.todo.filter(t => t.at <= now); if (due.length) { this.todo = this.todo.filter(t => t.at > now); for (const t of due) t.f(); }
     const v = g.view(), m = g.match, k = v && m ? m.id + '/' + v.i + v.stage : '';
@@ -34,6 +42,6 @@ export class Bot {
     }
     if (v?.wait.includes(BOT) && now >= this.at) { if (v.stage === 'ask') g.answer(this.pick, false); else if (v.stage === 'show') g.ready(); }
     else if (v?.stage === 'ask' && !v.wait.includes(BOT) && this.asked < NUDGE_AT.length && now - this.born >= NUDGE_AT[this.asked] && now - this.born < LIMIT && g.nudge()) this.asked++;
-    this.mate.tick(); g.tick();
+    if (g.duo) this.chain(now); this.mate.tick(); g.tick();
   }
 }

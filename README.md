@@ -103,6 +103,21 @@ Máy theo đúng luật như người, nhưng chỉ nhắc bạn tối đa 2 l�
 - Escape room: đồng hồ dừng khi có người mất mạng. Quá 30 giây thì người còn lại có nút **Làm luôn phần của** bạn, chơi cả hai nhân vật bằng nút **Đổi**. Bạn vào lại thì tự nhận phần của mình, đồ và cửa đã mở vẫn còn.
 - Khoá màn hình hoặc sang app khác thì điện thoại có thể ngắt game, máy kia thấy như mất kết nối. Mở lại game là tự nối.
 
+## Trò hai người
+
+Bấm **Đổi trò**, nhóm **Trò hai người**. Mỗi ván 5 đến 15 phút, cần đúng 2 người; riêng Nối từ chơi được với Máy.
+
+| Trò | Cách chơi | Nội dung |
+|---|---|---|
+| Vẽ hình đoán chữ | Một người vẽ, người kia gõ đoán, nhanh thì cả hai điểm cao | 340 từ, 3 mức |
+| Gỡ bom qua lời nói | Một người thấy bom, người kia giữ sách | 8 loại mô-đun, bom và sách sinh mới mỗi ván |
+| Hiểu nhau cỡ nào | Người này trả lời, người kia đoán | 200 câu, mỗi người tự thêm được 10 câu |
+| Cấm từ | Tả từ mà không nói 5 chữ cấm | 252 thẻ |
+| Nối từ | Nối tiếng cuối, hết giờ mất mạng | Khoảng 1.800 từ; từ ngoài danh sách thì bạn kia duyệt |
+
+- Đồng hồ chỉ chạy khi cả hai có mặt. Mỗi lượt có đúng một máy giữ đồng hồ nên hai máy không bao giờ ra hai kết quả.
+- Code: luật ở `src/duo/` (mỗi trò một file), nội dung ở `src/duo/words.ts`, giao diện ở `src/duo-ui.ts`. Test: `tests/duo.test.ts`, `tests/pairs.mjs`.
+
 ## Nói chuyện bằng mic
 
 Bấm nút mic để nói. Mic luôn tắt khi vừa vào trang. Có người bật mic thì nhạc nền tắt, hiệu ứng nhỏ lại.
